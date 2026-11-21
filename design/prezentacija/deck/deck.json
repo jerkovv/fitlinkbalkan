@@ -1,0 +1,70 @@
+{
+  "v": 5,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-11-13T12:00:00Z"
+  },
+  "lists": "css",
+  "format": {
+    "v": 1,
+    "shared": [
+      "project/deck.css"
+    ]
+  },
+  "title": "FitLink - prezentacija",
+  "cover": "cover",
+  "order": [
+    "cover",
+    "problem",
+    "sta-je",
+    "za-trenera",
+    "t-studio",
+    "t-uzivo",
+    "t-naplata",
+    "t-programi",
+    "t-klijent",
+    "t-objave",
+    "t-obavesti",
+    "t-web",
+    "za-vezbaca",
+    "v-danas",
+    "v-trening",
+    "v-napredak",
+    "sat",
+    "uredjaji",
+    "opcije",
+    "osnove",
+    "cena",
+    "pocetak",
+    "kontakt"
+  ],
+  "sections": {
+    "uvod": {
+      "description": "Ko je trener kome se obraćamo, šta ga muči i šta je FitLink.",
+      "start": "cover"
+    },
+    "trener": {
+      "description": "Šta trener vidi i radi u aplikaciji, na pravim ekranima.",
+      "start": "za-trenera"
+    },
+    "vezbac": {
+      "description": "Šta vežbač vidi i radi u aplikaciji, na pravim ekranima.",
+      "start": "za-vezbaca"
+    },
+    "sat": {
+      "description": "Apple Watch, spisak podržanih satova i pregled svih opcija.",
+      "start": "sat"
+    },
+    "uslovi": {
+      "description": "Privatnost, cena, početak rada i kontakt.",
+      "start": "osnove"
+    }
+  },
+  "faces": {
+    "poppins": {
+      "family": "Poppins",
+      "href": "https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&display=swap"
+    }
+  },
+  "designSystems": []
+}

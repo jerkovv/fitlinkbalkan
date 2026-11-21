@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FitLink - Prezentacija</title>
+<meta name="description" content="Šta je FitLink i šta sve može: šta vidi trener, šta vidi vežbač, na pravim ekranima iz aplikacije.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0B0A10">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FitLink">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:url" content="https://fitlink.rs/prezentacija">
+<meta property="og:title" content="FitLink - Prezentacija">
+<meta property="og:description" content="Šta vidi trener, šta vidi vežbač i koliko košta. Sve na pravim ekranima iz aplikacije.">
+<meta property="og:image" content="https://fitlink.rs/og-cover-v2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+<style>
+html,body{height:100%;margin:0;background:#050409;overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+h1,h2,h3,p,ul{margin:0}
+img{display:block}
+
+/*DEK_CSS*/
+
+/* prikaz: slajd 1920x1080 se smanji da stane na ekran */
+#scena{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform-origin:50% 50%;transform:translate(-50%,-50%) scale(var(--s,1));touch-action:manipulation}
+.rot #scena{transform:translate(-50%,calc(-50% - 36px)) rotate(90deg) scale(var(--s,1))}
+#scena>section{position:absolute;left:0;top:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden;isolation:isolate;display:none}
+#scena>section.akt{display:flex;animation:pojavi .3s ease both}
+@keyframes pojavi{from{opacity:0}to{opacity:1}}
+.bg{z-index:-1}
+.pg::before{content:none}
+
+/* komande */
+.ui{position:fixed;z-index:10;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:6px;border-radius:28px;
+  background:rgba(21,18,28,.86);border:1px solid rgba(236,228,255,.1);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-family:'Poppins',Arial,sans-serif;transition:opacity .3s ease}
+.ui.tiho{opacity:0;pointer-events:none}
+.ui button,.ui a{width:44px;height:44px;border-radius:22px;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;color:#F6F3FB;text-decoration:none;padding:0}
+.ui button:hover,.ui a:hover{background:rgba(236,228,255,.08)}
+.ui button[disabled]{opacity:.3;cursor:default}
+.ui .glavno{background:#7C3AED}
+.ui .glavno:hover{background:#8B4DF5}
+.ui svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.ui .broj{min-width:64px;text-align:center;font-size:14px;color:#B9B2C9;font-variant-numeric:tabular-nums}
+.ui a.pdf{width:auto;padding:0 16px;font-size:14px;font-weight:600;gap:8px;display:inline-flex;align-items:center}
+.ui :focus-visible{outline:2px solid #C4A2FF;outline-offset:2px}
+.ui .okreni{display:none}
+.savet{display:none;position:fixed;left:0;right:0;top:calc(50% + 28.2vw + 18px);text-align:center;font:500 14px/1.4 'Poppins',Arial,sans-serif;color:#8A83A0;padding:0 24px}
+@media (orientation:portrait) and (max-width:820px){
+  .ui .okreni{display:grid}
+  .ui .puno{display:none}
+  body:not(.rot) .savet{display:block}
+}
+@media (max-height:480px){
+  .ui{bottom:calc(6px + env(safe-area-inset-bottom));padding:3px;gap:4px}
+  .ui button,.ui a{width:36px;height:36px}
+  .ui .broj{min-width:50px;font-size:12px}
+  .ui a.pdf{padding:0 12px;font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){#scena>section.akt,.an{animation:none!important}}
+
+/* štampa u PDF: svaki slajd je jedna strana */
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  html,body{height:auto;overflow:visible;background:#0B0A10}
+  #scena{position:static;transform:none!important;width:1920px;height:auto}
+  #scena>section{display:flex!important;position:relative;break-after:page;page-break-after:always;animation:none!important}
+  .an{animation:none!important}
+  .ui,.savet{display:none!important}
+}
+</style>
+</head>
+<body>
+<main id="scena" aria-live="polite">
+<!--SLAJDOVI-->
+</main>
+
+<p class="savet">Okreni telefon ili dodirni dugme za veći prikaz</p>
+
+<nav class="ui" id="ui" aria-label="Listanje slajdova">
+  <button type="button" id="nazad" aria-label="Prethodni slajd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <span class="broj" id="broj"></span>
+  <button type="button" class="glavno" id="dalje" aria-label="Sledeći slajd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button type="button" class="okreni" id="okreni" aria-label="Okreni prikaz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V5h4M4 5l5 5M20 15v4h-4M20 19l-5-5"/></svg></button>
+  <button type="button" class="puno" id="puno" aria-label="Ceo ekran"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <a class="pdf" href="FitLink-prezentacija.pdf" download aria-label="Preuzmi prezentaciju kao PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>PDF</a>
+</nav>
+
+<script>
+(function(){
+  var d=document, sc=d.getElementById('scena'), sl=[].slice.call(sc.children), ui=d.getElementById('ui');
+  var broj=d.getElementById('broj'), bn=d.getElementById('nazad'), bd=d.getElementById('dalje'), i=0;
+
+  function mera(){
+    var w=innerWidth, h=innerHeight, rot=d.body.classList.contains('rot');
+    var s=rot ? Math.min((h-84)/1920,w/1080) : Math.min(w/1920,h/1080);
+    sc.style.setProperty('--s',s);
+  }
+  function crtaj(){
+    sl.forEach(function(s,n){ s.classList.toggle('akt',n===i); s.setAttribute('aria-hidden',n===i?'false':'true'); });
+    broj.textContent=(i+1)+' / '+sl.length;
+    bn.disabled=i===0; bd.disabled=i===sl.length-1;
+    try{history.replaceState(null,'','#'+(i+1));}catch(e){}
+  }
+  function idi(k){ var n=Math.max(0,Math.min(sl.length-1,i+k)); if(n!==i){i=n;crtaj();} }
+  function na(n){ i=Math.max(0,Math.min(sl.length-1,n)); crtaj(); }
+
+  bn.addEventListener('click',function(){idi(-1);});
+  bd.addEventListener('click',function(){idi(1);});
+  d.getElementById('okreni').addEventListener('click',function(){ d.body.classList.toggle('rot'); mera(); budi(); });
+  d.getElementById('puno').addEventListener('click',function(){
+    var e=d.documentElement;
+    if(d.fullscreenElement){d.exitFullscreen();} else if(e.requestFullscreen){e.requestFullscreen();}
+  });
+
+  addEventListener('keydown',function(e){
+    if(e.metaKey||e.ctrlKey||e.altKey)return;
+    var k=e.key;
+    if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'||k===' '||k==='Enter'){e.preventDefault();idi(1);}
+    else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'||k==='Backspace'){e.preventDefault();idi(-1);}
+    else if(k==='Home'){e.preventDefault();na(0);}
+    else if(k==='End'){e.preventDefault();na(sl.length-1);}
+    else if(k==='f'||k==='F'){d.getElementById('puno').click();}
+  });
+
+  var brava=0;
+  addEventListener('wheel',function(e){
+    var dy=Math.abs(e.deltaY)>=Math.abs(e.deltaX)?e.deltaY:e.deltaX;
+    if(Math.abs(dy)<25)return; var sad=Date.now(); if(sad<brava)return; brava=sad+850; idi(dy>0?1:-1);
+  },{passive:true});
+
+  // prst: prevlačenje menja slajd, dodir na levu ili desnu polovinu takođe
+  var x0=null,y0=0,t0=0;
+  sc.addEventListener('touchstart',function(e){ if(e.touches.length===1){x0=e.touches[0].clientX;y0=e.touches[0].clientY;t0=Date.now();} },{passive:true});
+  sc.addEventListener('touchend',function(e){
+    if(x0===null)return; var t=e.changedTouches[0], dx=t.clientX-x0, dy=t.clientY-y0, rot=d.body.classList.contains('rot'); x0=null;
+    var duz=rot?dy:dx, pop=rot?dx:dy;
+    if(Math.abs(duz)>40&&Math.abs(duz)>Math.abs(pop)*1.2){idi(duz<0?1:-1);return;}
+    if(Math.abs(dx)<10&&Math.abs(dy)<10&&Date.now()-t0<400){
+      var p=rot?t.clientY/innerHeight:t.clientX/innerWidth; idi(p>.5?1:-1);
+    }
+  },{passive:true});
+  sc.addEventListener('click',function(e){
+    if(matchMedia('(hover:none)').matches)return;
+    idi(e.clientX/innerWidth>.5?1:-1);
+  });
+
+  // komande se sakriju kad se ništa ne dira, a vrate se na pokret miša ili dodir
+  var tm; function budi(){ ui.classList.remove('tiho'); clearTimeout(tm); tm=setTimeout(function(){ if(ui.matches(':hover')||matchMedia('(orientation:portrait) and (max-width:820px)').matches) return; ui.classList.add('tiho'); },3200); }
+  addEventListener('mousemove',budi); addEventListener('keydown',budi); addEventListener('touchstart',budi,{passive:true}); ui.addEventListener('focusin',budi); budi();
+
+  addEventListener('resize',mera); addEventListener('orientationchange',function(){ d.body.classList.remove('rot'); setTimeout(mera,60); });
+  var h=parseInt((location.hash||'').slice(1),10); if(h>=1&&h<=sl.length) i=h-1;
+  mera(); crtaj();
+})();
+</script>
+</body>
+</html>
