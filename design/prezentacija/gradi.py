@@ -53,6 +53,7 @@ BLOB = {
  '70fc8ed793867d70d1cf80b575558aea':'tel2-t-uzivo-spisak.webp',
  '425343df1a6f9ce82aae461b04c0707e':'tel2-t-vezbaci.webp',
  '1e87aec9ab2a279abd066a3bddd276fd':'web-pocetna.webp',
+ '3efb392a2f66d8b5b9a4c1d8bca44a44':'tel2-a-zavrsen.webp',
 }
 K = os.environ.get('DEK') or (f'{OVDE}/deck/project' if os.path.exists(f'{OVDE}/deck/project') else f'{OVDE}/deck')
 dek = json.load(open(f'{K}/deck.json'))

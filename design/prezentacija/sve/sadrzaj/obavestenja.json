@@ -1,0 +1,485 @@
+{
+ "naziv": "Obaveštenja",
+ "uloga": "Obaveštenja",
+ "uloga_klasa": "n",
+ "podela": {
+  "nadnaslov": "Šesti deo",
+  "naslov": "Niko više\n*ne zaboravi*",
+  "uvod": "Aplikacija sama podseća trenera i klijente na termine, uplate i članarine.",
+  "teme": [
+   "Šta stiže treneru",
+   "Podsetnici za trenera",
+   "Podsetnici za klijente",
+   "Šta stiže vežbaču",
+   "Mejlovi"
+  ],
+  "ekrani": [
+   {
+    "slika": "86-t-pred-termin.webp",
+    "w": 340,
+    "poz": "left:0;top:128px;z-index:1;"
+   },
+   {
+    "slika": "87-t-kada-stize.webp",
+    "w": 340,
+    "poz": "left:486px;top:128px;z-index:1;"
+   },
+   {
+    "slika": "85-t-notifikacije.webp",
+    "w": 400,
+    "poz": "left:213px;top:60px;z-index:2;"
+   }
+  ],
+  "beleske": "Šesti deo su obaveštenja i mejlovi."
+ },
+ "slajdovi": [
+  {
+   "broj": 85,
+   "id": "o-treneru",
+   "raspored": "tri",
+   "istaknut": true,
+   "oznaka": "Šta stiže treneru",
+   "naslov": "Sve što se desi kod klijenata, *stiže do tebe*",
+   "uvod": "Svako obaveštenje vodi pravo na mesto gde treba nešto da uradiš. Za svaku vrstu imaš svoj prekidač.",
+   "uz": [
+    {
+     "naslov": "Termini",
+     "stavke": [
+      "Rezervacija",
+      "Otkazivanje",
+      "Lista čekanja",
+      "Podsetnik za termin",
+      "Pregled dana",
+      "Sutrašnji termini"
+     ]
+    },
+    {
+     "naslov": "Treninzi i poruke",
+     "stavke": [
+      "Završen trening",
+      "Lični rekord",
+      "Poruka vežbača"
+     ]
+    },
+    {
+     "naslov": "Novac",
+     "stavke": [
+      "Zahtev za članarinu",
+      "Vežbač potvrdio uplatu",
+      "Istekla članarina"
+     ]
+    },
+    {
+     "naslov": "Tvoja FitLink pretplata",
+     "stavke": [
+      "Uskoro ističe",
+      "Pretplata istekla",
+      "Plaćanje pretplate nije prošlo"
+     ]
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "85-t-detalj.webp",
+     "natpis": "Detalj"
+    },
+    {
+     "slika": "85-t-notifikacije.webp",
+     "natpis": "Obaveštenja"
+    },
+    {
+     "slika": "85-t-sta-ti-stize.webp",
+     "natpis": "Šta ti stiže"
+    }
+   ],
+   "pokriva": {
+    "6.1": {
+     "Notifikacije trenera": "Svako obaveštenje vodi pravo",
+     "Rezervacija": "Rezervacija",
+     "Otkazivanje": "Otkazivanje",
+     "Lista čekanja (trener)": "Lista čekanja",
+     "Završen trening": "Završen trening",
+     "Lični rekord": "Lični rekord",
+     "Poruka vežbača": "Poruka vežbača",
+     "Zahtev za članarinu": "Zahtev za članarinu",
+     "Vežbač potvrdio uplatu": "Vežbač potvrdio uplatu",
+     "Istekla članarina": "Istekla članarina",
+     "FitLink pretplata": "Uskoro ističe",
+     "Pretplata istekla": "Pretplata istekla",
+     "Plaćanje pretplate nije prošlo": "Plaćanje pretplate nije prošlo",
+     "Podsetnik za termin": "Podsetnik za termin",
+     "Pregled dana": "Pregled dana",
+     "Sutrašnji termini": "Sutrašnji termini"
+    },
+    "6.2": {
+     "Šta ti stiže": "Šta ti stiže",
+     "Prekidači: Nova rezervacija, Otkazan termin, Lista čekanja": "Nova rezervacija",
+     "Prekidači: Završen trening, Novi lični rekord": "Novi lični rekord",
+     "Prekidač: Nova poruka": "Nova poruka",
+     "Prekidači: Zahtev za članarinu, Potvrđena uplata, Istekla članarina": "Potvrđena uplata"
+    }
+   },
+   "beleske": "Trener više ne mora da proverava ko je šta uradio. Rezervacije, otkazivanja, završeni treninzi, rekordi, poruke i uplate stižu kao obaveštenja, a svako vodi tačno tamo gde treba da reaguje. Sam bira šta želi da dobija."
+  },
+  {
+   "broj": 86,
+   "id": "o-podsetnici-trener",
+   "raspored": "kaskada",
+   "obrnuto": true,
+   "oznaka": "Podsetnici za trenera",
+   "naslov": "Podsetnik stigne *pre svakog termina*",
+   "tacke": [
+    {
+     "naslov": "Koliko ranije",
+     "tekst": "Od 5 minuta do 2 sata pre termina, ili u svoje vreme. Može do tri podsetnika."
+    },
+    {
+     "naslov": "Jedna za sve ili po terminu",
+     "tekst": "Svi koji počinju u isto vreme stižu u jednoj poruci, ili svaki trening posebno."
+    },
+    {
+     "naslov": "Napomene o klijentu",
+     "tekst": "U podsetniku piše ko nije platio, kome članarina ističe i ko dolazi prvi put."
+    },
+    {
+     "naslov": "Jutarnji i večernji pregled",
+     "tekst": "Ujutru koliko termina imaš danas, a uveče šta te čeka sutra."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Podsetnik pred termin",
+     "Za koje treninge",
+     "Ovako stiže: živ primer"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "86-t-pred-termin.webp",
+     "natpis": "Pred termin"
+    },
+    {
+     "slika": "86-t-kako-stize.webp",
+     "natpis": "Kako da stiže"
+    },
+    {
+     "slika": "86-t-pregled-dana.webp",
+     "natpis": "Pregled dana"
+    }
+   ],
+   "pokriva": {
+    "6.3": {
+     "Podsetnici za termine": "Podsetnik stigne",
+     "Podsetnik pred termin": "Podsetnik pred termin",
+     "Koliko ranije": "Koliko ranije",
+     "Jedna za sve": "Jedna za sve",
+     "Po terminu": "po terminu",
+     "Napomene o klijentu": "Napomene o klijentu",
+     "Za koje treninge": "Za koje treninge",
+     "Jutarnji pregled": "Jutarnji",
+     "Večernji pregled za sutra": "večernji pregled",
+     "Ovako stiže": "Ovako stiže"
+    }
+   },
+   "beleske": "Trener bira koliko ranije ga aplikacija podseća na termin i da li želi jednu poruku za sve ili posebnu za svaki trening. U podsetniku odmah vidi ko nije platio i ko dolazi prvi put. Ujutru dobije pregled dana, a uveče pregled sutrašnjih termina."
+  },
+  {
+   "broj": 87,
+   "id": "o-podsetnici-klijent",
+   "raspored": "koraci",
+   "oznaka": "Podsetnici za klijente",
+   "naslov": "Klijent ne zaboravi trening, *a ti nikome ne pišeš*",
+   "uvod": "Podesiš jednom, a podsetnik svakom klijentu stiže sam.",
+   "ekrani": [
+    {
+     "slika": "87-t-kada-stize.webp",
+     "natpis": "Izabereš kada",
+     "opis": "Sati pre treninga, dan ranije, veče pre ili ujutru."
+    },
+    {
+     "slika": "87-t-rok-poruka.webp",
+     "natpis": "Dodaš svoju poruku",
+     "opis": "Kratak tekst do 140 znakova, a uz njega i rok za otkazivanje."
+    },
+    {
+     "slika": "87-t-poruka-klijentima.webp",
+     "natpis": "Klijent dobije podsetnik",
+     "opis": "Za svaku vrstu treninga sam biraš da li se šalje."
+    }
+   ],
+   "pokriva": {
+    "6.4": {
+     "Šalji podsetnike klijentima": "Šalji podsetnike klijentima",
+     "Pred termin (klijenti)": "Pred termin",
+     "Dan pre u isto vreme": "Dan pre u isto vreme",
+     "Veče pre": "veče pre",
+     "Ujutru na dan termina": "Ujutru na dan termina",
+     "Rok za otkazivanje u podsetniku": "rok za otkazivanje",
+     "Poruka klijentima": "Dodaš svoju poruku",
+     "Za koje treninge (klijenti)": "Za svaku vrstu treninga",
+     "Ovako stiže vežbaču": "Ovako stiže vežbaču"
+    }
+   },
+   "beleske": "Jedan prekidač uključuje podsetnike za sve klijente. Trener bira kada stižu, a može da doda svoju poruku, na primer da ponesu peškir. Podsetnik klijentu kaže i do kada može da otkaže bez gubitka treninga. Trener ne mora nikome da piše."
+  },
+  {
+   "broj": 88,
+   "id": "o-vezbacu",
+   "raspored": "dva",
+   "oznaka": "Šta stiže vežbaču",
+   "naslov": "Klijent uvek zna *šta je novo*",
+   "tacke": [
+    {
+     "naslov": "Sledeći trening na vrhu",
+     "tekst": "Čim otvori obaveštenja, vidi kada ga čeka sledeći termin."
+    },
+    {
+     "naslov": "Svako vodi na pravo mesto",
+     "tekst": "Jedan dodir ga odvede na program, ishranu, termin ili članarinu."
+    }
+   ],
+   "uz": [
+    {
+     "naslov": "Od trenera",
+     "stavke": [
+      "Nov program",
+      "Plan ishrane",
+      "Poruka trenera",
+      "Obaveštenje od trenera",
+      "Upisan na termin",
+      "Termin otkazan",
+      "Podsetnik za trening"
+     ]
+    },
+    {
+     "naslov": "Članarina",
+     "stavke": [
+      "Članarina ističe",
+      "Članarina istekla",
+      "Potrošen paket",
+      "Članarina aktivirana",
+      "Zahtev odbijen"
+     ]
+    },
+    {
+     "naslov": "Još",
+     "stavke": [
+      "Oslobodilo se mesto",
+      "Trening još traje",
+      "Uključi obaveštenja, ako su ugašena"
+     ]
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "88-v-notifikacije.webp",
+     "natpis": "Obaveštenja"
+    },
+    {
+     "slika": "88-v-detalj.webp",
+     "natpis": "Jedno obaveštenje"
+    }
+   ],
+   "pokriva": {
+    "6.5": {
+     "Notifikacije vežbača": "Klijent uvek zna",
+     "Sledeći trening": "Sledeći trening",
+     "Uključi obaveštenja": "Uključi obaveštenja",
+     "Nov program": "Nov program",
+     "Plan ishrane (obaveštenje)": "Plan ishrane",
+     "Poruka trenera": "Poruka trenera",
+     "Obaveštenje od trenera": "Obaveštenje od trenera",
+     "Članarina ističe": "Članarina ističe",
+     "Članarina istekla": "Članarina istekla",
+     "Potrošen paket": "Potrošen paket",
+     "Članarina aktivirana": "Članarina aktivirana",
+     "Zahtev odbijen": "Zahtev odbijen",
+     "Termin otkazan": "Termin otkazan",
+     "Upisan na termin": "Upisan na termin",
+     "Lista čekanja: oslobodilo se mesto": "Oslobodilo se mesto",
+     "Podsetnik za trening": "Podsetnik za trening",
+     "Trening još traje": "Trening još traje"
+    }
+   },
+   "beleske": "Klijent na jednom mestu vidi sve što ga se tiče: nov program, plan ishrane, poruke, podsetnike i stanje članarine. Ako se u punom terminu oslobodi mesto, odmah to sazna."
+  },
+  {
+   "broj": 89,
+   "id": "o-mejl-vezbac",
+   "raspored": "mejlovi",
+   "oznaka": "Mejlovi vežbaču",
+   "naslov": "Važne stvari stižu *i na mejl*",
+   "uvod": "Pozivnica, potvrda članarine i podsetnik pred istek. Ono što trener pošalje svima, klijentu stiže i na mejl.",
+   "ekrani": [
+    {
+     "vrsta": "mejl",
+     "slika": "89-m-pozivnica.webp",
+     "w": 570,
+     "h": 624,
+     "natpis": "Pozivnica",
+     "opis": "Sa šestocifrenim kodom za ulazak u aplikaciju."
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "89-m-clanarina-aktivna.webp",
+     "w": 570,
+     "h": 624,
+     "natpis": "Članarina je aktivna",
+     "opis": "Plan, broj treninga i datum važenja."
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "89-m-clanarina-istice.webp",
+     "w": 570,
+     "h": 624,
+     "natpis": "Članarina uskoro ističe",
+     "opis": "Jedan mejl u poslednja tri dana."
+    }
+   ],
+   "pokriva": {
+    "6.6": {
+     "Pozivnica": "Pozivnica",
+     "Tvoja članarina je aktivna": "Članarina je aktivna",
+     "Članarina ti ističe": "Članarina uskoro ističe",
+     "Obaveštenje od trenera mejlom": "klijentu stiže i na mejl"
+    }
+   },
+   "beleske": "Klijent dobija mejl kad ga trener pozove, kad mu se članarina aktivira i kad se bliži istek. Poruka koju trener pošalje svima stiže i na mejl, pa je vidi i onaj ko ne otvara aplikaciju često."
+  },
+  {
+   "broj": 90,
+   "id": "o-mejl-proba",
+   "raspored": "scena",
+   "oznaka": "Mejlovi treneru",
+   "naslov": "Tokom probe trener *nije prepušten sam sebi*",
+   "tacke": [
+    {
+     "naslov": "Potvrda naloga",
+     "tekst": "Link kojim trener aktivira nalog."
+    },
+    {
+     "naslov": "Tvojih 30 dana je počelo",
+     "tekst": "Dobrodošlica sa prva tri koraka: pozovi klijente, napravi program, otvori termine."
+    },
+    {
+     "naslov": "Još 7 dana probe",
+     "tekst": "Pregled šta je do sada uradio, sa posebnom verzijom za onog ko još nema klijente."
+    },
+    {
+     "naslov": "Proba ističe za 3 dana, pa danas",
+     "tekst": "Na vreme zna kako da nastavi."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Kod za novu lozinku"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "mejl",
+     "slika": "90-m-dobrodoslica.webp",
+     "w": 536,
+     "h": 420,
+     "poz": "left:0;top:12px;"
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "90-m-proba-7-dana.webp",
+     "w": 536,
+     "h": 420,
+     "poz": "left:560px;top:12px;"
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "90-m-proba-3-dana.webp",
+     "w": 536,
+     "h": 420,
+     "poz": "left:0;top:456px;"
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "90-m-proba-danas.webp",
+     "w": 536,
+     "h": 420,
+     "poz": "left:560px;top:456px;"
+    }
+   ],
+   "pokriva": {
+    "6.7": {
+     "Potvrda naloga": "Potvrda naloga",
+     "Kod za novu lozinku": "Kod za novu lozinku",
+     "Tvojih 30 dana je počelo": "Tvojih 30 dana je počelo",
+     "Još 7 dana probe": "Još 7 dana probe",
+     "Proba ističe za 3 dana": "Proba ističe za 3 dana",
+     "Proba ističe danas": "pa danas"
+    }
+   },
+   "beleske": "Od prvog dana trener dobija mejlove koji ga vode kroz aplikaciju. Prvi kaže šta da uradi odmah, a sledeći pokazuju šta je uradio i koliko je probe ostalo. Tako niko ne ostane iznenađen krajem probe."
+  },
+  {
+   "broj": 91,
+   "id": "o-mejl-pretplata",
+   "raspored": "mejlovi",
+   "oznaka": "Mejlovi treneru",
+   "naslov": "Posle probe, *jasno šta je sledeće*",
+   "uvod": "Potvrda kad se pretplata pokrene, podsetnik pred njen istek i dva mejla za trenera koji još nije počeo. Od podsetnika se odjavljuje jednim klikom.",
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "FitLink pretplata ističe",
+     "FitLink pretplata je istekla",
+     "Odjava od podsetnika"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "mejl",
+     "slika": "91-m-proba-istekla.webp",
+     "w": 424,
+     "h": 560,
+     "natpis": "Proba je istekla",
+     "opis": "Podaci su sačuvani."
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "91-m-pretplata-aktivna.webp",
+     "w": 424,
+     "h": 560,
+     "natpis": "Pretplata je aktivna",
+     "opis": "Pregled svega što dobija."
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "91-m-povratak-1.webp",
+     "w": 424,
+     "h": 560,
+     "natpis": "Tvoj nalog čeka",
+     "opis": "Tri sata posle potvrde."
+    },
+    {
+     "vrsta": "mejl",
+     "slika": "91-m-povratak-2.webp",
+     "w": 424,
+     "h": 560,
+     "natpis": "Sveska, Viber i Excel",
+     "opis": "Poslednji podsetnik, posle tri dana."
+    }
+   ],
+   "pokriva": {
+    "6.7": {
+     "Proba je istekla, tvoji podaci su sačuvani": "Podaci su sačuvani",
+     "Pretplata je aktivna": "Pretplata je aktivna",
+     "FitLink pretplata ističe": "FitLink pretplata ističe",
+     "FitLink pretplata je istekla": "FitLink pretplata je istekla",
+     "Tvoj nalog čeka još jedan korak": "Tvoj nalog čeka",
+     "Sveska, Viber i Excel, ili jedna aplikacija": "Sveska, Viber i Excel",
+     "Odjava od podsetnika": "Odjava od podsetnika"
+    }
+   },
+   "beleske": "I kad proba istekne, podaci ostaju sačuvani. Kad trener pokrene pretplatu, dobije potvrdu sa pregledom svega što ima. Onaj ko se registrovao a nije počeo dobija dva kratka podsetnika, i može da se odjavi jednim klikom."
+  }
+ ]
+}

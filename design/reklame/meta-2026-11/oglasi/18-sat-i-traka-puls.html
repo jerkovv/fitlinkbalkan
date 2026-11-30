@@ -1,0 +1,32 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 18: pitanje je prigovor (krupno, sivo), naslov je odgovor. Dokaz je jedan: zonski merac na kom kao izvor pulsa pise Polar.
+   Na slici nema sata i nigde ne pise Apple Watch. */
+.pitanje{font-size:48px;font-weight:500;letter-spacing:-.02em;color:#B9B2C9;line-height:1.1}
+.o18 .mer{filter:drop-shadow(0 30px 46px rgba(5,4,8,.55))}
+</style>
+</head><body><script>
+// Merac iz TrenerUzivoDetaljView: natpis je "Puls · <izvor>", a cip dole nosi ime uredjaja i bateriju.
+// Za grudnu traku aplikacija ispisuje "Polar" (VezbacUzivo.nazivUredjaja).
+const merac = FK.merac('mr').replace('PULS · APPLE WATCH', 'PULS · POLAR').replace('>Apple Watch</span>', '>Polar</span>');
+const Z = 2.4, W = 300 * Z;
+const r = R.platno({ sjaj: [[780, 1010, 1200]] });
+r.classList.add('o18');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:160px;width:936px">
+    <div class="pitanje">Klijent nema sat?</div>
+    <div class="nas" style="margin-top:12px;font-size:100px;white-space:nowrap">Puls stiže i <em>sa trake</em></div>
+    <div class="pod" style="margin-top:22px;font-size:31px;white-space:nowrap">Polar ili Garmin traka radi uz iPhone i uz Android</div>
+  </div>
+  ${R.kartica(merac, { x: (1080 - W) / 2, y: 434, z: Z }).replace('class="kar"', 'class="kar mer"')}
+  ${R.dno()}
+`);
+R.gotovo(() => FK.meracAnim('mr', 1));
+</script></body></html>

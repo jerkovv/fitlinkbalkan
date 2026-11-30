@@ -1,0 +1,29 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* oblacic: poruka koju trener kuca (boje i oblik kao HAOS.poruke, "out") */
+.obl{position:absolute;right:72px;top:176px;width:790px;padding:38px 48px 42px;border-radius:58px;border-bottom-right-radius:12px;
+  background:#3A3546;box-shadow:inset 0 0 0 1px rgba(255,255,255,.09),0 34px 70px rgba(0,0,0,.5);
+  font:500 60px/1.2 Pop;letter-spacing:-.022em;color:#F6F3FB;transform:rotate(-2.2deg);transform-origin:100% 100%}
+.obl i{display:inline-block;width:5px;height:.92em;border-radius:3px;background:#C4A2FF;vertical-align:-.1em;margin-left:10px}
+</style>
+</head><body><script>
+// Jedan izvor svetla: iza obavestenja koje salje aplikacija (dole desno). Oblacic gore ostaje u mraku, kao stari nacin.
+const r = R.platno({ sjaj: [[1200, 1380, 1300]] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="obl">Ćao, samo da te podsetim, članarina ti ističe u petak<i></i></div>
+  <div class="aps" style="left:72px;top:540px;width:936px">
+    <div class="nas" style="font-size:104px">Ovu poruku više<br><em>ne šalješ ti</em></div>
+    <div class="pod" style="margin-top:26px">Klijentu stiže podsetnik 3 dana pre isteka<br>i na dan isteka</div>
+  </div>
+  ${R.kartica(FK.notifikacija('n1', 'Članarina ističe za 3 dana', 'Paket Mesečna 8 važi do 20.11. Produži je na vreme da treninzi idu bez pauze.', 360), { x: 72, y: 940, z: 2.3 })}
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

@@ -1,0 +1,295 @@
+{
+ "napomena": "Pravi ekrani iz koda, snimljeni van mreže sa izmišljenim podacima (Studio Forma, trener Marko Jovanović). Nalog je otključan. Sat u snimcima dashboarda i pretplate je utorak 24.11.2026. u 17:35, da kalendar i uživo budu puni. Sve slike su široke 2000 px.",
+ "slajdovi": {
+  "3": [
+   {
+    "fajl": "03-w-pocetna.webp",
+    "opis": "Web Početna: brojke studija, ko trenira uživo, današnji raspored, prihod i Tvoj studio"
+   }
+  ],
+  "34": [
+   {
+    "fajl": "34-w-javna-stranica.webp",
+    "opis": "Javna stranica trenera /t/studio-forma: bio, specijalnosti, paketi i dugme Postani moj vežbač. Stvarni izgled stranice je svetao, nije Ponoć"
+   }
+  ],
+  "69": [
+   {
+    "fajl": "69-w-pocetna.webp",
+    "opis": "Početna na računaru: Aktivni vežbači, Današnji raspored i sve pločice Tvog studija"
+   },
+   {
+    "fajl": "69-w-uredi-pocetnu.webp",
+    "opis": "Uređuješ početnu: redosled prevlačenjem, oko za sakrivanje, Vrati kako je bilo"
+   }
+  ],
+  "70": [
+   {
+    "fajl": "70-w-uzivo.webp",
+    "opis": "Trenira uživo: zone pulsa, prosečan puls u sali, spisak sa krivama i detalj Luke pored spiska"
+   },
+   {
+    "fajl": "70-w-ceo-trening.webp",
+    "opis": "Ceo trening uživo: trenutna vežba, serije sa Prošli put, puls 10 minuta i brze poruke"
+   }
+  ],
+  "71": [
+   {
+    "fajl": "71-w-vezbaci.webp",
+    "opis": "Vežbači: redovnost, Javi se vežbačima, poslate pozivnice, filteri i tabela članarina"
+   }
+  ],
+  "72": [
+   {
+    "fajl": "72-w-profil.webp",
+    "opis": "Profil klijenta: trenira sada, statistika, beleška, program, ishrana i kontakt"
+   },
+   {
+    "fajl": "72-w-merenja.webp",
+    "opis": "Profil klijenta, niže: Merenja sa poređenjem dva datuma i kartica Članarina"
+   }
+  ],
+  "73": [
+   {
+    "fajl": "73-w-kalendar.webp",
+    "opis": "Kalendar: mesec, nedelja, pregled dana i termini sa popunjenošću"
+   },
+   {
+    "fajl": "73-w-termin.webp",
+    "opis": "Detalj termina: ko dolazi, lista čekanja i Otkaži termin za ovaj dan"
+   }
+  ],
+  "74": [
+   {
+    "fajl": "74-w-termini.webp",
+    "opis": "Nedeljni šablon: mreža dana i sati sa vrstama treninga"
+   }
+  ],
+  "75": [
+   {
+    "fajl": "75-w-biblioteka.webp",
+    "opis": "Biblioteka vežbi: pretraga, filteri po mišiću i kartice sa ilustracijom. Brojač vežbi je namerno van kadra"
+   }
+  ],
+  "76": [
+   {
+    "fajl": "76-w-program.webp",
+    "opis": "Uređivač programa: dani, statistika dana, otvorena vežba sa serijama, kg i ponavljanjima"
+   },
+   {
+    "fajl": "76-w-tip-serije.webp",
+    "opis": "Izbor tipa serije: svih 11 tipova i Ukloni seriju"
+   }
+  ],
+  "77": [
+   {
+    "fajl": "77-w-ishrana.webp",
+    "opis": "Uređivač ishrane: dani, obroci, namirnice u gramima i na komad, kalorije i makroi prema cilju"
+   }
+  ],
+  "78": [
+   {
+    "fajl": "78-w-finansije.webp",
+    "opis": "Finansije: ovaj mesec, ukupno, aktivne članarine, prihod po mesecima i raspodela po paketima"
+   },
+   {
+    "fajl": "78-w-finansije-klijenti.webp",
+    "opis": "Finansije, niže: Top klijenti, članarine na isteku i poslednje uplate"
+   }
+  ],
+  "79": [
+   {
+    "fajl": "79-w-uplate.webp",
+    "opis": "Uplate: zahtevi na čekanju, keš ili račun, Potvrdi i Odbij"
+   },
+   {
+    "fajl": "79-w-clanarine.webp",
+    "opis": "Tabela članarina: filteri, poredak, istek, potrošeni treninzi i aktivnost za 30 dana"
+   }
+  ],
+  "80": [
+   {
+    "fajl": "80-w-paketi.webp",
+    "opis": "Paketi članarina: cenovnik sa cenom po treningu i po danu"
+   },
+   {
+    "fajl": "80-w-novi-paket.webp",
+    "opis": "Prozor Novi paket sa računanjem cene po treningu"
+   }
+  ],
+  "81": [
+   {
+    "fajl": "81-w-poruke.webp",
+    "opis": "Poruke: spisak razgovora levo, otvoren čet i brzi odgovori desno"
+   }
+  ],
+  "82": [
+   {
+    "fajl": "82-w-objave.webp",
+    "opis": "Objave: gotove kartice, poslednji rekordi i treninzi spremni za deljenje"
+   },
+   {
+    "fajl": "82-w-objave-kartica.webp",
+    "opis": "Uređivač kartice Moj mesec: veliki pregled, format, stil, boja i raspored"
+   }
+  ],
+  "83": [
+   {
+    "fajl": "83-w-podsetnici.webp",
+    "opis": "Podsetnici za klijente: kada stižu, rok za otkazivanje, poruka i pregled kako stiže vežbaču"
+   }
+  ],
+  "84": [
+   {
+    "fajl": "84-w-profil.webp",
+    "opis": "Profil trenera: brojke, pretplata, osnovni podaci i pravila rezervacija"
+   },
+   {
+    "fajl": "84-w-profil-studio.webp",
+    "opis": "Profil, niže: specijalnosti, javna stranica sa linkom i uplata na račun"
+   }
+  ],
+  "89": [
+   {
+    "fajl": "89-m-pozivnica.webp",
+    "opis": "Mejl vežbaču: pozivnica sa kodom"
+   },
+   {
+    "fajl": "89-m-clanarina-aktivna.webp",
+    "opis": "Mejl vežbaču: članarina je aktivna, bez cene"
+   },
+   {
+    "fajl": "89-m-clanarina-istice.webp",
+    "opis": "Mejl vežbaču: članarina uskoro ističe, bez cene"
+   }
+  ],
+  "90": [
+   {
+    "fajl": "90-m-dobrodoslica.webp",
+    "opis": "Mejl treneru: dobrodošlica, 30 dana probe (ceo mejl, dugačak)"
+   },
+   {
+    "fajl": "90-m-proba-7-dana.webp",
+    "opis": "Mejl treneru: još 7 dana probe"
+   },
+   {
+    "fajl": "90-m-proba-3-dana.webp",
+    "opis": "Mejl treneru: proba ističe za 3 dana"
+   },
+   {
+    "fajl": "90-m-proba-danas.webp",
+    "opis": "Mejl treneru: poslednji dan probe"
+   }
+  ],
+  "91": [
+   {
+    "fajl": "91-m-proba-istekla.webp",
+    "opis": "Mejl treneru: proba je istekla, podaci su sačuvani"
+   },
+   {
+    "fajl": "91-m-pretplata-aktivna.webp",
+    "opis": "Mejl treneru: pretplata je aktivna"
+   },
+   {
+    "fajl": "91-m-povratak-1.webp",
+    "opis": "Mejl povratka 1: nalog čeka još jedan korak (ceo mejl, dugačak)"
+   },
+   {
+    "fajl": "91-m-povratak-2.webp",
+    "opis": "Mejl povratka 2: sveska, Viber i Excel ili jedna aplikacija (ceo mejl, dugačak)"
+   }
+  ],
+  "92": [
+   {
+    "fajl": "92-s-cena.webp",
+    "opis": "fitlink.rs, odeljak Cena: 49 EUR mesečno, 349 EUR godišnje, sve uključeno"
+   }
+  ],
+  "93": [
+   {
+    "fajl": "93-s-izaberi-plan.webp",
+    "opis": "fitlink.rs/pretplata na probi: preostali dani i izbor mesečnog ili godišnjeg plana"
+   }
+  ],
+  "94": [
+   {
+    "fajl": "94-s-proba-sa-karticom.webp",
+    "opis": "Stanje: proba sa izabranim planom i datumom prve naplate"
+   },
+   {
+    "fajl": "94-s-naplata-nije-uspela.webp",
+    "opis": "Stanje: naplata nije uspela, pristup još traje"
+   },
+   {
+    "fajl": "94-s-otkazana.webp",
+    "opis": "Stanje: pretplata je otkazana, pristup do datuma"
+   },
+   {
+    "fajl": "94-s-proba-istekla.webp",
+    "opis": "Stanje: proba je istekla, izbor plana"
+   },
+   {
+    "fajl": "94-s-istekla.webp",
+    "opis": "Stanje: pretplata je istekla, izbor plana"
+   },
+   {
+    "fajl": "95-s-kartice-fakture.webp",
+    "opis": "Stanje: pretplata je aktivna (isti snimak kao slajd 95)"
+   }
+  ],
+  "95": [
+   {
+    "fajl": "95-s-kartice-fakture.webp",
+    "opis": "fitlink.rs/pretplata, aktivan nalog: kartice, fakture, prelazak na godišnju i otkazivanje"
+   }
+  ],
+  "97": [
+   {
+    "fajl": "97-s-prijava.webp",
+    "opis": "Sajt: prijava za trenere"
+   },
+   {
+    "fajl": "97-s-zaboravljena.webp",
+    "opis": "Sajt: zaboravljena šifra"
+   },
+   {
+    "fajl": "97-s-brisanje-naloga.webp",
+    "opis": "Sajt: javna stranica Brisanje naloga (cela stranica, dugačka)"
+   }
+  ]
+ },
+ "nedostaje": [
+  {
+   "slajd": 96,
+   "sta": "Nemaš aktivnu pretplatu i ekran vežbača",
+   "razlog": "Oba ekrana su na telefonu, pripadaju snimcima telefona. Web snimci su namerno otključani."
+  },
+  {
+   "slajd": 97,
+   "sta": "Registracija i Obriši nalog u aplikaciji",
+   "razlog": "Postoje samo na telefonu. Sa weba su dati prijava, zaboravljena šifra i stranica Brisanje naloga."
+  },
+  {
+   "slajd": 98,
+   "sta": "Završni slajd",
+   "razlog": "Logo i kontakt, nema ekrana."
+  },
+  {
+   "slajd": 77,
+   "sta": "Prozor Nedeljni raspored",
+   "razlog": "Izostavljen jer je u pravom prozoru opis ispod naslova odsečen (NutritionBuilder.tsx, red 1702, -mt-2)."
+  },
+  {
+   "slajd": 75,
+   "sta": "Detalj vežbe i brojač vežbi",
+   "razlog": "Lokalno ima samo 17 vežbi sa slikom, pa bi brojač potcenio biblioteku. Kadar počinje od pretrage, a detalj nije snimljen."
+  }
+ ],
+ "za_proveru": [
+  "Pozivnica kaže Kod važi 24 sata, a popis kaže sedam dana i send-invite postavlja rok od 7 dana.",
+  "brisanje-naloga.html kaže da se pretplata otkazuje u prodavnici preko koje je plaćena, a plaća se na sajtu.",
+  "Mejlovi navode 4.699 vežbi, više od 1.000 namirnica i ulazak klijenta trenerovim kodom. To su otvorene stavke iz odeljka Pre objave proveriti.",
+  "Blok Ambasadori je sakriven u snimcima jer je u popisu van prezentacije.",
+  "Snimci pretplate prikazuju trenutni pretplata.html, sa necommitovanom izmenom u fitlink-landing."
+ ]
+}

@@ -1,0 +1,254 @@
+<title>FitLink majice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;0,900;1,900&family=Inter:wght@400;600&family=Graduate&display=swap">
+<style>
+/* Layout: FitLink merch lookbook. Two racks (trener, vežbač); every card shows front + back of the shirt */
+:root{
+  --bg:#efedf3; --surface:#fbfafd; --fg:#141218; --muted:#5d5869; --line:#dcd7e6;
+  --violet:#8935E9; --indigo:#603EEA; --magenta:#E949AE; --accent:#7a2fe0;
+  --grad:linear-gradient(120deg,#8935E9 0%,#603EEA 55%,#E949AE 100%);
+  --f-display:"Inter Tight","Inter",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0e0c13; --surface:#18151f; --fg:#efecf5; --muted:#a59fb3; --line:#2c2737; --accent:#b07cff; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0c13; --surface:#18151f; --fg:#efecf5; --muted:#a59fb3; --line:#2c2737; --accent:#b07cff; color-scheme:dark}
+
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1280px;margin:0 auto;padding-block:36px 64px}
+header{display:grid;gap:18px;margin-bottom:28px}
+.brand{width:min(320px,70vw);height:auto;color:var(--fg)}
+h1{font-family:var(--f-display);font-weight:900;font-style:italic;font-size:clamp(48px,9vw,112px);line-height:.88;letter-spacing:-.03em;margin:0;text-wrap:balance;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:0;color:var(--muted);max-width:64ch}
+.rack{margin-top:48px}
+.rack-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:10px;margin-bottom:20px;border-bottom:3px solid transparent;border-image:var(--grad) 1}
+.rack-head h2{font-family:var(--f-display);font-weight:900;font-size:46px;letter-spacing:-.02em;line-height:1;margin:0}
+.rack-head span{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:16px 10px 8px;cursor:zoom-in;border-bottom:1px solid var(--line)}
+.stage.flat{cursor:zoom-out}
+.side{display:grid;gap:4px;justify-items:center;min-width:0}
+.side svg{width:100%;height:auto;aspect-ratio:400/440;display:block}
+.stage.flat .side svg{aspect-ratio:340/420}
+.side small{font-size:12px;color:var(--muted)}
+.body{padding:14px 16px 16px;display:grid;gap:10px}
+.body h3{font-family:var(--f-display);font-weight:800;font-size:27px;letter-spacing:-.02em;line-height:1.05;margin:0}
+.body p{margin:0;color:var(--muted)}
+.swatches{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed="true"]{outline:3px solid var(--accent);outline-offset:2px}
+.sw:focus-visible,.btn:focus-visible,.stage:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.swname{font-size:13px;color:var(--muted);margin-left:4px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:0;font-size:13px}
+dt{color:var(--muted)} dd{margin:0}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:600 13px var(--f-body);background:transparent;color:var(--fg);border:1.5px solid var(--fg);border-radius:6px;padding:7px 12px;cursor:pointer}
+.btn:hover{background:var(--fg);color:var(--surface)}
+footer{margin-top:48px;color:var(--muted);font-size:13px;max-width:72ch}
+</style>
+
+<div class="wrap">
+  <header>
+    <svg class="brand" id="hdr-mark" viewBox="0 0 1012.12 152.08" aria-label="FitLink"></svg>
+    <h1>Majice za trenere i vežbače</h1>
+    <p>Deset dizajna na originalnom FitLink znaku, wordmarku i brend gradijentu. Svaka kartica pokazuje prednju i zadnju stranu. Klikni majice da vidiš ravan print, a krugove da promeniš boju materijala.</p>
+  </header>
+
+  <section class="rack" aria-labelledby="h-trener">
+    <div class="rack-head"><h2 id="h-trener">Trener</h2><span>FitLink Coach linija</span></div>
+    <div class="grid" id="g-trener"></div>
+  </section>
+
+  <section class="rack" aria-labelledby="h-vezbac">
+    <div class="rack-head"><h2 id="h-vezbac">Vežbač</h2><span>Za članove koji treniraju preko aplikacije</span></div>
+    <div class="grid" id="g-vezbac"></div>
+  </section>
+
+  <footer>Znak i wordmark su originalni vektori iz FitLink aplikacije. Tekst je u fontu Inter Tight (brend font), a koledž dizajn u fontu Graduate. Gradijent se štampa digitalno (DTG); jednobojne verzije idu na sitoštampu. „Kopiraj“ daje SVG u odabranim bojama, spreman za štampariju.</footer>
+</div>
+
+<script>
+/* Brand vectors, copied from src/components/BrandMark.tsx */
+const GP="M662.2.44l-142.2,81.41v76.48l117.57-67.31,99.98,174.63-255.11,146.05c-10.340,5.920-19.44,1.930-22.88-.06-3.430-1.990-11.420-7.910-11.420-19.820v-36.17s198.53-113.66,198.53-113.66l-32.97-57.6-165.59,94.8-.02-79.69.05-.03v-76.48l-.09.05c-.61-31.48-17.15-59.58-44.49-75.43-27.86-16.15-61.18-16.24-89.130-.24L0,227.37l165.92,289.83,150.04-85.9v-76.48l-125.42,71.8-99.98-174.63L347.39,104.97c10.34-5.92,19.44-1.93,22.87.06,3.43,1.99,11.42,7.91,11.42,19.82v36.17s-189.19,108.31-189.19,108.31l32.97,57.6,156.25-89.45.02,79.69-.23.13v76.48l.27-.15c.61,31.48,17.15,59.58,44.49,75.43,27.86,16.15,61.18,16.24,89.13.24l312.71-179.02L662.2.44Z";
+const WM=`<path d="M985.49,19.31h-4.73v-2.78h12.87v2.78h-4.73v11.98h-3.42v-11.98Z"/><path d="M1008.92,31.3l-.02-8.86-4.35,7.3h-1.54l-4.32-7.110v8.67h-3.21v-14.77h2.83l5.53,9.18,5.44-9.18h2.81l.04,14.77h-3.21Z"/><path d="M281.18,119.51V16.17h64.96v17.72h-45.47v24.95h41.93v17.72h-41.930v42.96h-19.49Z"/><path d="M389.55,119.51V16.17h19.49v103.34h-19.49Z"/><path d="M481.96,119.51V33.89h-30.12v-17.72h79.72v17.72h-30.12v85.63h-19.49Z"/><path d="M574.38,119.51V16.17h19.49v85.63h47.24v17.72h-66.73Z"/><path d="M683.92,119.51V16.17h19.49v103.34h-19.49Z"/><path d="M752.42,119.51V16.17h37.06l20.52,90.05h2.66V16.17h19.19v103.340h-37.06l-20.52-90.05h-2.66v90.05h-19.19Z"/><path d="M880.86,119.51V16.17h19.49v41.04h2.66l33.51-41.04h24.95l-43.11,50.93,44.58,52.41h-25.69l-34.25-41.93h-2.66v41.93h-19.49Z"/><path d="M194.88,0l-41.85,23.96v22.51l34.6-19.81,29.42,51.39-75.08,42.98c-3.04,1.74-5.72.57-6.73-.02-1.01-.59-3.36-2.33-3.36-5.83v-10.64s58.43-33.45,58.43-33.45l-9.7-16.95-48.73,27.9v-23.45s0,0,0,0v-22.51l-.03.02c-.18-9.26-5.05-17.54-13.09-22.2-8.2-4.75-18.01-4.78-26.23-.07L0,66.78l48.83,85.3,44.16-25.28v-22.51l-36.91,21.13-29.42-51.39L102.24,30.76c3.04-1.74,5.72-.57,6.73.02s3.36,2.33,3.36,5.83v10.64s-55.68,31.88-55.68,31.88l9.7,16.95,45.98-26.32v23.45s-.06.04-.06.04v22.51l.08-.04c.18,9.26,5.05,17.54,13.09,22.2,8.2,4.75,18.01,4.78,26.23.07l92.03-52.68L194.88,0Z"/>`;
+const GH=517.2/828.12, WH=152.08/1012.12;
+/* glyph at x,y with width w */
+const G=(x,y,w,f,extra='')=>`<path d="${GP}" transform="translate(${x} ${y}) scale(${(w/828.12).toFixed(5)})" fill="${f}" ${extra}/>`;
+const GS=(x,y,w,stroke,sw)=>G(x,y,w,'none',`stroke="${stroke}" stroke-width="${(sw*828.12/w).toFixed(2)}" stroke-linejoin="round"`);
+const W=(x,y,w,f)=>`<g transform="translate(${x} ${y}) scale(${(w/1012.12).toFixed(5)})" fill="${f}">${WM}</g>`;
+const IT='Inter Tight, Inter, system-ui, sans-serif', GR='Graduate, Georgia, serif';
+
+const INK={W:'#f4f2ee',K:'#141416',V:'#8935E9',M:'#E949AE',GRAD:'GRAD'};
+const SHIRTS={crna:'#141416',bela:'#f4f4f2',ljubičasta:'#2a1650',siva:'#a7a8ac'};
+
+/* Print box: 300 x 380. {I}=main ink, {J}=accent ink (may be the brand gradient), {S}=shirt, {ID}=unique id.
+   place: front | chest | neck (small under collar) | full (whole shirt, 400x440 coords) */
+const DESIGNS=[
+{group:'trener',name:'FitLink Coach',idea:'Mali gradijent znak na grudima, a na leđima ogroman znak i COACH preko cele širine. Klijent u sali odmah vidi ko je trener.',
+ colors:[['crna','W','GRAD'],['bela','K','GRAD'],['ljubičasta','W','M']],
+ front:{place:'chest',svg:()=>G(0,96,300,'{J}')},
+ back:{place:'front',svg:()=>W(40,6,220,'{I}')+G(10,66,280,'{J}')+
+  `<text x="10" y="346" font-family="${IT}" font-weight="900" font-size="120" textLength="280" lengthAdjust="spacingAndGlyphs" fill="{I}">COACH</text>
+<text x="150" y="376" font-family="${IT}" font-weight="600" font-size="19" text-anchor="middle" fill="{I}" opacity=".75">Licencirani FitLink trener</text>`}},
+
+{group:'trener',name:'Lanac',idea:'FitLink znak kao karika lanca ponovljen preko cele majice, tonski i tih. Preko toga čist wordmark. Trener je karika između klijenta i rezultata.',
+ colors:[['crna','W','GRAD'],['ljubičasta','W','W'],['bela','V','GRAD']],
+ front:{place:'full',svg:()=>pattern()+W(110,190,180,'{J}')},
+ back:{place:'full',svg:()=>pattern()+`<text x="200" y="104" font-family="${IT}" font-weight="900" font-size="34" letter-spacing="10" text-anchor="middle" fill="{J}">COACH</text>`}},
+
+{group:'trener',name:'Trener, trener, trener',idea:'Na leđima TRENER četiri puta u kurzivu: prvi red u brend boji, ostali obrisi koji blede kao da je u pokretu. Napred samo mali wordmark.',
+ colors:[['crna','W','GRAD'],['bela','K','V'],['ljubičasta','W','M']],
+ front:{place:'chest',svg:()=>W(0,166,300,'{I}')},
+ back:{place:'front',svg:()=>{let s='';[1,.75,.5,.28].forEach((o,i)=>{const y=86+i*78;
+  s+= i===0?`<text x="8" y="${y}" font-family="${IT}" font-style="italic" font-weight="900" font-size="98" textLength="284" lengthAdjust="spacingAndGlyphs" fill="{J}">TRENER</text>`
+   :`<text x="8" y="${y}" font-family="${IT}" font-style="italic" font-weight="900" font-size="98" textLength="284" lengthAdjust="spacingAndGlyphs" fill="none" stroke="{I}" stroke-width="2.4" opacity="${o}">TRENER</text>`});
+  return s+W(40,344,220,'{I}')}}},
+
+{group:'trener',name:'Plan u aplikaciji. Znoj u sali.',idea:'Telefon sa FitLink ekranom današnjeg treninga. Majica objašnjava šta trener radi sa aplikacijom bez ijedne rečenice reklame.',
+ colors:[['crna','W','GRAD'],['bela','K','GRAD'],['siva','K','V']],
+ front:{place:'front',svg:()=>`<text x="10" y="38" font-family="${IT}" font-weight="900" font-size="34" textLength="280" lengthAdjust="spacingAndGlyphs" fill="{I}">PLAN U APLIKACIJI.</text>
+<rect x="82" y="58" width="136" height="252" rx="24" fill="none" stroke="{I}" stroke-width="5"/>
+<rect x="126" y="67" width="48" height="8" rx="4" fill="{I}"/>
+<rect x="94" y="88" width="112" height="58" rx="12" fill="{J}"/>
+${G(102,98,46,'{S}')}
+<text x="198" y="112" font-family="${IT}" font-weight="600" font-size="11" text-anchor="end" fill="{S}">Danas</text>
+<text x="198" y="134" font-family="${IT}" font-weight="900" font-size="20" text-anchor="end" fill="{S}">NOGE</text>
+${[['Čučanj','5×5'],['Iskorak','3×10'],['Prese','4×12']].map((r,i)=>`<text x="98" y="${174+i*28}" font-family="${IT}" font-weight="700" font-size="14" fill="{I}">${r[0]}</text><text x="202" y="${174+i*28}" font-family="${IT}" font-weight="800" font-size="14" text-anchor="end" fill="{I}">${r[1]}</text><rect x="98" y="${182+i*28}" width="104" height="1.2" fill="{I}" opacity=".35"/>`).join('')}
+<rect x="94" y="262" width="112" height="32" rx="16" fill="{J}"/>
+<text x="150" y="282" font-family="${IT}" font-weight="800" font-size="11" text-anchor="middle" fill="{S}">ZAVRŠI TRENING</text>
+<text x="10" y="366" font-family="${IT}" font-weight="900" font-size="54" textLength="280" lengthAdjust="spacingAndGlyphs" fill="{J}">ZNOJ U SALI.</text>`},
+ back:{place:'neck',svg:()=>G(0,96,300,'{I}')}},
+
+{group:'trener',name:'Grb FitLink Coach',idea:'Okrugli klupski grb sa znakom u sredini, za trenere koji se osećaju kao deo tima, ne samo aplikacije.',
+ colors:[['crna','W','GRAD'],['ljubičasta','W','M'],['bela','K','V']],
+ front:{place:'front',svg:()=>`<circle cx="150" cy="190" r="142" fill="none" stroke="{I}" stroke-width="8"/>
+<circle cx="150" cy="190" r="100" fill="none" stroke="{I}" stroke-width="3"/>
+<path id="t{ID}" d="M42 190 A108 108 0 0 1 258 190" fill="none"/>
+<path id="b{ID}" d="M20 190 A130 130 0 0 0 280 190" fill="none"/>
+<text font-family="${IT}" font-weight="900" font-size="28" letter-spacing="4" fill="{I}" text-anchor="middle"><textPath href="#t{ID}" startOffset="50%">FITLINK COACH</textPath></text>
+<text font-family="${IT}" font-weight="800" font-size="24" letter-spacing="8" fill="{I}" text-anchor="middle"><textPath href="#b{ID}" startOffset="50%">BALKAN</textPath></text>
+<circle cx="29" cy="190" r="6" fill="{J}"/><circle cx="271" cy="190" r="6" fill="{J}"/>
+${G(80,146,140,'{J}')}`},
+ back:{place:'neck',svg:()=>G(0,96,300,'{I}')}},
+
+{group:'vezbac',name:'Linked',idea:'Veliki gradijent znak i LINKED u kurzivu. Vežbač nosi poruku da nije sam, trener mu je u telefonu.',
+ colors:[['crna','W','GRAD'],['bela','K','GRAD'],['ljubičasta','W','M']],
+ front:{place:'front',svg:()=>G(66,8,168,'{J}')+
+  `<text x="6" y="244" font-family="${IT}" font-style="italic" font-weight="900" font-size="128" textLength="288" lengthAdjust="spacingAndGlyphs" fill="{I}">LINKED</text>
+<text x="150" y="292" font-family="${IT}" font-weight="700" font-size="28" text-anchor="middle" fill="{I}">sa svojim trenerom.</text>`+W(90,330,120,'{J}')},
+ back:{place:'neck',svg:()=>G(0,96,300,'{I}')}},
+
+{group:'vezbac',name:'Dan 31',idea:'Niz dolazaka kao u aplikaciji: 30 kvadrata u brend gradijentu, današnji dan istaknut. Ispod FitLink wordmark umesto slogana.',
+ colors:[['bela','K','GRAD'],['crna','W','GRAD'],['siva','K','V']],
+ front:{place:'front',svg:()=>{let s=`<text x="10" y="80" font-family="${IT}" font-weight="900" font-size="92" textLength="280" lengthAdjust="spacingAndGlyphs" fill="{I}">DAN 31</text>`;
+  for(let d=0;d<35;d++){const x=10+(d%7)*41,y=102+Math.floor(d/7)*41;
+   s+= d<30?`<rect x="${x}" y="${y}" width="34" height="34" rx="6" fill="{J}"/>`
+     : d===30?`<rect x="${x}" y="${y}" width="34" height="34" rx="6" fill="{I}"/>`
+     :`<rect x="${x+1.5}" y="${y+1.5}" width="31" height="31" rx="6" fill="none" stroke="{I}" stroke-width="3" opacity=".4"/>`}
+  return s+W(30,334,240,'{I}')}},
+ back:{place:'front',svg:()=>`<text x="150" y="60" font-family="${IT}" font-weight="900" font-size="46" text-anchor="middle" fill="{I}">NE PREKIDAM</text><text x="150" y="112" font-family="${IT}" font-weight="900" font-size="46" text-anchor="middle" fill="{J}">NIZ.</text>`}},
+
+{group:'vezbac',name:'Trener je rekao 10',idea:'Tri reda, tri broja, poznata priča iz svake sale. Potpis je FitLink wordmark, pa šala postaje reklama koju ljudi rado nose.',
+ colors:[['bela','K','GRAD'],['crna','W','GRAD'],['ljubičasta','W','M']],
+ front:{place:'front',svg:()=>{let s='';[['TRENER JE','REKAO','10','{I}'],['URADIO','SAM','8','{I}'],['IZBROJAO','SAM','10','{J}']].forEach((r,i)=>{const b=104+i*104;
+  s+=`<text x="12" y="${b-44}" font-family="${IT}" font-weight="800" font-size="34" fill="{I}">${r[0]}</text>
+<text x="12" y="${b-8}" font-family="${IT}" font-weight="800" font-size="34" fill="{I}">${r[1]}</text>
+<text x="290" y="${b}" font-family="${IT}" font-weight="900" font-size="108" text-anchor="end" fill="${r[3]}">${r[2]}</text>`;
+  if(i<2)s+=`<rect x="12" y="${b+12}" width="278" height="2.5" fill="{I}" opacity=".3"/>`});return s+W(12,344,200,'{I}')}},
+ back:{place:'neck',svg:()=>G(0,96,300,'{I}')}},
+
+{group:'vezbac',name:'Napredak se vidi',idea:'Obris FitLink znaka koji je do 73% ispunjen gradijentom, kao traka napretka. Logo postaje grafikon cilja.',
+ colors:[['crna','W','GRAD'],['bela','K','GRAD'],['ljubičasta','W','M']],
+ front:{place:'front',svg:()=>`<defs><clipPath id="c{ID}"><rect x="0" y="${66+175*0.27}" width="300" height="300"/></clipPath></defs>
+<text x="10" y="40" font-family="${IT}" font-weight="900" font-size="40" textLength="280" lengthAdjust="spacingAndGlyphs" fill="{I}">NAPREDAK SE VIDI.</text>
+${G(10,66,280,'{J}','clip-path="url(#c{ID})"')}${GS(10,66,280,'{I}',3.5)}
+<line x1="4" y1="${66+175*0.27}" x2="296" y2="${66+175*0.27}" stroke="{I}" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="8" y="340" font-family="${IT}" font-weight="900" font-size="104" fill="{J}">73%</text>
+<text x="292" y="296" font-family="${IT}" font-weight="800" font-size="26" text-anchor="end" fill="{I}">DO CILJA</text>${W(160,316,132,'{I}')}`},
+ back:{place:'neck',svg:()=>G(0,96,300,'{I}')}},
+
+{group:'vezbac',name:'FitLink Balkan, tim',idea:'Koledž dres: FitLink u luku, znak u sredini, a na leđima ime i broj člana. Dobar za timske izazove i poklone članovima.',
+ colors:[['ljubičasta','W','M'],['crna','W','GRAD'],['bela','V','M']],
+ front:{place:'front',svg:()=>`<path id="a{ID}" d="M24 150 A126 104 0 0 1 276 150" fill="none"/>
+<text font-family="${GR}" font-size="58" fill="{I}" text-anchor="middle"><textPath href="#a{ID}" startOffset="50%">FITLINK</textPath></text>
+${G(70,150,160,'{J}')}
+<text x="150" y="314" font-family="${GR}" font-size="48" text-anchor="middle" fill="{I}">BALKAN</text>
+<text x="150" y="352" font-family="${GR}" font-size="20" letter-spacing="3" text-anchor="middle" fill="{J}">ATLETSKI KLUB</text>`},
+ back:{place:'front',svg:()=>`<path id="n{ID}" d="M40 110 A120 70 0 0 1 260 110" fill="none"/>
+<text font-family="${GR}" font-size="40" fill="{I}" text-anchor="middle"><textPath href="#n{ID}" startOffset="50%">PREZIME</textPath></text>
+<text x="150" y="330" font-family="${GR}" font-size="230" text-anchor="middle" fill="{I}" stroke="{J}" stroke-width="7" paint-order="stroke" textLength="240" lengthAdjust="spacingAndGlyphs">07</text>`}}
+];
+
+function pattern(){let s='';for(let r=0;r<8;r++){for(let c=0;c<5;c++){const x=-70+c*130+(r%2?65:0),y=-10+r*62;s+=G(x,y,104,'{I}','opacity=".15"')}}return s}
+
+const SHIRT_FRONT='M150 22 C170 40 230 40 250 22 L300 30 L382 78 L356 160 L312 146 L312 424 L88 424 L88 146 L44 160 L18 78 L100 30 Z';
+const SHIRT_BACK ='M150 22 C175 30 225 30 250 22 L300 30 L382 78 L356 160 L312 146 L312 424 L88 424 L88 146 L44 160 L18 78 L100 30 Z';
+const PLACE={front:'translate(117 76) scale(0.553)',chest:'translate(214 86) scale(0.21)',neck:'translate(186 40) scale(0.093)'};
+const PLACE_BACK={front:'translate(117 58) scale(0.553)',neck:'translate(186 40) scale(0.093)'};
+let uid=0;
+function fill(tpl,c){
+  const id='d'+(uid++);const grad=c.ink2==='GRAD';const gid='g'+id;
+  const defs=grad?`<defs><linearGradient id="${gid}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="440"><stop offset="0" stop-color="#8935E9"/><stop offset=".55" stop-color="#603EEA"/><stop offset="1" stop-color="#E949AE"/></linearGradient></defs>`:'';
+  return defs+tpl.replaceAll('{I}',c.ink).replaceAll('{J}',grad?`url(#${gid})`:c.ink2).replaceAll('{S}',c.shirt).replaceAll('{ID}',id)}
+function isLight(hex){const n=parseInt(hex.slice(1),16);return ((n>>16)*.299+((n>>8)&255)*.587+(n&255)*.114)>150}
+function mock(side,isBack,c,label){
+  const path=isBack?SHIRT_BACK:SHIRT_FRONT;const edge=isLight(c.shirt)?'rgba(0,0,0,.18)':'rgba(255,255,255,.13)';
+  const id='s'+(uid++);let art='';
+  if(side){const body=side.svg();
+    art= side.place==='full'
+      ?`<defs><clipPath id="${id}"><path d="${path}"/></clipPath></defs><g clip-path="url(#${id})">${fill(body,c)}</g>`
+      :`<g transform="${(isBack?PLACE_BACK:PLACE)[side.place]}">${fill(body,c)}</g>`}
+  return `<svg viewBox="0 0 400 440" role="img" aria-label="${label}">
+<path d="${path}" fill="${c.shirt}" stroke="${edge}" stroke-width="2" stroke-linejoin="round"/>
+${art}
+<path d="${isBack?'M150 22 C175 32 225 32 250 22':'M150 22 C170 50 230 50 250 22'}" fill="none" stroke="${edge}" stroke-width="5"/>
+<path d="M88 146 L100 64 M312 146 L300 64" stroke="${edge}" stroke-width="1.5" fill="none"/></svg>`}
+function flat(side,c,label){
+  if(!side)return `<svg viewBox="0 0 340 420" role="img" aria-label="${label}"><rect width="340" height="420" rx="8" fill="${c.shirt}"/></svg>`;
+  if(side.place==='full')return `<svg viewBox="0 0 400 440" role="img" aria-label="${label}"><rect width="400" height="440" rx="8" fill="${c.shirt}"/>${fill(side.svg(),c)}</svg>`;
+  return `<svg viewBox="-20 -20 340 420" role="img" aria-label="${label}"><rect x="-20" y="-20" width="340" height="420" rx="8" fill="${c.shirt}"/>${fill(side.svg(),c)}</svg>`}
+function exportSvg(side,c){const full=side.place==='full';const vb=full?'0 0 400 440':'0 0 300 380';
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vb}">${fill(side.svg(),c)}</svg>`.replace(/\n/g,'')}
+function method(d,c){const g=c.ink2==='GRAD';const full=d.front.place==='full';
+  if(full)return g?'DTG, print preko cele majice (gradijent)':'DTG ili sitoštampa preko cele majice, 2 boje';
+  return g?'DTG (digitalna štampa), brend gradijent':'Sitoštampa, 2 boje'}
+
+document.getElementById('hdr-mark').innerHTML=`<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8935E9"/><stop offset=".55" stop-color="#603EEA"/><stop offset="1" stop-color="#E949AE"/></linearGradient></defs><g fill="url(#hg)">${WM}</g>`;
+
+DESIGNS.forEach((d,idx)=>{
+  const card=document.createElement('article');card.className='card';
+  let sel=0,isFlat=false;
+  const cur=()=>{const [n,a,b]=d.colors[sel];return {name:n,shirt:SHIRTS[n],ink:INK[a],ink2:INK[b]}};
+  card.innerHTML=`<div class="stage" tabindex="0" role="button"></div>
+  <div class="body">
+    <h3>${d.name}</h3>
+    <p>${d.idea}</p>
+    <div class="swatches" role="group" aria-label="Boja majice">${d.colors.map((c,i)=>`<button class="sw" id="sw-${idx}-${i}" style="background:${SHIRTS[c[0]]}" aria-label="${c[0]}" aria-pressed="${i===0}"></button>`).join('')}<span class="swname"></span></div>
+    <dl><dt>Štampa</dt><dd class="m"></dd></dl>
+    <div class="actions"><button class="btn" id="cf-${idx}">Kopiraj prednju</button>${d.back?`<button class="btn" id="cb-${idx}">Kopiraj zadnju</button>`:''}</div>
+  </div>`;
+  const stage=card.querySelector('.stage'),swn=card.querySelector('.swname'),m=card.querySelector('.m');
+  const draw=()=>{const c=cur();
+    stage.innerHTML=`<div class="side">${isFlat?flat(d.front,c,'Prednji print'):mock(d.front,false,c,'Prednja strana '+d.name)}<small>Napred</small></div>
+    <div class="side">${isFlat?flat(d.back,c,'Zadnji print'):mock(d.back,true,c,'Zadnja strana '+d.name)}<small>${d.back?'Pozadi':'Pozadi prazno'}</small></div>`;
+    stage.classList.toggle('flat',isFlat);stage.setAttribute('aria-label',isFlat?'Prikaži na majici':'Prikaži ravan print');
+    swn.textContent=c.name;m.textContent=method(d,c);
+    card.querySelectorAll('.sw').forEach((b,i)=>b.setAttribute('aria-pressed',i===sel))};
+  card.querySelectorAll('.sw').forEach((b,i)=>b.addEventListener('click',()=>{sel=i;draw()}));
+  const toggle=()=>{isFlat=!isFlat;draw()};
+  stage.addEventListener('click',toggle);
+  stage.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+  const copy=(btn,side,label)=>btn.addEventListener('click',()=>{const t=exportSvg(side,cur());
+    const done=()=>{btn.textContent='Kopirano';setTimeout(()=>btn.textContent=label,1600)};
+    try{navigator.clipboard.writeText(t).then(done).catch(()=>{fallback(t);done()})}catch(e){fallback(t);done()}});
+  copy(card.querySelector('#cf-'+idx),d.front,'Kopiraj prednju');
+  if(d.back)copy(card.querySelector('#cb-'+idx),d.back,'Kopiraj zadnju');
+  draw();
+  document.getElementById(d.group==='trener'?'g-trener':'g-vezbac').appendChild(card);
+});
+function fallback(t){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}ta.remove()}
+</script>

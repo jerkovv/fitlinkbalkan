@@ -1,0 +1,41 @@
+<!doctype html><html lang="sr" class="story"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 16 story: brojka sama drzi gornju polovinu sigurne zone, preko skoro cele sirine.
+   "dana" silazi u naslov ispod (u feed verziji stoji desno od brojke, ovde za to nema sirine). */
+.o16 .broj{font-size:790px;letter-spacing:-.05em;display:block;white-space:nowrap}
+.o16 .nas{font-size:100px}
+/* kartica sa ekrana Vezbaci (mere i boje kao u kartice.js: povrsina, linija, lice, brend dugme) */
+.javi{width:359px;display:flex;align-items:center;gap:11px;padding:12px;border-radius:18px;background:#1F1B28;box-shadow:inset 0 0 0 1px rgba(236,228,255,.1)}
+.javi .dva{display:flex;flex:none}
+.javi .dva .lice{box-shadow:0 0 0 2px #0B0A10}
+.javi .dva .lice+.lice{margin-left:-6px}
+.javi .t1{font-size:14px;font-weight:600;white-space:nowrap}
+.javi .t2{font-size:12px;color:#B9B2C9;margin-top:1px;white-space:nowrap}
+.javi .por{flex:none;height:30px;padding:0 15px;border-radius:15px;display:flex;align-items:center;font-size:13px;font-weight:600;color:#fff}
+</style>
+</head><body><script>
+const javi = `<div class="app javi" id="jv">
+  <div class="dva">${FK.lice('SI', 28)}</div>
+  <div style="flex:1;min-width:0"><div class="t1">Javi se Stefanu</div><div class="t2">nije trenirao više od 14 dana</div></div>
+  <div class="por" style="background:${FK.BREND}">Poruka</div></div>`;
+// Sjaj gore desno iza praznine pored brojke i slabiji dole levo, u pojasu koji pokriva Meta.
+const r = R.platno({ sjaj: [[1210, 330, 1150], [-90, 1980, 1100, 'slabo']] });
+r.classList.add('o16');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:13px;top:296px"><span class="broj">14</span></div>
+  <div class="aps" style="left:72px;top:940px;width:940px">
+    <div class="nas"><em>dana</em> ga nema<br>na treningu</div>
+  </div>
+  ${R.kartica(javi, { x: 72, y: 1200, z: 2.607 })}
+  <div class="aps pod" style="left:72px;top:1376px;width:900px">FitLink te podseti da mu se javiš</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

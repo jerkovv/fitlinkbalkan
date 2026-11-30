@@ -1,0 +1,6426 @@
+{
+ "ukupno": 566,
+ "opcije": [
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Početna",
+   "opis": "Prvi ekran trenera: na jednom mestu vidi ko trenira, šta ima danas i šta čeka njegovu odluku.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Početna",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Aktivnih i ≤ 14 dana",
+   "opis": "Dve brojke na vrhu: koliko klijenata ima važeću članarinu i kolikima ona ističe u naredne dve nedelje.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Članarina ističe za 14 dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Uplate na čekanju",
+   "opis": "Kartica koja se pojavi samo kad neki klijent čeka da trener potvrdi uplatu.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Uplate na čekanju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Ko trenira uživo",
+   "opis": "Kratak spisak klijenata koji upravo vežbaju, sa pulsom i serijom.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Ko trenira uživo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Danas",
+   "opis": "Današnji termini po satnici, sa imenima klijenata.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Današnji termini",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Tvoj studio: Programi",
+   "opis": "Pločica sa najnovijim programom treninga i brojem programa.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Programi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Tvoj studio: Ishrana i paketi",
+   "opis": "Pločice sa planovima ishrane i cenovnikom članarina.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Ishrana i paketi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Tvoj studio: Termini",
+   "opis": "Pločica sa brojem termina nedeljno i brojem mesta.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Termini",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Tvoj studio: Objave",
+   "opis": "Prečica do gotovih slika za Instagram.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Objave",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Tvoj studio: Biblioteka vežbi",
+   "opis": "Prečica do svih vežbi sa snimkom.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Biblioteka vežbi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Uredi početnu",
+   "opis": "Trener sam bira koje delove vidi i kojim redom, prevlačenjem.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Uredi početnu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Sakrij sa početne",
+   "opis": "Jednim dodirom sklanja deo koji mu ne treba, a može ga vratiti.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "višak sakrij",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Vrati kako je bilo",
+   "opis": "Vraća početni raspored ekrana.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "Vrati kako je bilo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.1",
+   "tema": "Početna trenera",
+   "opcija": "Novo: složi početnu po svom",
+   "opis": "Kratak savet koji treneru pokaže da može da uredi ekran.",
+   "slajd": 4,
+   "id": "t-pocetna",
+   "dokaz": "složi početnu po svom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Vežbači",
+   "opis": "Spisak svih klijenata sa statusom članarine i poslednjim treningom.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Vežbači",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Pretraži ime",
+   "opis": "Brzo nalaženje klijenta po imenu.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Pretraži ime",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Filter: Svi",
+   "opis": "Prikazuje sve klijente.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Svi 6",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Filter: Aktivni",
+   "opis": "Samo klijenti sa važećom članarinom.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Aktivni 3",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Filter: Uskoro",
+   "opis": "Klijenti kojima članarina uskoro ističe.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Uskoro 1",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Filter: Istekli",
+   "opis": "Klijenti kojima je članarina prošla.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Istekli 2",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Redovnost: do 14 dana",
+   "opis": "Klijenti koji su trenirali u poslednje dve nedelje.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "poslednjih 14 dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Redovnost: 15-45 dana",
+   "opis": "Klijenti koji su usporili i kojima treba javiti.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "15 do 45 dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Redovnost: 45+ dana",
+   "opis": "Klijenti koji su skoro nestali.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "45+ dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Javi se vežbačima",
+   "opis": "Poseban spisak onih koji su prestali da dolaze, da trener lako obnovi kontakt.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Javi se vežbačima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Javi se: Usporili i Nestali",
+   "opis": "Dve grupe: 15 do 45 dana bez treninga i više od 45 dana.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Usporili i Nestali",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Javi se: Izaberi sve i Poništi",
+   "opis": "Trener označi kome šalje, jednog ili sve odjednom.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Izaberi sve",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Javi se: poruka sa imenom",
+   "opis": "Svako dobija poruku u svom četu, naslovljenu svojim imenom.",
+   "slajd": 5,
+   "id": "t-klijenti",
+   "dokaz": "Poruka sa imenom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Pozovi novog vežbača",
+   "opis": "Trener upiše ime i mejl, a klijent dobija pozivnicu sa kodom.",
+   "slajd": 6,
+   "id": "t-pozivanje",
+   "dokaz": "Pozovi novog vežbača",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Primer mejla",
+   "opis": "Pre slanja trener vidi kako će pozivnica izgledati kod klijenta.",
+   "slajd": 6,
+   "id": "t-pozivanje",
+   "dokaz": "primer mejla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Poslate pozivnice",
+   "opis": "Spisak poslatih poziva sa stanjem: čeka ili istekla.",
+   "slajd": 6,
+   "id": "t-pozivanje",
+   "dokaz": "Poslate pozivnice",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Pošalji ponovo",
+   "opis": "Ponovo šalje pozivnicu klijentu koji je nije prihvatio.",
+   "slajd": 6,
+   "id": "t-pozivanje",
+   "dokaz": "Pošalji ponovo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.2",
+   "tema": "Vežbači: spisak i pozivanje",
+   "opcija": "Obriši pozivnicu",
+   "opis": "Poništava pozivnicu, pa njen kod više ne radi.",
+   "slajd": 6,
+   "id": "t-pozivanje",
+   "dokaz": "obrišeš pozivnicu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Profil vežbača",
+   "opis": "Sve o jednom klijentu na jednom ekranu: cilj, telo, plan, članarina i napredak.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Profil vežbača",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Trenira sada",
+   "opis": "Na profilu se vidi da klijent upravo vežba, sa trajanjem i pulsom.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Trenira sada",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Kontakt",
+   "opis": "Mejl i telefon klijenta, sa dugmetom za poziv i datumom kad se pridružio.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "kontakt",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Uredi podatke vežbača",
+   "opis": "Trener menja ime, telefon, godište, visinu, težinu, pol, cilj i sliku klijenta.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Uredi podatke",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Beleška",
+   "opis": "Mesto za povrede, ograničenja i dogovore, da trener to zna pre prve serije.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Beleška",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Statistika",
+   "opis": "Ukupno treninga, ovog meseca, poslednji trening, lični rekordi i ukupno podignuta težina.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Statistika",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Najjači 1RM",
+   "opis": "Procena najveće težine koju klijent može da podigne jednom.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Najveća težina za jedno ponavljanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Dana ishrane /30",
+   "opis": "Koliko je dana od poslednjih 30 klijent upisivao šta je jeo.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Upisana ishrana za 30 dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Poslednji treninzi",
+   "opis": "Najnoviji završeni treninzi klijenta, sa ulazom u detalj.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Poslednji treninzi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Svi treninzi (Istorija)",
+   "opis": "Cela istorija treninga klijenta, po datumu.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Svi treninzi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Detalj treninga",
+   "opis": "Svaka vežba i serija koje je klijent uradio, sa pulsom i zonama napora.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Detalj treninga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Dodeli program: Iz šablona",
+   "opis": "Trener klijentu dodeli gotov program koji je ranije sastavio.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Izaberi iz svojih programa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Dodeli program: Napravi od nule",
+   "opis": "Pravi prazan program samo za tog klijenta.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Gotov program ili od nule",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Nastavi započet plan",
+   "opis": "Nedovršen plan ostaje sačuvan, a klijent ga ne vidi dok ga trener ne pošalje.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Nastavi započet plan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Odbaci započet plan",
+   "opis": "Briše nedovršen plan.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Odbaci započet plan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Dodeli plan ishrane",
+   "opis": "Klijentu daje gotov plan ishrane ili novi, napravljen samo za njega.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Plan ishrane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Ukloni plan ishrane",
+   "opis": "Klijent više ne vidi plan ishrane.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Ukloni plan ishrane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Članarina na profilu",
+   "opis": "Paket, potrošeni treninzi, datum isteka i stanje plaćanja jednog klijenta.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Članarina i bonus",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Bonus treninzi",
+   "opis": "Dodaje besplatne treninge na članarinu, bez promene datuma.",
+   "slajd": 8,
+   "id": "t-profil-plan",
+   "dokaz": "Bonus treninzi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Merenja vežbača",
+   "opis": "Težina, obimi i procenat masti klijenta, sa tabelom promena.",
+   "slajd": 9,
+   "id": "t-profil-napredak",
+   "dokaz": "Merenja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Zdravlje vežbača",
+   "opis": "Puls, koraci, san i kalorije sa klijentovog sata ili telefona.",
+   "slajd": 9,
+   "id": "t-profil-napredak",
+   "dokaz": "Zdravlje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Fotografije napretka",
+   "opis": "Slike pre i posle koje je klijent sam podelio sa trenerom.",
+   "slajd": 9,
+   "id": "t-profil-napredak",
+   "dokaz": "Fotografije napretka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Upiši trening",
+   "opis": "Trener ručno upisuje trening koji je klijent odradio bez telefona.",
+   "slajd": 9,
+   "id": "t-profil-napredak",
+   "dokaz": "Upiši trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Podeli mesec",
+   "opis": "Gotova slika sa mesečnim rezultatima klijenta za Instagram.",
+   "slajd": 9,
+   "id": "t-profil-napredak",
+   "dokaz": "Podeli mesec",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.3",
+   "tema": "Profil vežbača",
+   "opcija": "Ukloni vežbača",
+   "opis": "Raskida vezu sa klijentom, a njegov nalog ostaje.",
+   "slajd": 7,
+   "id": "t-profil-ko",
+   "dokaz": "Ukloni vežbača",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Trenira uživo",
+   "opis": "Spisak svih klijenata koji upravo vežbaju, u realnom vremenu.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "TRENIRA UŽIVO",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Brojači: vežba, odmor, upaljen dugo",
+   "opis": "Na prvi pogled vidi koliko ih radi, koliko se odmara i čiji je trening ostao upaljen duže od dva sata.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "trening upaljen duže",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Puls i kalorije u spisku",
+   "opis": "Za svakog klijenta trenutni puls i potrošene kalorije, u poravnatim kolonama.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "sa pulsom i kalorijama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Trening možda nije ugašen",
+   "opis": "Upozorenje da je klijent zaboravio da završi trening, sa dugmetom Zaustavi.",
+   "slajd": 13,
+   "id": "t-uzivo-poruke",
+   "dokaz": "trening možda nije ugašen",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Detalj uživo",
+   "opis": "Ekran jednog klijenta: trenutna vežba, serija, puls i ceo plan za danas.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "Jedan klijent izbliza",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Stanje: TRENIRA SAD, NA ODMORU, ZAVRŠIO",
+   "opis": "Velika oznaka pokazuje šta klijent radi u ovom trenutku.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "trenira sad, na odmoru ili završio",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Puls i zona",
+   "opis": "Trenutni puls i stepen napora od 1 do 5, u boji.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "Puls i zona",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Izvor pulsa i baterija",
+   "opis": "Vidi se sa kog uređaja stiže puls i koliko mu je baterije ostalo.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "Sat ili traka i stanje baterije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Puls, poslednjih 10 min",
+   "opis": "Grafik pulsa sa najnižom i najvišom vrednošću.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "Puls za 10 minuta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Tajmer odmora",
+   "opis": "Trener vidi koliko je odmora klijentu još ostalo.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "vremenom odmora",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Prošli put i rekord",
+   "opis": "Uz svaku vežbu stoji šta je klijent digao prošli put i njegov najbolji rezultat.",
+   "slajd": 10,
+   "id": "t-uzivo",
+   "dokaz": "Prošli put i rekord",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Ispravka serije",
+   "opis": "Trener upisuje ili ispravlja kilažu i ponavljanja dok klijent vežba.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Ispravi broj",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Cilj serije",
+   "opis": "Trener menja ciljne brojke za seriju koja tek dolazi.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Cilj serije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Dodaj seriju i Ukloni seriju",
+   "opis": "Menja broj serija u današnjem treningu.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Ukloni seriju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Tip serije uživo",
+   "opis": "Označava seriju kao zagrevanje, do otkaza, drop set i druge vrste.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Vrsta serije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "2× Kg uživo",
+   "opis": "Za bučice upisuje težinu po ruci, a ukupno se računa duplo.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "kg po ruci",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Pauza uživo",
+   "opis": "Menja dužinu odmora, a promena važi od sledeće serije.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Dužina pauze",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Zamena vežbe",
+   "opis": "Menja vežbu drugom usred treninga, na primer kad je sprava zauzeta.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Zamena vežbe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Dodaj vežbe",
+   "opis": "Ubacuje nove vežbe u današnji trening.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Dodaj vežbe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Gde ide nova vežba?",
+   "opis": "Trener bira da li nova vežba ide odmah, sledeća ili na kraj.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Gde ide nova vežba?",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Promeni redosled",
+   "opis": "Prevlačenjem menja redosled vežbi, a klijent to odmah vidi.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Promeni redosled",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Spoji u superset",
+   "opis": "Spaja dve do pet vežbi koje se rade jedna za drugom, bez odmora.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Spoji u superset",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Razdvoji superset",
+   "opis": "Vraća spojene vežbe u obične.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Razdvoji superset",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Obriši vežbe",
+   "opis": "Sklanja vežbe iz današnjeg treninga.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Obriši vežbe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Označi celu vežbu kao urađenu",
+   "opis": "Jednim dodirom potvrđuje sve serije jedne vežbe.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Označi celu vežbu kao urađenu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Izmena važi samo za danas",
+   "opis": "Sve što trener promeni uživo ne dira originalni program.",
+   "slajd": 11,
+   "id": "t-uzivo-serije",
+   "dokaz": "Izmena važi samo za danas",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Slobodan trening uživo",
+   "opis": "I kad klijent vežba bez plana, trener može da mu doda vežbe.",
+   "slajd": 12,
+   "id": "t-uzivo-plan",
+   "dokaz": "Vežbe i u slobodnom treningu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Brze poruke",
+   "opis": "Gotove poruke na dodir: Bravo samo tako, Smanji tempo, Spusti težinu, Diši dublje.",
+   "slajd": 13,
+   "id": "t-uzivo-poruke",
+   "dokaz": "Brze poruke",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Poruka na ekran treninga",
+   "opis": "Trener napiše svoju poruku, do 200 znakova, i ona se pojavi klijentu usred treninga.",
+   "slajd": 13,
+   "id": "t-uzivo-poruke",
+   "dokaz": "Poruka na ekran treninga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Poslate poruke",
+   "opis": "Spisak poruka koje je trener poslao tokom ovog treninga.",
+   "slajd": 13,
+   "id": "t-uzivo-poruke",
+   "dokaz": "Poslate poruke",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Zaustavi trening",
+   "opis": "Trener završava zaboravljen trening, a sačuvano ostaje ono što je urađeno.",
+   "slajd": 13,
+   "id": "t-uzivo-poruke",
+   "dokaz": "Zaustavi trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.4",
+   "tema": "Uživo: praćenje treninga",
+   "opcija": "Ko trenira na zaključanom ekranu",
+   "opis": "Trener vidi klijente, puls i odmor bez otključavanja telefona. Na Androidu je to stalno obaveštenje.",
+   "slajd": 13,
+   "id": "t-uzivo-poruke",
+   "dokaz": "kad ti je telefon zaključan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Programi",
+   "opis": "Biblioteka trenerovih programa koje pravi jednom i dodeljuje više klijenata.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "Tvoja biblioteka programa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Najnoviji program i udeo mišića",
+   "opis": "Istaknut poslednji program, sa prikazom koje mišiće najviše radi.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "koje mišiće najviše radi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Novi program",
+   "opis": "Naziv, cilj, nivo i kratak opis programa.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "Novi program",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Cilj programa",
+   "opis": "Hipertrofija (rast mišića), snaga, mršavljenje, kondicija, opšte ili svoj upis.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "Rast mišića",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Nivo programa",
+   "opis": "Početni, srednji ili napredni.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "Napredni",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Dani programa",
+   "opis": "Program se slaže po danima, na primer Grudi i triceps, a dani se smenjuju.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "Slaže se po danima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Novi dan, Preimenuj dan, Obriši dan",
+   "opis": "Trener dodaje, menja i briše dane.",
+   "slajd": 14,
+   "id": "t-programi",
+   "dokaz": "Preimenuj dan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Dodaj vežbe u dan",
+   "opis": "Vežbe se biraju iz biblioteke, više odjednom.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "Dodaj vežbe u dan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Serije, ponavljanja, kilaža",
+   "opis": "Za svaku seriju posebno cilj u ponavljanjima i kilogramima.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "Serije i kilaža",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Pauza po seriji",
+   "opis": "Koliko sekundi klijent odmara posle serije.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "Pauza po seriji",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "2× po ruci",
+   "opis": "Oznaka da je kilaža za jednu bučicu.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "2× po ruci",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Kardio vežba",
+   "opis": "Vežba koja se meri u minutima umesto u serijama.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "Kardio vežba",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Superset u programu",
+   "opis": "Spajanje vežbi koje se rade jedna za drugom.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "Superset",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Redosled vežbi",
+   "opis": "Promena redosleda unutar dana.",
+   "slajd": 15,
+   "id": "t-uredjivac",
+   "dokaz": "Redosled vežbi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Zagrevanje (W)",
+   "opis": "Laka serija pred radne serije.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Zagrevanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Do otkaza (F)",
+   "opis": "Serija do poslednjeg mogućeg ponavljanja.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Do otkaza",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Drop set (D)",
+   "opis": "Odmah posle serije spušta se težina i nastavlja.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Drop set",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Leva strana (L)",
+   "opis": "Serija samo za levu stranu tela.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Leva strana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Desna strana (R)",
+   "opis": "Serija samo za desnu stranu tela.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Desna strana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Negativna ponavljanja (N)",
+   "opis": "Akcenat na sporom spuštanju težine.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Negativna ponavljanja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Delimična ponavljanja (P)",
+   "opis": "Pokret samo kroz deo putanje.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Delimična ponavljanja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Myo-reps (M)",
+   "opis": "Jedna teška serija, pa kratke serije sa minimalnim odmorom.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Myo-reps",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Feeder (FE)",
+   "opis": "Lagana serija koja dovodi krv u mišić.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Feeder",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Top set (T)",
+   "opis": "Najteža serija tog treninga.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Top set",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Tip serije: Back-off set (B)",
+   "opis": "Lakša serija posle najteže.",
+   "slajd": 16,
+   "id": "t-tipovi-serija",
+   "dokaz": "Back-off set",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Dodeli vežbaču",
+   "opis": "Gotov program jednim dodirom ide izabranom klijentu, a on dobija obaveštenje.",
+   "slajd": 17,
+   "id": "t-dodela",
+   "dokaz": "Dodeli vežbaču",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Pošalji vežbaču",
+   "opis": "Program napravljen za jednog klijenta on vidi tek kad ga trener pošalje.",
+   "slajd": 17,
+   "id": "t-dodela",
+   "dokaz": "Pošalji vežbaču",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.5",
+   "tema": "Programi treninga",
+   "opcija": "Obriši program",
+   "opis": "Program nestaje iz liste, a klijenti koji ga već imaju zadržavaju svoju kopiju.",
+   "slajd": 17,
+   "id": "t-dodela",
+   "dokaz": "obrišeš program",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Biblioteka vežbi",
+   "opis": "Baza vežbi sa ilustracijom i snimkom pokreta.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Biblioteka vežbi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Pretraži vežbe",
+   "opis": "Nalaženje vežbe po imenu.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Pretraži po imenu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Filter po mišiću",
+   "opis": "Grudi, leđa, ramena, biceps, triceps, podlaktice, core, kvadriceps, zadnja loža, glutei, listovi, vrat, celo telo, kardio.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Po mišiću",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Filter po opremi",
+   "opis": "Šipka, bučice, kettlebell, mašina, kabl, sopstvena težina, guma, medicinka, kardio oprema, ostalo.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Po opremi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Filter: Sve, Globalne, Moje",
+   "opis": "Sve vežbe, one koje dolaze uz FitLink ili samo trenerove.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Moje vežbe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Omiljene vežbe",
+   "opis": "Trener čuva vežbe koje najčešće koristi.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Omiljene",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Detalj vežbe",
+   "opis": "Slika, mišići, opis i uputstvo kako se vežba radi.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Detalj vežbe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Pogledaj na YouTube-u ili Vimeu",
+   "opis": "Otvara snimak vežbe kad postoji.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "YouTube-a ili Vimea",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.6",
+   "tema": "Biblioteka vežbi",
+   "opcija": "Nova vežba",
+   "opis": "Trener dodaje svoju vežbu sa nazivom, mišićem, opisom i linkom snimka.",
+   "slajd": 18,
+   "id": "t-biblioteka",
+   "dokaz": "Dodaj svoju vežbu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Planovi ishrane",
+   "opis": "Biblioteka planova koje trener pravi jednom i dodeljuje više klijenata.",
+   "slajd": 19,
+   "id": "t-ishrana",
+   "dokaz": "Planovi ishrane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Novi plan ishrane",
+   "opis": "Naziv, cilj, dnevne kalorije, proteini, ugljeni hidrati i masti.",
+   "slajd": 19,
+   "id": "t-ishrana",
+   "dokaz": "Novi plan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Cilj plana",
+   "opis": "Mršavljenje, održavanje ili masa.",
+   "slajd": 19,
+   "id": "t-ishrana",
+   "dokaz": "Mršavljenje, održavanje ili masa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Beleške za vežbača",
+   "opis": "Napomene uz plan, na primer dva litra vode dnevno.",
+   "slajd": 19,
+   "id": "t-ishrana",
+   "dokaz": "Beleške za vežbača",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Dani plana",
+   "opis": "Različit jelovnik za dan sa treningom i dan odmora.",
+   "slajd": 19,
+   "id": "t-ishrana",
+   "dokaz": "Dani plana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Obroci",
+   "opis": "Doručak, ručak i ostali obroci, sa vremenom.",
+   "slajd": 19,
+   "id": "t-ishrana",
+   "dokaz": "Obroci",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Dodaj namirnicu",
+   "opis": "Trener traži namirnicu i dodaje je u obrok, a kalorije se računaju same.",
+   "slajd": 20,
+   "id": "t-namirnice",
+   "dokaz": "Dodaj namirnicu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Filteri namirnica: Vegan, Bez glutena, Posno",
+   "opis": "Spisak se sužava prema načinu ishrane klijenta.",
+   "slajd": 20,
+   "id": "t-namirnice",
+   "dokaz": "Bez glutena",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Kategorije namirnica",
+   "opis": "Meso, riba, jaja i mleko, povrće, voće, ugljeni hidrati, mahunarke, orašasti plodovi, masnoće, začini, pića, suplementi, gotova jela, slatkiši.",
+   "slajd": 20,
+   "id": "t-namirnice",
+   "dokaz": "Orašasti plodovi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Količina: Grami, Mililitri, Na komad",
+   "opis": "Namirnica se meri kako je prirodno, na primer dva jajeta umesto 120 grama.",
+   "slajd": 20,
+   "id": "t-namirnice",
+   "dokaz": "Grami, mililitri ili na komad",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Izmena količine",
+   "opis": "Menja se količina, a kalorije se odmah preračunaju.",
+   "slajd": 20,
+   "id": "t-namirnice",
+   "dokaz": "Promeniš količinu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Nova namirnica",
+   "opis": "Trener dodaje svoju namirnicu sa vrednostima na 100 grama.",
+   "slajd": 20,
+   "id": "t-namirnice",
+   "dokaz": "Nova namirnica",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Nedeljni raspored",
+   "opis": "Za svaki dan u nedelji bira se koji jelovnik važi.",
+   "slajd": 21,
+   "id": "t-ishrana-nedelja",
+   "dokaz": "Nedeljni raspored",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Dodeli plan",
+   "opis": "Plan ishrane jednim dodirom ide klijentu.",
+   "slajd": 21,
+   "id": "t-ishrana-nedelja",
+   "dokaz": "Dodeli plan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.7",
+   "tema": "Planovi ishrane",
+   "opcija": "Pošalji vežbaču (ishrana)",
+   "opis": "Plan napravljen za jednog klijenta on vidi tek kad ga trener pošalje.",
+   "slajd": 21,
+   "id": "t-ishrana-nedelja",
+   "dokaz": "Pošalji vežbaču",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Kalendar",
+   "opis": "Pregled dana sa svim terminima, popunjenošću i slobodnim mestima.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "Kalendar",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Brojači dana",
+   "opis": "Koliko je rezervacija, termina, slobodnih mesta i ljudi na čekanju.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "Brojači dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Linija Sada",
+   "opis": "Vremenska oznaka pokazuje gde je trener trenutno u danu.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "Linija Sada",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Detalj termina",
+   "opis": "Ko dolazi, koliko je mesta slobodno i ko je na čekanju.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "Detalj termina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Upiši u termin: klijent",
+   "opis": "Trener sam upisuje klijenta koji je javio da dolazi.",
+   "slajd": 23,
+   "id": "t-upis",
+   "dokaz": "Upiši klijenta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Skini trening sa članarine",
+   "opis": "Trener bira da li se taj dolazak računa u paket.",
+   "slajd": 23,
+   "id": "t-upis",
+   "dokaz": "skida sa članarine",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Upiši gosta",
+   "opis": "U termin se upisuje osoba koja nema nalog, na primer na probni trening.",
+   "slajd": 23,
+   "id": "t-upis",
+   "dokaz": "Upiši gosta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Ukloni iz termina",
+   "opis": "Trener skida klijenta ili gosta iz termina.",
+   "slajd": 23,
+   "id": "t-upis",
+   "dokaz": "Ukloni iz termina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Lista čekanja",
+   "opis": "Kad je termin pun, klijenti čekaju, a prvi na listi sam dobija oslobođeno mesto.",
+   "slajd": 23,
+   "id": "t-upis",
+   "dokaz": "Lista čekanja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Kasno otkazali",
+   "opis": "Spisak onih koji su otkazali posle roka, pa im se trening računa.",
+   "slajd": 23,
+   "id": "t-upis",
+   "dokaz": "Kasno otkazali",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Otkaži termin za ovaj dan",
+   "opis": "Trener otkazuje jedan termin, a raspored ostaje.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "Otkaži termin za ovaj dan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Vrati termin za ovaj dan",
+   "opis": "Poništava otkazivanje termina.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "da ga vratiš",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Podeli slobodne termine",
+   "opis": "Gotova slika sa slobodnim terminima za narednih sedam dana.",
+   "slajd": 22,
+   "id": "t-kalendar",
+   "dokaz": "Podeli slobodne termine",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Podešavanja rasporeda (Termini)",
+   "opis": "Mesto gde trener jednom sastavi svoju radnu nedelju.",
+   "slajd": 24,
+   "id": "t-nedelja",
+   "dokaz": "Radnu nedelju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Vrste sesija",
+   "opis": "Personalni, mala grupa ili grupni trening, svaki sa svojim trajanjem i brojem mesta.",
+   "slajd": 24,
+   "id": "t-nedelja",
+   "dokaz": "Vrste sesija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Nova vrsta: naziv, Max ljudi, trajanje",
+   "opis": "Trener definiše novu vrstu treninga.",
+   "slajd": 24,
+   "id": "t-nedelja",
+   "dokaz": "Najviše ljudi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Boja vrste",
+   "opis": "Šest boja da se vrste razlikuju u kalendaru.",
+   "slajd": 24,
+   "id": "t-nedelja",
+   "dokaz": "Šest boja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Nedeljni raspored termina",
+   "opis": "Mreža dana i sati u kojima trener radi.",
+   "slajd": 24,
+   "id": "t-nedelja",
+   "dokaz": "Nedeljna mreža",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.8",
+   "tema": "Kalendar i termini",
+   "opcija": "Novi termin",
+   "opis": "Jednim unosom dodaje isti termin za više dana u nedelji.",
+   "slajd": 24,
+   "id": "t-nedelja",
+   "dokaz": "Novi termin",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Finansije",
+   "opis": "Pregled novca: šta je stiglo, šta čeka i ko nije platio.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Finansije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Ovaj mesec",
+   "opis": "Prihod ovog meseca, poređen sa istim delom prošlog.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Ovaj mesec",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Uplatilo",
+   "opis": "Koliko je klijenata platilo od ukupnog broja.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Uplatilo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Prosek po aktivnom klijentu",
+   "opis": "Koliko u proseku donosi jedan aktivan klijent.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Prosek po klijentu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Na čekanju",
+   "opis": "Broj i iznos uplata koje trener još nije potvrdio.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Na čekanju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Period 3, 6, 12 meseci",
+   "opis": "Trener bira za koliki period gleda analitiku.",
+   "slajd": 26,
+   "id": "t-analitika",
+   "dokaz": "Period od 3, 6 ili 12 meseci",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Trend",
+   "opis": "Grafik prihoda po mesecima.",
+   "slajd": 26,
+   "id": "t-analitika",
+   "dokaz": "Trend",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Nije plaćeno",
+   "opis": "Spisak klijenata koji treniraju, a novac još nije stigao.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Nije plaćeno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Poslednje uplate",
+   "opis": "Najnovije potvrđene uplate.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "Poslednje uplate",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Detalj uplate",
+   "opis": "Paket, iznos, način plaćanja, datum i beleška, uz promenu u plaćeno ili neplaćeno.",
+   "slajd": 25,
+   "id": "t-finansije",
+   "dokaz": "način plaćanja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Aktivne članarine mesečno",
+   "opis": "Koliko mesečno vrede sve aktivne članarine.",
+   "slajd": 26,
+   "id": "t-analitika",
+   "dokaz": "Aktivne članarine mesečno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Ističu u 14 dana",
+   "opis": "Ko uskoro treba da produži, sa dugmetom Poruka.",
+   "slajd": 26,
+   "id": "t-analitika",
+   "dokaz": "Ističu u 14 dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Po paketima",
+   "opis": "Koji paketi donose najviše novca.",
+   "slajd": 26,
+   "id": "t-analitika",
+   "dokaz": "Po paketima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Najbolji klijenti",
+   "opis": "Klijenti koji su najviše uplatili u izabranom periodu.",
+   "slajd": 26,
+   "id": "t-analitika",
+   "dokaz": "Najbolji klijenti",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Zahtevi i uplate",
+   "opis": "Lista klijenata koji su izabrali paket i čekaju potvrdu, odvojeno keš i račun.",
+   "slajd": 27,
+   "id": "t-uplate",
+   "dokaz": "Stiže zahtev",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Potvrdi: Plaćeno",
+   "opis": "Trener potvrdi uplatu i članarina odmah kreće.",
+   "slajd": 27,
+   "id": "t-uplate",
+   "dokaz": "Plaćeno ili platiće kasnije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Potvrdi: Nije plaćeno, platiće kasnije",
+   "opis": "Klijent može da trenira, a trener vidi da novac još duguje.",
+   "slajd": 27,
+   "id": "t-uplate",
+   "dokaz": "platiće kasnije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Odbij zahtev",
+   "opis": "Trener odbija zahtev za članarinu.",
+   "slajd": 27,
+   "id": "t-uplate",
+   "dokaz": "odbiješ zahtev",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Članarine vežbača",
+   "opis": "Pregled svih članarina na jednom spisku.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Članarine vežbača",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Filteri članarina",
+   "opis": "Sve, aktivne, ističe uskoro, istekle, bez članarine i nije plaćeno.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Filteri",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Poredak: Po isteku, Po imenu, Po aktivnosti",
+   "opis": "Spisak se slaže kako treneru treba.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Po isteku, po imenu ili po aktivnosti",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Dodaj članarinu",
+   "opis": "Trener ručno daje članarinu klijentu.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Dodaj članarinu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Izmeni članarinu",
+   "opis": "Menja plan, cenu, broj treninga, datume i status.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Izmeni članarinu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Status članarine",
+   "opis": "Aktivna, pauzirana, istekla ili otkazana.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "pauzirana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Iz paketa",
+   "opis": "Popunjava članarinu jednim dodirom iz postojećeg paketa.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Popuni iz paketa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Brzo produženje (+dana)",
+   "opis": "Dugmići pomeraju datum isteka za nekoliko dana.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Produži",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Plaćeno i Nije plaćeno na članarini",
+   "opis": "Oznaka određuje da li iznos ulazi u zaradu.",
+   "slajd": 28,
+   "id": "t-clanarine",
+   "dokaz": "Plaćeno ili Nije plaćeno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Paketi članarina",
+   "opis": "Cenovnik koji klijenti vide i iz kog biraju.",
+   "slajd": 29,
+   "id": "t-paketi",
+   "dokaz": "Paketi članarina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Novi paket",
+   "opis": "Naziv, broj treninga, trajanje i cena, do 20 aktivnih paketa.",
+   "slajd": 29,
+   "id": "t-paketi",
+   "dokaz": "Novi paket",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Cena po treningu i Najbolja cena",
+   "opis": "Aplikacija sama računa cenu po treningu i ističe najpovoljniji paket.",
+   "slajd": 29,
+   "id": "t-paketi",
+   "dokaz": "cenu po treningu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Uključi ili isključi paket",
+   "opis": "Paket se sklanja iz ponude bez brisanja.",
+   "slajd": 29,
+   "id": "t-paketi",
+   "dokaz": "Uključi ili isključi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.9",
+   "tema": "Finansije i naplata",
+   "opcija": "Obriši paket",
+   "opis": "Paket nestaje za klijente, a postojeće članarine ostaju.",
+   "slajd": 29,
+   "id": "t-paketi",
+   "dokaz": "Obriši paket",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Razgovori",
+   "opis": "Spisak četova sa klijentima i brojem nepročitanih poruka.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "Razgovori",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Čet sa vežbačem",
+   "opis": "Direktne poruke u aplikaciji, klijent dobija obaveštenje na telefon.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "Čet sa svakim klijentom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Brzi odgovori",
+   "opis": "Naravno, Vidimo se, Bravo samo tako, Kako se osećaš, na jedan dodir.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "Brzi odgovori",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Pročitano",
+   "opis": "Trener vidi da je klijent pročitao poruku.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "Pročitano",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Vidi profil",
+   "opis": "Iz četa direktno na profil klijenta.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "Vidi profil",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Termin i članarina u četu",
+   "opis": "U zaglavlju četa stoji klijentov sledeći termin i stanje paketa.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "sledeći termin i stanje paketa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Pošalji obaveštenje svima",
+   "opis": "Jedna poruka svim klijentima, stiže u aplikaciju i na mejl.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "Obaveštenje svima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.10",
+   "tema": "Poruke i obaveštenje svima",
+   "opcija": "Samo sa aktivnom članarinom",
+   "opis": "Obaveštenje može da ide samo onima koji trenutno plaćaju.",
+   "slajd": 30,
+   "id": "t-poruke",
+   "dokaz": "aktivnom članarinom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Objave",
+   "opis": "Od podataka iz aplikacije prave se gotove slike za Instagram.",
+   "slajd": 31,
+   "id": "t-objave",
+   "dokaz": "Gotove slike za Instagram",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Kartica: Slobodni termini",
+   "opis": "Slika sa slobodnim terminima za narednih sedam dana.",
+   "slajd": 31,
+   "id": "t-objave",
+   "dokaz": "Slobodni termini",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Kartica: Moj mesec u brojkama",
+   "opis": "Treninzi, klijenti i rekordi trenera za prošli mesec.",
+   "slajd": 31,
+   "id": "t-objave",
+   "dokaz": "Moj mesec u brojkama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Kartica: Rekord",
+   "opis": "Slika novog ličnog rekorda klijenta.",
+   "slajd": 31,
+   "id": "t-objave",
+   "dokaz": "Rekord klijenta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Kartica: Završen trening",
+   "opis": "Slika treninga sa težinom, trajanjem, pulsom i vežbama.",
+   "slajd": 31,
+   "id": "t-objave",
+   "dokaz": "Završen trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Kartica: Mesec klijenta",
+   "opis": "Niz od više slika o klijentovom mesecu, za listanje na Instagramu.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Mesec klijenta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Kartica: Pre i posle",
+   "opis": "Dve fotografije klijenta sa promenom težine i mera.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Pre i posle",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Format: Story, Objava, Kvadrat",
+   "opis": "Slika se pravi u meri za priču, objavu ili kvadrat.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Kvadrat",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Stil: Ponoć, Svetla, Ugalj, Foto",
+   "opis": "Četiri izgleda kartice, a Foto koristi sliku iz galerije.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Ugalj",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Boja",
+   "opis": "Šest boja akcenta.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Šest boja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Raspored: Levo, Sredina",
+   "opis": "Poravnanje teksta na kartici.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Sredina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Ime klijenta: Ime, Slovo, Sakrij",
+   "opis": "Za privatnost se prikazuje ime, samo prvo slovo ili ništa.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "samo prvo slovo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Sadržaj: datum, linija napretka, kriva pulsa, spisak vežbi, rekordi meseca",
+   "opis": "Trener bira šta se vidi na slici.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "kriva pulsa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Tvoja poruka i Poziv na kraju",
+   "opis": "Svoj tekst na kartici, na primer Piši mi za termin.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Poziv na kraju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Potpis: ime, Instagram, naziv studija",
+   "opis": "Kartica nosi trenerov potpis.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Tvoj potpis",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Označi trenera",
+   "opis": "Kad klijent deli sliku, pratioci vide ko ga trenira, a može da se isključi.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Označi trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Zapamti kao moj stil",
+   "opis": "Sledeće kartice izlaze u istom izgledu.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Zapamti kao moj stil",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.11",
+   "tema": "Objave: slike za Instagram",
+   "opcija": "Sačuvaj sliku i Podeli",
+   "opis": "Slika se čuva u galeriju ili odmah šalje na Instagram i druge aplikacije.",
+   "slajd": 32,
+   "id": "t-objave-izgled",
+   "dokaz": "Sačuvaj sliku",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Profil trenera",
+   "opis": "Trenerov nalog sa brojem klijenata, programa i planova, i ulazom u sva podešavanja.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Profil",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Mesec u brojkama",
+   "opis": "Rezultat trenera za prošli mesec, spreman za deljenje.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Mesec u brojkama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Uredi profil: Osnovno",
+   "opis": "Ime, telefon, slika, kratak opis i tekst o sebi.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Ime, slika, opis",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Uredi profil: Studio",
+   "opis": "Naziv studija, grad, godine iskustva i Instagram.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "godine iskustva",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Specijalnosti",
+   "opis": "Mršavljenje, hipertrofija, snaga, funkcionalni trening, kondicija, mobilnost, rehabilitacija, sportska priprema, trudnice, seniori, personalni, grupni, ili svoje.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "specijalnosti",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Javna stranica",
+   "opis": "Trenerova lična stranica sa bio-om i paketima, koju može da podeli na Instagramu.",
+   "slajd": 34,
+   "id": "t-javna-stranica",
+   "dokaz": "Javna stranica",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Link, Kopiraj link, Podeli",
+   "opis": "Trener bira svoju adresu i deli je.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Kopiraj link",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Stranica je vidljiva",
+   "opis": "Prekidač koji sakriva ili prikazuje javnu stranicu.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Stranica je vidljiva",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Postani moj vežbač",
+   "opis": "Dugme na javnoj stranici kojim posetilac otvara nalog kod tog trenera.",
+   "slajd": 34,
+   "id": "t-javna-stranica",
+   "dokaz": "Postani moj vežbač",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Besplatno otkazivanje",
+   "opis": "Trener bira rok: bez ograničenja ili 2, 4, 6, 12, 24 ili 48 sati pre termina.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "besplatno otkazivanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Vežbači vide ko dolazi",
+   "opis": "Na grupnim terminima klijenti mogu da vide ko je još prijavljen.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Vežbači vide ko dolazi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Uplata na račun",
+   "opis": "Primalac, račun, banka, model, poziv na broj i svrha, što klijent vidi pri plaćanju.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Uplata na račun",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Podrška",
+   "opis": "Čet sa FitLink timom iz aplikacije.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Podrška",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "1.12",
+   "tema": "Profil trenera i javna stranica",
+   "opcija": "Uslovi i privatnost",
+   "opis": "Pravni dokumenti i verzija aplikacije.",
+   "slajd": 33,
+   "id": "t-profil-trenera",
+   "dokaz": "Uslovi i privatnost",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Uvodni ekran: Ja sam Trener, Ja sam Vežbač",
+   "opis": "Na prvom otvaranju korisnik bira ko je.",
+   "slajd": 35,
+   "id": "v-prvi-koraci",
+   "dokaz": "Ja sam Vežbač",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Unesi kod poziva",
+   "opis": "Klijent upisuje mejl i šestocifreni kod koji je dobio od trenera.",
+   "slajd": 35,
+   "id": "v-prvi-koraci",
+   "dokaz": "šestocifreni kod",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Imam trenerov kod",
+   "opis": "Ulazak preko trenerovog ličnog koda, bez pozivnice na mejl.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Lični kod trenera se ne vidi ni na jednom ekranu, koristi se pozivnica mejlom"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Poveži se sa trenerom",
+   "opis": "Klijent vidi trenera i potvrdi da je to on.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Deo toka sa ličnim kodom trenera"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Postavi lozinku i jačina lozinke",
+   "opis": "Pri registraciji aplikacija pokazuje koliko je lozinka jaka.",
+   "slajd": 35,
+   "id": "v-prvi-koraci",
+   "dokaz": "koliko je jaka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Dovrši profil",
+   "opis": "Klijent upisuje sliku, godište, visinu, težinu, pol i cilj, da trener zna s kim radi.",
+   "slajd": 35,
+   "id": "v-prvi-koraci",
+   "dokaz": "Dovrši profil",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.1",
+   "tema": "Prvi koraci",
+   "opcija": "Vodič kroz aplikaciju",
+   "opis": "Četiri kratka ekrana koja novom korisniku objasne šta gde da nađe.",
+   "slajd": 35,
+   "id": "v-prvi-koraci",
+   "dokaz": "Vodič kroz aplikaciju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Početna vežbača",
+   "opis": "Na jednom ekranu sve za danas: trening, ishrana, termin i članarina.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "Početna",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Spreman za trening i KRENI",
+   "opis": "Istaknut sledeći trening iz programa, pokreće se jednim dodirom.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "KRENI",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "U toku i NASTAVI",
+   "opis": "Ako trening već traje, Početna vodi nazad u njega.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "NASTAVI",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Trening u terminu",
+   "opis": "Na kartici piše kad je današnji zakazani termin i kod kog trenera.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "trening u terminu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Nedelja u nizu",
+   "opis": "Koliko nedelja zaredom klijent redovno trenira.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "koliko nedelja zaredom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Ceo program",
+   "opis": "Rasklapa sve dane programa i pokazuje šta je urađeno.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "Ceo program",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Tvoj plan: Plan ishrane",
+   "opis": "Pločica sa dnevnim kalorijama i makronutrijentima.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "dnevnim kalorijama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Tvoj plan: Termini",
+   "opis": "Pločica sa sledećim rezervisanim terminom.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "sledećim terminom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Tvoj plan: Članarina",
+   "opis": "Pločica sa brojem preostalih treninga i dana.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "preostalim treninzima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Tvoj plan: Napredak",
+   "opis": "Pločica sa promenom težine.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "promenom težine",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Tvoj plan: Treninzi",
+   "opis": "Pločica sa brojem treninga ovog meseca i ukupno.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "brojem treninga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Tvoj plan: Slobodan trening",
+   "opis": "Prečica za vežbanje bez plana, uz puls i kalorije.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "Slobodan trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Nedavno",
+   "opis": "Poslednji završeni treninzi.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "Nedavni treninzi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Najjači rekord",
+   "opis": "Najbolji rezultat klijenta, istaknut na početnoj.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "Najjači rekord",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.2",
+   "tema": "Početna",
+   "opcija": "Poruka treneru",
+   "opis": "Kad još nema programa, klijent jednim dodirom piše treneru.",
+   "slajd": 36,
+   "id": "v-pocetna",
+   "dokaz": "poruka treneru",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Pregled treninga",
+   "opis": "Pre početka klijent vidi vežbe, serije i supersete za taj dan.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "Vidi šta ga čeka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Počni trening",
+   "opis": "Pokreće trening, sa merenjem vremena i pulsa.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "Počni trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Poveži uređaj pre treninga",
+   "opis": "Ako klijent nema povezan sat ili traku, aplikacija ponudi da ih poveže.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "Poveže sat ili traku",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Ekran treninga",
+   "opis": "Slika vežbe, serija, puls i brojke koje treba uraditi.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "Trenira po planu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Puls, zona i kalorije na treningu",
+   "opis": "Uživo se vide otkucaji, stepen napora i potrošene kalorije.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "puls, napor i kalorije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Kartica uređaja",
+   "opis": "Ime trake ili sata i stanje baterije.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "koliko ima baterije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Uputstvo",
+   "opis": "Animacija i opis kako se vežba radi.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Uputstvo za vežbu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Pogledaj snimak",
+   "opis": "Otvara video vežbe kad postoji.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Pogledaj snimak",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Prijavi lošu sliku",
+   "opis": "Klijent javi ako se slika ili video vežbe ne prikazuje dobro.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Prijavi lošu sliku",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Prošli put",
+   "opis": "Podsetnik koliko je klijent digao na prošlom treningu.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Prošli put",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Brojčanik za kg i ponavljanja",
+   "opis": "Brojke se unose velikim tasterima na ekranu, bez sistemske tastature.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Brojčanik",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "2× KG po ruci",
+   "opis": "Kod bučica se upisuje težina jedne ruke, a ukupno se računa duplo.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "računa duplo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "RPE · težina 1-10",
+   "opis": "Klijent oceni od 1 do 10 koliko mu je serija bila teška.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "od 1 do 10",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Završi set",
+   "opis": "Upisuje seriju i sam pokreće odmor.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Završi set",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Oznake tipa serije",
+   "opis": "Klijent vidi obojeno slovo kad je serija posebna, na primer zagrevanje ili drop set.",
+   "slajd": 38,
+   "id": "v-unos-serije",
+   "dokaz": "Slovo za vrstu serije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Superset",
+   "opis": "Vežbe koje se rade jedna za drugom, aplikacija vodi kroz njih.",
+   "slajd": 40,
+   "id": "v-superset",
+   "dokaz": "Superset",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Vežba na vreme",
+   "opis": "Kardio i slične vežbe se mere u minutima.",
+   "slajd": 40,
+   "id": "v-superset",
+   "dokaz": "Vežba na vreme",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Poruka trenera na treningu",
+   "opis": "Poruka koju trener pošalje pojavi se preko ekrana treninga.",
+   "slajd": 40,
+   "id": "v-superset",
+   "dokaz": "Poruka trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Odmor",
+   "opis": "Odbrojavanje sa prikazom sledeće serije i pulsa koji se smiruje.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Odmor sa odbrojavanjem",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Produži odmor +30 i +60",
+   "opis": "Dodaje još odmora jednim dodirom.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "+30 ili +60",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Preskoči odmor",
+   "opis": "Odmah prelazi na sledeću seriju.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "preskoči",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Ceo trening",
+   "opis": "Sve vežbe i koliko je od svake urađeno.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Ceo trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Ispravi serije",
+   "opis": "Klijent menja pogrešno upisanu kilažu ili ponavljanja.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Ispravi kilažu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Završi trening",
+   "opis": "Zaključuje trening i čuva sve što je urađeno.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Završi trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Prekini bez upisa",
+   "opis": "Odustaje od treninga, a upisane serije se brišu.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Prekini bez upisa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Nema interneta",
+   "opis": "Aplikacija jasno kaže da trening čeka vezu da bi se sačuvao.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Bez interneta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.3",
+   "tema": "Trening",
+   "opcija": "Jedan trening u isto vreme",
+   "opis": "Dok jedan trening traje, aplikacija traži da se završi pre novog.",
+   "slajd": 39,
+   "id": "v-odmor",
+   "dokaz": "Samo jedan trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.4",
+   "tema": "Slobodan trening",
+   "opcija": "Slobodan trening",
+   "opis": "Vežbanje bez plana, uz štopericu, puls, zone i kalorije.",
+   "slajd": 41,
+   "id": "v-slobodan",
+   "dokaz": "Slobodan trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.4",
+   "tema": "Slobodan trening",
+   "opcija": "Vreme po zonama",
+   "opis": "Koliko je klijent proveo na svakom stepenu napora.",
+   "slajd": 41,
+   "id": "v-slobodan",
+   "dokaz": "Vreme po stepenu napora",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.4",
+   "tema": "Slobodan trening",
+   "opcija": "Vežbe od trenera",
+   "opis": "Trener može da doda vežbe u slobodan trening dok on traje.",
+   "slajd": 41,
+   "id": "v-slobodan",
+   "dokaz": "Vežbe od trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.4",
+   "tema": "Slobodan trening",
+   "opcija": "Nastavi slobodno",
+   "opis": "Kad zadate vežbe prođu, klijent može da nastavi po svom.",
+   "slajd": 41,
+   "id": "v-slobodan",
+   "dokaz": "nastavi slobodno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Trening završen",
+   "opis": "Pregled treninga: trajanje, podignuta težina, prosečan i najviši puls, kalorije.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Trening završen",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Novi lični rekord",
+   "opis": "Aplikacija sama prepozna rekord i pokaže koliko je bolji od prošlog.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Novi lični rekord",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Puls tokom treninga",
+   "opis": "Grafik pulsa za ceo trening.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Grafik pulsa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Po vežbi",
+   "opis": "Za svaku vežbu urađene serije i najveća težina.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Rezime po vežbi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Komentar treneru",
+   "opis": "Klijent napiše kako se osećao, na primer da ga je žuljalo koleno.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Komentar treneru",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Ispravi serije posle kraja",
+   "opis": "Pola sata posle treninga može da se ispravi pogrešan unos.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Ispravka serija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.5",
+   "tema": "Završen trening",
+   "opcija": "Podeli trening i Podeli rekord",
+   "opis": "Rezultat postaje gotova slika za Instagram.",
+   "slajd": 42,
+   "id": "v-zavrsen",
+   "dokaz": "Podeli trening ili rekord",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Tvoji treninzi",
+   "opis": "Svi dani programa, sledeći trening i niz dana.",
+   "slajd": 43,
+   "id": "v-treninzi",
+   "dokaz": "Tvoji treninzi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Sledeći trening",
+   "opis": "Velika kartica sa vežbama koje dolaze.",
+   "slajd": 43,
+   "id": "v-treninzi",
+   "dokaz": "Sledeći trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Dani u rotaciji: DANAS, JUČE, SLEDEĆI, URAĐENO, POSLE",
+   "opis": "Oznake pokazuju gde je klijent u programu.",
+   "slajd": 43,
+   "id": "v-treninzi",
+   "dokaz": "danas, juče, sledeći, urađeno ili posle",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Nisi trenirao N dana",
+   "opis": "Blag podsetnik kad klijent dugo nije vežbao.",
+   "slajd": 43,
+   "id": "v-treninzi",
+   "dokaz": "Blag podsetnik",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Istorija",
+   "opis": "Svi završeni treninzi, sa ukupnim brojkama.",
+   "slajd": 44,
+   "id": "v-istorija",
+   "dokaz": "Istorija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Treninzi po nedeljama",
+   "opis": "Grafik za poslednjih 12 nedelja.",
+   "slajd": 44,
+   "id": "v-istorija",
+   "dokaz": "Broj treninga po nedeljama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Iz aplikacije i Sa sata",
+   "opis": "Dva spiska: treninzi iz FitLink-a i oni snimljeni samo na satu.",
+   "slajd": 44,
+   "id": "v-istorija",
+   "dokaz": "Iz aplikacije i sa sata",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Učitaj starije treninge",
+   "opis": "Dugme za dalju istoriju.",
+   "slajd": 44,
+   "id": "v-istorija",
+   "dokaz": "Učitaj starije treninge",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Detalj treninga vežbača",
+   "opis": "Svaka serija, ocena težine, puls i zone napora za jedan trening.",
+   "slajd": 44,
+   "id": "v-istorija",
+   "dokaz": "Detalj svakog treninga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.6",
+   "tema": "Treninzi i istorija",
+   "opcija": "Zone pulsa",
+   "opis": "Koliko vremena je provedeno u svakoj od pet zona napora.",
+   "slajd": 44,
+   "id": "v-istorija",
+   "dokaz": "pet zona napora",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Rezerviši trening",
+   "opis": "Klijent vidi trenerov raspored i bira slobodan termin.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "Rezerviši trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Izbor dana",
+   "opis": "Traka sa danima za listanje.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "Lista dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Stanja termina",
+   "opis": "Slobodno, puno, rezervisano, prošao ili čekaš na listi.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "slobodno, puno, rezervisano",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Otkaži rezervaciju",
+   "opis": "Otkazivanje na vreme vraća trening u paket.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "Otkazivanje na vreme",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Kasno otkazivanje",
+   "opis": "Posle trenerovog roka aplikacija upozori da se trening računa.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "Posle trenerovog roka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Lista čekanja",
+   "opis": "Kad je pun, klijent staje u red i dobija mesto kad se oslobodi.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "prvi na listi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Skini me sa liste",
+   "opis": "Izlazak iz reda za čekanje.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "izađe sa liste",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.7",
+   "tema": "Termini",
+   "opcija": "Ko dolazi",
+   "opis": "Na grupnim terminima spisak prijavljenih, ako je trener to dozvolio.",
+   "slajd": 45,
+   "id": "v-termini",
+   "dokaz": "ko dolazi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Plan ishrane",
+   "opis": "Klijent vidi plan od trenera i cilj za današnji dan.",
+   "slajd": 46,
+   "id": "v-ishrana",
+   "dokaz": "Plan ishrane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Napomena trenera",
+   "opis": "Trenerova uputstva uz plan.",
+   "slajd": 46,
+   "id": "v-ishrana",
+   "dokaz": "Napomena trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Upisano danas",
+   "opis": "Koliko je kalorija, proteina, ugljenih hidrata i masti pojedeno, a koliko je ostalo.",
+   "slajd": 46,
+   "id": "v-ishrana",
+   "dokaz": "koliko je pojedeno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Plan obroka za danas",
+   "opis": "Obroci po satnici, sa namirnicama i gramima.",
+   "slajd": 46,
+   "id": "v-ishrana",
+   "dokaz": "Obroci po satnici",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Dnevnik ishrane",
+   "opis": "Klijent upisuje šta je pojeo, sa planom ili bez njega.",
+   "slajd": 47,
+   "id": "v-dnevnik",
+   "dokaz": "dnevnik",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Traži namirnicu",
+   "opis": "Pretraga spiska namirnica.",
+   "slajd": 47,
+   "id": "v-dnevnik",
+   "dokaz": "Nađe namirnicu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Grami ili Na komad",
+   "opis": "Količina se unosi kako je lakše.",
+   "slajd": 47,
+   "id": "v-dnevnik",
+   "dokaz": "U gramima ili na komad",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Uz koji obrok",
+   "opis": "Upis se vezuje za doručak, ručak ili drugi obrok.",
+   "slajd": 47,
+   "id": "v-dnevnik",
+   "dokaz": "Uz koji obrok",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.8",
+   "tema": "Ishrana",
+   "opcija": "Ishrana je zaključana",
+   "opis": "Bez važeće članarine ishrana čeka obnovu, uz dugme Piši treneru.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Brana pretplate se ne prikazuje"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Tvoj napredak",
+   "opis": "Treninzi, niz dana, težina i rekordi na jednom ekranu.",
+   "slajd": 48,
+   "id": "v-napredak",
+   "dokaz": "Tvoj napredak",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Statistike: Treninzi i Telo",
+   "opis": "Dva jezička za rezultate u sali i promene tela.",
+   "slajd": 48,
+   "id": "v-napredak",
+   "dokaz": "Treninzi i telo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Dana u nizu",
+   "opis": "Trenutni i najduži niz treninga.",
+   "slajd": 48,
+   "id": "v-napredak",
+   "dokaz": "najduži niz",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Aktivnost: poslednjih 8 nedelja",
+   "opis": "Grafik treninga po nedeljama, sa prosekom.",
+   "slajd": 48,
+   "id": "v-napredak",
+   "dokaz": "Aktivnost za 8 nedelja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Lični rekordi",
+   "opis": "Spisak najboljih rezultata po vežbi, sa procenom maksimuma.",
+   "slajd": 48,
+   "id": "v-napredak",
+   "dokaz": "Lični rekordi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Mesec u brojkama",
+   "opis": "Klijentov prošli mesec kao niz slika za Instagram.",
+   "slajd": 48,
+   "id": "v-napredak",
+   "dokaz": "Mesec u brojkama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Merenja",
+   "opis": "Težina i obimi kroz vreme, u tabeli.",
+   "slajd": 49,
+   "id": "v-merenja",
+   "dokaz": "Merenja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Novo merenje",
+   "opis": "Težina, grudi, ruke, struk, gluteus, butine i procenat masti.",
+   "slajd": 49,
+   "id": "v-merenja",
+   "dokaz": "Novo merenje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "BMI",
+   "opis": "Odnos težine i visine računa se sam.",
+   "slajd": 49,
+   "id": "v-merenja",
+   "dokaz": "BMI",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Tabela poređenja",
+   "opis": "Pokazuje šta je palo, a šta poraslo, zeleno kad ide ka cilju.",
+   "slajd": 49,
+   "id": "v-merenja",
+   "dokaz": "Tabela poređenja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Svi unosi i Uporedi",
+   "opis": "Bilo koja dva merenja mogu da se porede.",
+   "slajd": 49,
+   "id": "v-merenja",
+   "dokaz": "Bilo koja dva merenja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Izmena i brisanje merenja",
+   "opis": "Pogrešan unos se ispravlja ili briše.",
+   "slajd": 49,
+   "id": "v-merenja",
+   "dokaz": "ispravi ili obriše",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Fotografije napretka",
+   "opis": "Slike tela kroz vreme, slikane kamerom ili iz galerije.",
+   "slajd": 50,
+   "id": "v-fotografije",
+   "dokaz": "Fotografije napretka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Privatno ili Podeljeno",
+   "opis": "Fotografija je privatna dok je klijent sam ne podeli sa trenerom.",
+   "slajd": 50,
+   "id": "v-fotografije",
+   "dokaz": "Privatno ili podeljeno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Pre i sad",
+   "opis": "Dve fotografije jedna pored druge.",
+   "slajd": 50,
+   "id": "v-fotografije",
+   "dokaz": "Pre i sad",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.9",
+   "tema": "Napredak",
+   "opcija": "Podeli pre i posle",
+   "opis": "Poređenje postaje slika za Instagram.",
+   "slajd": 50,
+   "id": "v-fotografije",
+   "dokaz": "Podeli pre i posle",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Tvoja članarina",
+   "opis": "Digitalna članska kartica sa preostalim treninzima i datumom važenja.",
+   "slajd": 51,
+   "id": "v-clanarina",
+   "dokaz": "Tvoja članarina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Članarina je istekla",
+   "opis": "Ekran odmah nudi pakete za produženje.",
+   "slajd": 51,
+   "id": "v-clanarina",
+   "dokaz": "Članarina je istekla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Iskoristio si sve treninge",
+   "opis": "Poruka kad je paket potrošen pre datuma isteka.",
+   "slajd": 51,
+   "id": "v-clanarina",
+   "dokaz": "treninzi potrošeni",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Paketi",
+   "opis": "Trenerov cenovnik sa cenom po treningu.",
+   "slajd": 51,
+   "id": "v-clanarina",
+   "dokaz": "Trenerov cenovnik",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Izaberi paket: Keš lično",
+   "opis": "Klijent plaća treneru, a članarina kreće kad je on potvrdi.",
+   "slajd": 52,
+   "id": "v-placanje",
+   "dokaz": "Keš lično",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Izaberi paket: Na račun",
+   "opis": "Klijent uplaćuje na trenerov račun.",
+   "slajd": 52,
+   "id": "v-placanje",
+   "dokaz": "trenerov račun",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Uplatnica sa IPS QR kodom",
+   "opis": "Klijent skenira kod u aplikaciji svoje banke i svi podaci se sami popune.",
+   "slajd": 52,
+   "id": "v-placanje",
+   "dokaz": "IPS QR",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Kopiraj podatke za uplatu",
+   "opis": "Račun, iznos, model i poziv na broj kopiraju se dodirom.",
+   "slajd": 52,
+   "id": "v-placanje",
+   "dokaz": "kopiraju dodirom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Tvoji zahtevi",
+   "opis": "Stanje poslatog zahteva: čeka potvrdu ili odbijen.",
+   "slajd": 52,
+   "id": "v-placanje",
+   "dokaz": "Prati zahtev",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Otkaži zahtev",
+   "opis": "Klijent povlači zahtev dok ga trener nije potvrdio.",
+   "slajd": 52,
+   "id": "v-placanje",
+   "dokaz": "može da ga otkaže",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.10",
+   "tema": "Članarina",
+   "opcija": "Zaključan pristup",
+   "opis": "Bez važeće članarine treninzi i ishrana čekaju, a poruke treneru i dalje rade.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Brana pretplate se ne prikazuje"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Poruke sa trenerom",
+   "opis": "Direktan čet u aplikaciji, trener dobija obaveštenje.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "Poruke sa trenerom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Brzi odgovori vežbača",
+   "opis": "Stižem, Kasnim 10 min, Imam pitanje, Hvala.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "Brzi odgovori",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Pozovi trenera",
+   "opis": "Telefonski poziv iz četa.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "pozove trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Tvoj profil",
+   "opis": "Cilj, broj treninga, niz dana i trener.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "Tvoj profil",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Uredi podatke",
+   "opis": "Ime, telefon, slika, cilj, visina, težina, godište, pol.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "Uredi podatke",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Cilj vežbača",
+   "opis": "Mršavljenje, masa, izdržljivost, mobilnost ili opšte stanje.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "mršavljenje, masa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Beleške za trenera",
+   "opis": "Klijent sam upisuje povrede, alergije i ograničenja.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "beleške o povredama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Zdravstveni podaci",
+   "opis": "Koraci, kalorije, puls i treninzi sa sata za poslednjih 30 dana.",
+   "slajd": 54,
+   "id": "v-zdravlje",
+   "dokaz": "Zdravstveni podaci",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Povuci sa sata",
+   "opis": "Ručno osvežavanje podataka sa sata i telefona.",
+   "slajd": 54,
+   "id": "v-zdravlje",
+   "dokaz": "Povuci sa sata",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Trening sa sata: detalj",
+   "opis": "Trčanje, hodanje, bicikl, HIIT, joga, plivanje ili snaga, sa pulsom i zonama.",
+   "slajd": 54,
+   "id": "v-zdravlje",
+   "dokaz": "Trčanje, hodanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Podrška",
+   "opis": "Čet sa FitLink timom, odgovor stiže i kao obaveštenje.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "FitLink podrškom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "2.11",
+   "tema": "Poruke, profil i podrška",
+   "opcija": "Pregled aplikacije",
+   "opis": "Ponovo otvara vodič kroz ekrane.",
+   "slajd": 53,
+   "id": "v-poruke-profil",
+   "dokaz": "Pregled aplikacije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Početni ekran na satu",
+   "opis": "Sledeći trening i stanje veze sa telefonom.",
+   "slajd": 55,
+   "id": "s-pocetak",
+   "dokaz": "Sledeći trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Uloguj se na iPhone-u",
+   "opis": "Sat sam preuzme nalog sa telefona.",
+   "slajd": 55,
+   "id": "s-pocetak",
+   "dokaz": "Prijava sa telefona",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Izbor treninga",
+   "opis": "Klijent bira dan programa ili slobodan trening.",
+   "slajd": 55,
+   "id": "s-pocetak",
+   "dokaz": "Izbor treninga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Pokrećem",
+   "opis": "Kratak ekran dok trening kreće.",
+   "slajd": 55,
+   "id": "s-pocetak",
+   "dokaz": "Pokrećem",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Serija na satu",
+   "opis": "Vežba, serija, težina i ponavljanja, na ruci.",
+   "slajd": 56,
+   "id": "s-serija",
+   "dokaz": "Vežba, serija, kilaža",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Brojčanik na satu",
+   "opis": "Kilaža i ponavljanja se unose velikim tasterima na satu.",
+   "slajd": 56,
+   "id": "s-serija",
+   "dokaz": "Brojčanik na satu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "2× kg na satu",
+   "opis": "Težina po ruci za vežbe sa bučicama.",
+   "slajd": 56,
+   "id": "s-serija",
+   "dokaz": "težina po ruci",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Superset na satu",
+   "opis": "Sat vodi kroz spojene vežbe.",
+   "slajd": 56,
+   "id": "s-serija",
+   "dokaz": "spojene vežbe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Kardio na satu",
+   "opis": "Vežba na vreme, a minuti se podešavaju krunom sata.",
+   "slajd": 56,
+   "id": "s-serija",
+   "dokaz": "krunom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Nacrt serije sa telefona",
+   "opis": "Brojke ukucane na telefonu odmah se pojave na satu.",
+   "slajd": 56,
+   "id": "s-serija",
+   "dokaz": "ukucan na telefonu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Pauza na satu",
+   "opis": "Odbrojavanje odmora, sledeća serija i puls.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Odbrojavanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Dodaj 30 s i Dalje",
+   "opis": "Produženje ili preskakanje odmora sa ruke.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Doda 30 sekundi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Zone: lestvica",
+   "opis": "Prikaz pet stepena napora kao lestvica.",
+   "slajd": 57,
+   "id": "s-napor",
+   "dokaz": "Lestvica",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Zone: traka",
+   "opis": "Isti podaci kao vodoravna traka.",
+   "slajd": 57,
+   "id": "s-napor",
+   "dokaz": "Traka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Zone: prsten",
+   "opis": "Isti podaci kao krug oko pulsa.",
+   "slajd": 57,
+   "id": "s-napor",
+   "dokaz": "Prsten",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Zone: tabla",
+   "opis": "Puls, prosek, kalorije i vreme kao tabla sa brojkama.",
+   "slajd": 57,
+   "id": "s-napor",
+   "dokaz": "Tabla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Slobodan trening na satu",
+   "opis": "Štoperica, puls i kalorije, bez plana.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Slobodan trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Poruka od trenera na satu",
+   "opis": "Trenerova poruka stiže klijentu na ruku, usred serije.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Poruka od trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Rad bez veze",
+   "opis": "Serije čekaju u redu i šalju se čim se veza vrati.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Rad bez veze",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Bravo! Trening završen",
+   "opis": "Završni ekran na satu.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Bravo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Jedan trening, dva uređaja",
+   "opis": "Sat i telefon vode isti trening, pa klijent može da pređe sa jednog na drugi.",
+   "slajd": 55,
+   "id": "s-pocetak",
+   "dokaz": "isti trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.1",
+   "tema": "Sat: vežbač",
+   "opcija": "Čuvanje u Apple Health",
+   "opis": "Trening sa sata se upisuje u zdravstvene podatke na telefonu.",
+   "slajd": 58,
+   "id": "s-pauza",
+   "dokaz": "Apple Health",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Uživo na satu",
+   "opis": "Spisak ko trenira, sa pulsom i kalorijama.",
+   "slajd": 59,
+   "id": "s-trener-uzivo",
+   "dokaz": "Ko trenira",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Vežbač na satu",
+   "opis": "Serija, puls i zona jednog klijenta, sa dugmetom Poruka.",
+   "slajd": 59,
+   "id": "s-trener-uzivo",
+   "dokaz": "Jedan klijent",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Brza poruka sa sata",
+   "opis": "Bravo samo tako, Smanji tempo, Odmori 30s, stiže na sat vežbača.",
+   "slajd": 59,
+   "id": "s-trener-uzivo",
+   "dokaz": "Brza poruka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Upozorenje: Zona 5",
+   "opis": "Sat trenera zavibrira kad je klijent na najvišem naporu.",
+   "slajd": 59,
+   "id": "s-trener-uzivo",
+   "dokaz": "najjačem naporu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Trening još traje",
+   "opis": "Upozorenje na zaboravljen trening, sa dugmetom Zaustavi.",
+   "slajd": 60,
+   "id": "s-trener-dan",
+   "dokaz": "Trening još traje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Danas na satu",
+   "opis": "Današnji termini i zahtevi za članarinu.",
+   "slajd": 60,
+   "id": "s-trener-dan",
+   "dokaz": "Šta je danas",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Termin na satu",
+   "opis": "Ko dolazi na izabrani termin, pojedinačni ili grupni.",
+   "slajd": 60,
+   "id": "s-trener-dan",
+   "dokaz": "ko dolazi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Zahtev za članarinu na satu",
+   "opis": "Trener potvrđuje ili odbija uplatu sa ruke.",
+   "slajd": 60,
+   "id": "s-trener-dan",
+   "dokaz": "Potvrdi ili odbij uplatu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.2",
+   "tema": "Sat: trener",
+   "opcija": "Pretplata je istekla",
+   "opis": "Sat upućuje trenera da otvori aplikaciju na telefonu.",
+   "slajd": 60,
+   "id": "s-trener-dan",
+   "dokaz": "sat upućuje na telefon",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.3",
+   "tema": "Zaključan ekran telefona",
+   "opcija": "Kartica treninga na zaključanom ekranu",
+   "opis": "Vežba, serija, puls i kalorije vide se bez otključavanja. Na Androidu je to stalno obaveštenje.",
+   "slajd": 61,
+   "id": "s-telefon-vezbac",
+   "dokaz": "bez otključavanja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.3",
+   "tema": "Zaključan ekran telefona",
+   "opcija": "Odmor na zaključanom ekranu",
+   "opis": "Odbrojavanje i sledeća serija.",
+   "slajd": 61,
+   "id": "s-telefon-vezbac",
+   "dokaz": "Odbrojavanje i sledeća serija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.3",
+   "tema": "Zaključan ekran telefona",
+   "opcija": "Kardio i slobodan trening na zaključanom ekranu",
+   "opis": "Vreme, puls i kalorije.",
+   "slajd": 61,
+   "id": "s-telefon-vezbac",
+   "dokaz": "Kardio i slobodan trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.3",
+   "tema": "Zaključan ekran telefona",
+   "opcija": "Dynamic Island",
+   "opis": "Isti podaci u ostrvu na vrhu novijih iPhone-a.",
+   "slajd": 61,
+   "id": "s-telefon-vezbac",
+   "dokaz": "Dynamic Island",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "3.3",
+   "tema": "Zaključan ekran telefona",
+   "opcija": "Kartica trenera na zaključanom ekranu",
+   "opis": "Do tri klijenta sa pulsom i odmorom, ostali kao i još N. Na Androidu je to stalno obaveštenje.",
+   "slajd": 62,
+   "id": "s-telefon-trener",
+   "dokaz": "Do tri klijenta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Povezani uređaji",
+   "opis": "Jedan ekran za sve što može da šalje puls.",
+   "slajd": 63,
+   "id": "u-povezani",
+   "dokaz": "Povezani uređaji",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Apple Watch",
+   "opis": "Puna aplikacija na satu, a trening se pali i na satu kad krene na telefonu.",
+   "slajd": 63,
+   "id": "u-povezani",
+   "dokaz": "Apple Watch",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Senzor pulsa",
+   "opis": "Bluetooth traka za grudi, narukvica ili sat koji emituje puls.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "Senzor pulsa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Huawei sat",
+   "opis": "Modeli Watch GT, Watch Fit i slični, preko opcije HR Data Broadcasts. Ako opcije nema u meniju, taj model nije podržan.",
+   "slajd": 65,
+   "id": "u-huawei",
+   "dokaz": "Huawei Watch GT",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Garmin sat",
+   "opis": "Venu, Vivoactive, Forerunner, Fenix, Epix, Enduro, Tactix, Instinct, preko opcije Broadcast Heart Rate.",
+   "slajd": 66,
+   "id": "u-garmin",
+   "dokaz": "Broadcast Heart Rate",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Uputstvo: Garmin, Venu 4, Vivoactive 6, Forerunner 165, 255, 265, 570, 955, 965, 970, Fenix 8, Fenix E",
+   "opis": "Tačan put kroz meni sata za ove modele.",
+   "slajd": 66,
+   "id": "u-garmin",
+   "dokaz": "Forerunner 165, 255, 265, 570, 955, 965, 970",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Uputstvo: Garmin, Venu 3, Vivoactive 5",
+   "opis": "Tačan put kroz meni za ove modele.",
+   "slajd": 66,
+   "id": "u-garmin",
+   "dokaz": "Venu 3, Vivoactive 5",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Uputstvo: Garmin, Fenix 7 i stariji, Epix, Enduro, Tactix, Instinct 2 i 3, Instinct Crossover",
+   "opis": "Tačan put kroz meni za ove modele.",
+   "slajd": 66,
+   "id": "u-garmin",
+   "dokaz": "Fenix 7 i stariji",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Uputstvo: Garmin, Venu 2, Venu Sq, Vivoactive 4 i stariji",
+   "opis": "Tačan put kroz meni za ove modele.",
+   "slajd": 66,
+   "id": "u-garmin",
+   "dokaz": "Venu 2, Venu Sq, Vivoactive 4",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Narukvica koja meri na komandu (HSK)",
+   "opis": "Jeftina narukvica bez standardnog pulsa radi jer je aplikacija sama pita za merenje.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "Narukvica HSK",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Traži uređaje",
+   "opis": "Telefon pronađe uređaje u blizini i prikaže ih sa jačinom signala.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "Telefon sam pronađe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Prikaži samo uređaje sa pulsom",
+   "opis": "Spisak se sužava na one koji stvarno šalju puls.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "samo one koji šalju puls",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Zapamćen uređaj i Zaboravi",
+   "opis": "Uređaj se pamti i sledeći put se povezuje sam.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "Pamti tvoj uređaj",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Baterija uređaja",
+   "opis": "Aplikacija pokazuje stanje baterije trake ili sata, kad ga uređaj javlja.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "Stanje baterije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Ne javljaju se svi",
+   "opis": "Pre treninga aplikacija kaže koji sačuvani uređaj se ne javlja.",
+   "slajd": 64,
+   "id": "u-senzor",
+   "dokaz": "ne javi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Pokreni bez uređaja i Ne pitaj me više",
+   "opis": "Trening može da krene i bez sata ili trake.",
+   "slajd": 37,
+   "id": "v-trening-start",
+   "dokaz": "Može i bez uređaja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Zdravlje (Apple Health)",
+   "opis": "Čita puls, kalorije, korake, distancu i puls u mirovanju.",
+   "slajd": 67,
+   "id": "u-zdravlje",
+   "dokaz": "Apple Health",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Zdravlje (Health Connect)",
+   "opis": "Isto na Androidu, preko Google Health Connect-a.",
+   "slajd": 67,
+   "id": "u-zdravlje",
+   "dokaz": "Health Connect",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Rad u pozadini",
+   "opis": "Android uputstvo po proizvođaču telefona, da telefon ne prekine puls dok je zaključan.",
+   "slajd": 68,
+   "id": "u-pomoc",
+   "dokaz": "Rad u pozadini",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Dijagnostika: Šta uređaj šalje",
+   "opis": "Kad se neki sat neće povezati, aplikacija snimi šta on šalje.",
+   "slajd": 68,
+   "id": "u-pomoc",
+   "dokaz": "Snimi šta uređaj šalje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "4.1",
+   "tema": "Povezivanje",
+   "opcija": "Dijagnostika: izveštaj",
+   "opis": "Rezultat snimanja koji se kopira i šalje podršci.",
+   "slajd": 68,
+   "id": "u-pomoc",
+   "dokaz": "Izveštaj za podršku",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.1",
+   "tema": "Okvir",
+   "opcija": "Prijava na fitlink.rs/dashboard",
+   "opis": "Isti nalog i isti podaci kao u aplikaciji.",
+   "slajd": 69,
+   "id": "w-pocetna",
+   "dokaz": "fitlink.rs/dashboard",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.1",
+   "tema": "Okvir",
+   "opcija": "Bočni meni",
+   "opis": "Šest celina: Pregled, Raspored, Sadržaj, Poslovanje, Komunikacija, Nalog.",
+   "slajd": 69,
+   "id": "w-pocetna",
+   "dokaz": "Meni sa strane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.1",
+   "tema": "Okvir",
+   "opcija": "Brojevi u meniju",
+   "opis": "Pored Uživo, Uplate i Poruke stoji koliko ih čeka.",
+   "slajd": 69,
+   "id": "w-pocetna",
+   "dokaz": "Broj pored stavke",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Početna na računaru",
+   "opis": "Ceo studio na širokom ekranu: današnji raspored, ko trenira, zahtevi i prečice.",
+   "slajd": 69,
+   "id": "w-pocetna",
+   "dokaz": "Ceo studio",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Uredi početnu na računaru",
+   "opis": "Delovi se prevlače mišem i sakrivaju, a raspored ostaje na nalogu.",
+   "slajd": 69,
+   "id": "w-pocetna",
+   "dokaz": "Složi početnu po svom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Uživo na računaru",
+   "opis": "Velika kontrolna tabla svih koji treniraju.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Kontrolna tabla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Filter: Svi, Vežba, Odmor",
+   "opis": "Trener bira koga gleda.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Filter: Svi, Vežba, Odmor",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Vežbači po zonama pulsa",
+   "opis": "Raspodela klijenata po stepenu napora.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Ko je na kom stepenu napora",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Prosečan puls u sali",
+   "opis": "Jedna brojka za celu grupu koja trenira.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Prosečan puls u sali",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Kriva pulsa u spisku",
+   "opis": "Mali grafik pulsa pored svakog klijenta.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Kriva pulsa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Detalj pored spiska",
+   "opis": "Klikom na klijenta detalj se otvara desno, a spisak ostaje vidljiv.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Detalj pored spiska",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Obaveštenje svima sa Uživo",
+   "opis": "Poruka svim klijentima direktno sa table.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Obaveštenje svima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Ceo trening uživo",
+   "opis": "Isti alati kao na telefonu: serije, redosled, superset, zamena vežbe, poruke.",
+   "slajd": 70,
+   "id": "w-uzivo",
+   "dokaz": "Ceo trening jednog klijenta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Vežbači na računaru",
+   "opis": "Spisak sa filterima, redovnošću i pozivnicama.",
+   "slajd": 71,
+   "id": "w-vezbaci",
+   "dokaz": "Svi klijenti",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Profil vežbača na računaru",
+   "opis": "Sve o klijentu u više kolona.",
+   "slajd": 72,
+   "id": "w-profil-klijenta",
+   "dokaz": "Sve o klijentu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Poslednji rekordi i treninzi",
+   "opis": "Na profilu odmah spremno za deljenje kao slika.",
+   "slajd": 72,
+   "id": "w-profil-klijenta",
+   "dokaz": "Poslednji rekordi i treninzi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.2",
+   "tema": "Pregled",
+   "opcija": "Grafici klijenta",
+   "opis": "Volumen poslednjih treninga, prosečan puls i trajanje za 30 dana.",
+   "slajd": 72,
+   "id": "w-profil-klijenta",
+   "dokaz": "Grafici klijenta",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.3",
+   "tema": "Raspored",
+   "opcija": "Kalendar na računaru",
+   "opis": "Mesec i dan zajedno, sa listanjem napred i nazad.",
+   "slajd": 73,
+   "id": "w-kalendar",
+   "dokaz": "Mesec i dan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.3",
+   "tema": "Raspored",
+   "opcija": "Upis u termin na računaru",
+   "opis": "Klijent ili gost se upisuje iz detalja termina.",
+   "slajd": 73,
+   "id": "w-kalendar",
+   "dokaz": "Upis u termin",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.3",
+   "tema": "Raspored",
+   "opcija": "Termini na računaru",
+   "opis": "Nedeljna mreža u kojoj klik na polje dodaje ili sklanja vrstu treninga.",
+   "slajd": 74,
+   "id": "w-termini",
+   "dokaz": "Radna nedelja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.4",
+   "tema": "Sadržaj",
+   "opcija": "Biblioteka vežbi na računaru",
+   "opis": "Pretraga i filteri sa velikim prikazom vežbe.",
+   "slajd": 75,
+   "id": "w-biblioteka",
+   "dokaz": "Biblioteka vežbi",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.4",
+   "tema": "Sadržaj",
+   "opcija": "Nova vežba sa video linkom",
+   "opis": "Prima YouTube, Vimeo ili direktan .mp4 link.",
+   "slajd": 75,
+   "id": "w-biblioteka",
+   "dokaz": "Nova vežba sa video linkom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.4",
+   "tema": "Sadržaj",
+   "opcija": "Programi treninga na računaru",
+   "opis": "Lista programa sa udelom mišića.",
+   "slajd": 76,
+   "id": "w-program",
+   "dokaz": "Spisak programa",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.4",
+   "tema": "Sadržaj",
+   "opcija": "Uređivač programa na računaru",
+   "opis": "Dani, vežbe, serije i tipovi serija na širokom ekranu.",
+   "slajd": 76,
+   "id": "w-program",
+   "dokaz": "Program se slaže",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.4",
+   "tema": "Sadržaj",
+   "opcija": "Planovi ishrane na računaru",
+   "opis": "Lista planova sa kalorijama.",
+   "slajd": 77,
+   "id": "w-ishrana",
+   "dokaz": "Lista planova sa kalorijama",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.4",
+   "tema": "Sadržaj",
+   "opcija": "Uređivač ishrane na računaru",
+   "opis": "Dani, obroci, namirnice i nedeljni raspored, uz promenu redosleda namirnica.",
+   "slajd": 77,
+   "id": "w-ishrana",
+   "dokaz": "Plan ishrane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.5",
+   "tema": "Poslovanje",
+   "opcija": "Finansije na računaru",
+   "opis": "Prihod po mesecima, raspodela po paketima, najbolji klijenti i članarine na isteku.",
+   "slajd": 78,
+   "id": "w-finansije",
+   "dokaz": "Prihod po mesecima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.5",
+   "tema": "Poslovanje",
+   "opcija": "Paketi članarina na računaru",
+   "opis": "Cenovnik sa cenom po treningu.",
+   "slajd": 80,
+   "id": "w-paketi",
+   "dokaz": "Cena po treningu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.5",
+   "tema": "Poslovanje",
+   "opcija": "Uplate na računaru",
+   "opis": "Zahtevi na čekanju i tabela članarina sa filterima i aktivnošću za 30 dana.",
+   "slajd": 79,
+   "id": "w-uplate",
+   "dokaz": "Uplate potvrdiš",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Poruke na računaru",
+   "opis": "Spisak razgovora levo, otvoren čet desno.",
+   "slajd": 81,
+   "id": "w-poruke",
+   "dokaz": "Spisak razgovora",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Obaveštenja na računaru",
+   "opis": "Sve što se desilo kod klijenata.",
+   "slajd": 81,
+   "id": "w-poruke",
+   "dokaz": "Obaveštenja o svemu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Podešavanja obaveštenja na računaru",
+   "opis": "Trener bira šta mu stiže.",
+   "slajd": 81,
+   "id": "w-poruke",
+   "dokaz": "Biraš šta ti stiže",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Javi se vežbačima na računaru",
+   "opis": "Isti spisak onih koji su prestali da dolaze.",
+   "slajd": 81,
+   "id": "w-poruke",
+   "dokaz": "Javi se vežbačima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Objave na računaru",
+   "opis": "Pravljenje slika za Instagram, sa velikim pregledom kartice.",
+   "slajd": 82,
+   "id": "w-objave",
+   "dokaz": "Slike za Instagram",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Slika sa računara",
+   "opis": "Fotografija za karticu bira se iz fajlova na računaru.",
+   "slajd": 82,
+   "id": "w-objave",
+   "dokaz": "iz fajlova na računaru",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Podsetnici na računaru",
+   "opis": "Podešavanje podsetnika za trenera.",
+   "slajd": 83,
+   "id": "w-podsetnici",
+   "dokaz": "Za trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Podsetnici za klijente na računaru",
+   "opis": "Podešavanje šta klijentima stiže.",
+   "slajd": 83,
+   "id": "w-podsetnici",
+   "dokaz": "Za klijente",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.6",
+   "tema": "Komunikacija",
+   "opcija": "Podrška na računaru",
+   "opis": "Čet sa FitLink timom.",
+   "slajd": 81,
+   "id": "w-poruke",
+   "dokaz": "FitLink podrškom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.7",
+   "tema": "Nalog",
+   "opcija": "Profil na računaru",
+   "opis": "Studio, kontakt, specijalnosti, račun za uplate, pravila otkazivanja i javna stranica.",
+   "slajd": 84,
+   "id": "w-profil-trenera",
+   "dokaz": "Podaci o studiju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "5.7",
+   "tema": "Nalog",
+   "opcija": "Javna stranica trenera",
+   "opis": "Stranica koju vidi bilo ko: o treneru, specijalnosti, paketi i dugme za prijavu.",
+   "slajd": 84,
+   "id": "w-profil-trenera",
+   "dokaz": "Javna stranica",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Notifikacije trenera",
+   "opis": "Spisak svih dešavanja, po danima, sa dugmetom koje vodi na pravo mesto.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Svako obaveštenje vodi pravo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Rezervacija",
+   "opis": "Klijent je rezervisao termin.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Rezervacija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Otkazivanje",
+   "opis": "Klijent je otkazao termin.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Otkazivanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Lista čekanja (trener)",
+   "opis": "Klijent se prijavio na listu čekanja.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Lista čekanja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Završen trening",
+   "opis": "Klijent je završio trening, sa ulazom u detalj.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Završen trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Lični rekord",
+   "opis": "Klijent je oborio rekord, javlja se kad se trening završi, iz konačnih brojki.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Lični rekord",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Poruka vežbača",
+   "opis": "Nova poruka u četu.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Poruka vežbača",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Zahtev za članarinu",
+   "opis": "Klijent je izabrao paket i čeka potvrdu.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Zahtev za članarinu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Vežbač potvrdio uplatu",
+   "opis": "Klijent javlja da je platio.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Vežbač potvrdio uplatu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Istekla članarina",
+   "opis": "Klijentu je istekla članarina.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Istekla članarina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "FitLink pretplata",
+   "opis": "Trenerova pretplata uskoro ističe.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Uskoro ističe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Pretplata istekla",
+   "opis": "Trenerova pretplata je istekla.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Pretplata istekla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Plaćanje pretplate nije prošlo",
+   "opis": "Kartica nije prošla pri naplati.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Plaćanje pretplate nije prošlo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Podsetnik za termin",
+   "opis": "Javlja se pre termina, sa imenima ko dolazi.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Podsetnik za termin",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Pregled dana",
+   "opis": "Jutarnji pregled današnjih termina.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Pregled dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.1",
+   "tema": "Obaveštenja koja stižu treneru",
+   "opcija": "Sutrašnji termini",
+   "opis": "Večernji pregled za sledeći dan.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Sutrašnji termini",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.2",
+   "tema": "Šta trener želi da mu stiže",
+   "opcija": "Šta ti stiže",
+   "opis": "Svaka vrsta obaveštenja ima svoj prekidač.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Šta ti stiže",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.2",
+   "tema": "Šta trener želi da mu stiže",
+   "opcija": "Prekidači: Nova rezervacija, Otkazan termin, Lista čekanja",
+   "opis": "Obaveštenja o terminima.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Nova rezervacija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.2",
+   "tema": "Šta trener želi da mu stiže",
+   "opcija": "Prekidači: Završen trening, Novi lični rekord",
+   "opis": "Obaveštenja o treninzima.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Novi lični rekord",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.2",
+   "tema": "Šta trener želi da mu stiže",
+   "opcija": "Prekidač: Nova poruka",
+   "opis": "Obaveštenja o porukama.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Nova poruka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.2",
+   "tema": "Šta trener želi da mu stiže",
+   "opcija": "Prekidači: Zahtev za članarinu, Potvrđena uplata, Istekla članarina",
+   "opis": "Obaveštenja o novcu.",
+   "slajd": 85,
+   "id": "o-treneru",
+   "dokaz": "Potvrđena uplata",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Podsetnici za termine",
+   "opis": "Trener bira kada i kako ga aplikacija podseća na termine.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Podsetnik stigne",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Podsetnik pred termin",
+   "opis": "Prekidač za podsetnike pre svakog termina.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Podsetnik pred termin",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Koliko ranije",
+   "opis": "5, 10, 15, 30, 45, 60 ili 120 minuta, ili svoje vreme, do tri podsetnika.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Koliko ranije",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Jedna za sve",
+   "opis": "Svi koji počinju u isto vreme stižu u jednom obaveštenju.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Jedna za sve",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Po terminu",
+   "opis": "Posebno obaveštenje za svaku vrstu treninga.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "po terminu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Napomene o klijentu",
+   "opis": "U podsetniku piše ko nije platio, kome ističe i ko dolazi prvi put.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Napomene o klijentu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Za koje treninge",
+   "opis": "Podsetnici se pale ili gase po vrsti treninga.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Za koje treninge",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Jutarnji pregled",
+   "opis": "Koliko termina trener ima danas i ko je prvi, u sat koji izabere.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Jutarnji",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Večernji pregled za sutra",
+   "opis": "Sutrašnji termini, da isplanira dan.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "večernji pregled",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.3",
+   "tema": "Podsetnici za trenera",
+   "opcija": "Ovako stiže",
+   "opis": "Živ primer kako će podsetnik izgledati.",
+   "slajd": 86,
+   "id": "o-podsetnici-trener",
+   "dokaz": "Ovako stiže",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Šalji podsetnike klijentima",
+   "opis": "Jedan prekidač za sve klijente.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Šalji podsetnike klijentima",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Pred termin (klijenti)",
+   "opis": "Podsetnik određeni broj minuta ili sati pre treninga, najviše tri.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Pred termin",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Dan pre u isto vreme",
+   "opis": "Za termin u 18:00, podsetnik dan ranije u 18:00.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Dan pre u isto vreme",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Veče pre",
+   "opis": "Podsetnik dan ranije, u izabrano vreme.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "veče pre",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Ujutru na dan termina",
+   "opis": "Podsetnik istog dana, u izabrano vreme.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Ujutru na dan termina",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Rok za otkazivanje u podsetniku",
+   "opis": "Klijent vidi do kad može da otkaže bez gubitka treninga.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "rok za otkazivanje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Poruka klijentima",
+   "opis": "Trenerov tekst na kraju svakog podsetnika, do 140 znakova.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Dodaš svoju poruku",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Za koje treninge (klijenti)",
+   "opis": "Podsetnici po vrsti treninga.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Za svaku vrstu treninga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.4",
+   "tema": "Podsetnici za klijente",
+   "opcija": "Ovako stiže vežbaču",
+   "opis": "Primer podsetnika koji klijent dobija.",
+   "slajd": 87,
+   "id": "o-podsetnici-klijent",
+   "dokaz": "Ovako stiže vežbaču",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Notifikacije vežbača",
+   "opis": "Spisak po danima, a svako obaveštenje vodi na pravo mesto.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Klijent uvek zna",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Sledeći trening",
+   "opis": "Na vrhu spiska stoji kartica sa sledećim terminom.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Sledeći trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Uključi obaveštenja",
+   "opis": "Poziv da se obaveštenja uključe ako su ugašena na telefonu.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Uključi obaveštenja",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Nov program",
+   "opis": "Trener je dodelio program.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Nov program",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Plan ishrane (obaveštenje)",
+   "opis": "Trener je dodelio plan ishrane.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Plan ishrane",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Poruka trenera",
+   "opis": "Nova poruka u četu.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Poruka trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Obaveštenje od trenera",
+   "opis": "Poruka koju je trener poslao svima.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Obaveštenje od trenera",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Članarina ističe",
+   "opis": "Tri dana pre isteka, pa na dan isteka.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Članarina ističe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Članarina istekla",
+   "opis": "Javlja se kad članarina prođe, a trener dobija isto obaveštenje.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Članarina istekla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Potrošen paket",
+   "opis": "Paket nema više slobodnih treninga, a klijent se poziva da uzme novi.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Potrošen paket",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Članarina aktivirana",
+   "opis": "Trener je potvrdio uplatu.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Članarina aktivirana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Zahtev odbijen",
+   "opis": "Trener nije potvrdio zahtev.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Zahtev odbijen",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Termin otkazan",
+   "opis": "Trener je otkazao termin.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Termin otkazan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Upisan na termin",
+   "opis": "Trener je upisao klijenta na termin.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Upisan na termin",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Lista čekanja: oslobodilo se mesto",
+   "opis": "Klijent je dobio mesto u terminu.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Oslobodilo se mesto",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Podsetnik za trening",
+   "opis": "Stiže kako je trener podesio.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Podsetnik za trening",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.5",
+   "tema": "Obaveštenja koja stižu vežbaču",
+   "opcija": "Trening još traje",
+   "opis": "Podsetnik klijentu da završi trening koji je ostao upaljen.",
+   "slajd": 88,
+   "id": "o-vezbacu",
+   "dokaz": "Trening još traje",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.6",
+   "tema": "Mejlovi vežbaču",
+   "opcija": "Pozivnica",
+   "opis": "Mejl od trenera sa šestocifrenim kodom, važi sedam dana.",
+   "slajd": 89,
+   "id": "o-mejl-vezbac",
+   "dokaz": "Pozivnica",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.6",
+   "tema": "Mejlovi vežbaču",
+   "opcija": "Tvoja članarina je aktivna",
+   "opis": "Potvrda sa planom, brojem treninga i datumom važenja.",
+   "slajd": 89,
+   "id": "o-mejl-vezbac",
+   "dokaz": "Članarina je aktivna",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.6",
+   "tema": "Mejlovi vežbaču",
+   "opcija": "Članarina ti ističe",
+   "opis": "Jedan mejl u poslednja tri dana pre isteka, sa brojem preostalih dana.",
+   "slajd": 89,
+   "id": "o-mejl-vezbac",
+   "dokaz": "Članarina uskoro ističe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.6",
+   "tema": "Mejlovi vežbaču",
+   "opcija": "Obaveštenje od trenera mejlom",
+   "opis": "Ono što trener pošalje svima stiže i na mejl.",
+   "slajd": 89,
+   "id": "o-mejl-vezbac",
+   "dokaz": "klijentu stiže i na mejl",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Potvrda naloga",
+   "opis": "Link kojim trener aktivira nalog.",
+   "slajd": 90,
+   "id": "o-mejl-proba",
+   "dokaz": "Potvrda naloga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Kod za novu lozinku",
+   "opis": "Kod za promenu zaboravljene lozinke.",
+   "slajd": 90,
+   "id": "o-mejl-proba",
+   "dokaz": "Kod za novu lozinku",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Tvojih 30 dana je počelo",
+   "opis": "Dobrodošlica kad počne proba.",
+   "slajd": 90,
+   "id": "o-mejl-proba",
+   "dokaz": "Tvojih 30 dana je počelo",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Još 7 dana probe",
+   "opis": "Podsetnik sedam dana pred kraj, sa dve verzije, za trenera sa klijentima i bez njih.",
+   "slajd": 90,
+   "id": "o-mejl-proba",
+   "dokaz": "Još 7 dana probe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Proba ističe za 3 dana",
+   "opis": "Podsetnik tri dana pred kraj.",
+   "slajd": 90,
+   "id": "o-mejl-proba",
+   "dokaz": "Proba ističe za 3 dana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Proba ističe danas",
+   "opis": "Poslednji dan probe.",
+   "slajd": 90,
+   "id": "o-mejl-proba",
+   "dokaz": "pa danas",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Proba je istekla, tvoji podaci su sačuvani",
+   "opis": "Dan posle kraja, podaci ostaju.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "Podaci su sačuvani",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Pretplata je aktivna",
+   "opis": "Potvrda posle plaćanja, sa pregledom svega što trener dobija.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "Pretplata je aktivna",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "FitLink pretplata ističe",
+   "opis": "Podsetnik treneru pred istek pretplate.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "FitLink pretplata ističe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "FitLink pretplata je istekla",
+   "opis": "Mejl posle isteka pretplate.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "FitLink pretplata je istekla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Tvoj nalog čeka još jedan korak",
+   "opis": "Tri sata posle potvrde, trenera koji nije počeo vraća u aplikaciju.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "Tvoj nalog čeka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Sveska, Viber i Excel, ili jedna aplikacija",
+   "opis": "Tri dana posle potvrde, poslednji podsetnik.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "Sveska, Viber i Excel",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "6.7",
+   "tema": "Mejlovi treneru",
+   "opcija": "Odjava od podsetnika",
+   "opis": "Trener jednim klikom isključuje ove mejlove.",
+   "slajd": 91,
+   "id": "o-mejl-pretplata",
+   "dokaz": "Odjava od podsetnika",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Registruj se kao trener",
+   "opis": "Ime, mejl, lozinka i prihvatanje uslova.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Registracija",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Proveri mejl",
+   "opis": "Ekran koji traži potvrdu naloga, sa ponovnim slanjem.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Proveri mejl",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Uloguj se",
+   "opis": "Prijava mejlom i lozinkom.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Uloguj se",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Nastavi kao",
+   "opis": "Brz povratak na poslednji nalog.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Nastavi kao poslednji nalog",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Zaboravljena lozinka",
+   "opis": "Mejl, kod, pa nova lozinka.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Zaboravljena lozinka",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Dovrši profil (trener)",
+   "opis": "Trener upisuje sliku, studio, grad, iskustvo, specijalnosti i tekst o sebi.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Dovrši profil",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Odjavi se",
+   "opis": "Izlazak iz naloga uz potvrdu.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Odjavi se",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Obriši nalog",
+   "opis": "Korisnik sam briše nalog iz aplikacije, uz potvrdu upisom mejla.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Brisanje naloga",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Brisanje naloga na sajtu",
+   "opis": "Javna stranica sa uputstvom za brisanje naloga.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "uputstvo je i na sajtu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.1",
+   "tema": "Nalog",
+   "opcija": "Politika privatnosti i Uslovi korišćenja",
+   "opis": "Pravni dokumenti u aplikaciji i na sajtu.",
+   "slajd": 97,
+   "id": "p-nalog",
+   "dokaz": "Politika privatnosti",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.2",
+   "tema": "Cena i proba",
+   "opcija": "Vežbačima besplatno",
+   "opis": "Klijent ne plaća FitLink, plaća samo trener.",
+   "slajd": 92,
+   "id": "p-cena",
+   "dokaz": "Vežbačima besplatno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.2",
+   "tema": "Cena i proba",
+   "opcija": "Proba 30 dana bez kartice",
+   "opis": "Počinje čim trener potvrdi nalog.",
+   "slajd": 92,
+   "id": "p-cena",
+   "dokaz": "30 dana je besplatno i bez kartice",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.2",
+   "tema": "Cena i proba",
+   "opcija": "Mesečna: 49 EUR",
+   "opis": "Pretplata iz meseca u mesec.",
+   "slajd": 92,
+   "id": "p-cena",
+   "dokaz": "49 EUR",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.2",
+   "tema": "Cena i proba",
+   "opcija": "Godišnja: 349 EUR",
+   "opis": "Jedna uplata za godinu, oko 29 EUR mesečno, ušteda 239 EUR, uz fakturu za firmu.",
+   "slajd": 92,
+   "id": "p-cena",
+   "dokaz": "349",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.2",
+   "tema": "Cena i proba",
+   "opcija": "Sve uključeno",
+   "opis": "Neograničen broj vežbača, programi, ishrana, termini, čet, uživo praćenje, sat i IPS QR naplata u oba plana.",
+   "slajd": 92,
+   "id": "p-cena",
+   "dokaz": "Sve uključeno",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Stranica Trenerski nalog",
+   "opis": "Trener na sajtu vidi stanje pretplate i šta sledi.",
+   "slajd": 93,
+   "id": "p-pokretanje",
+   "dokaz": "fitlink.rs/pretplata",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Izaberi plan",
+   "opis": "Izbor mesečnog ili godišnjeg plana.",
+   "slajd": 93,
+   "id": "p-pokretanje",
+   "dokaz": "Izaberi plan",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Preostali dani probe ostaju",
+   "opis": "Ko izabere plan ranije ne gubi dane probe.",
+   "slajd": 93,
+   "id": "p-pokretanje",
+   "dokaz": "ne gubi preostale dane probe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Plaćanje karticom preko Stripe-a",
+   "opis": "Kartica se unosi na zaštićenom obrascu za plaćanje.",
+   "slajd": 93,
+   "id": "p-pokretanje",
+   "dokaz": "Stripe",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Pređi na godišnju",
+   "opis": "Mesečni pretplatnik prelazi na godišnji plan.",
+   "slajd": 95,
+   "id": "p-kartice",
+   "dokaz": "Pređi na godišnju",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Obnovi za još godinu",
+   "opis": "Godišnji pretplatnik produžava pristup.",
+   "slajd": 95,
+   "id": "p-kartice",
+   "dokaz": "Obnovi za još godinu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Otkaži pretplatu",
+   "opis": "Pristup ostaje do kraja plaćenog perioda.",
+   "slajd": 96,
+   "id": "p-otkazivanje",
+   "dokaz": "Otkaži pretplatu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Reaktiviraj pretplatu",
+   "opis": "Vraća otkazanu mesečnu pretplatu.",
+   "slajd": 96,
+   "id": "p-otkazivanje",
+   "dokaz": "Reaktiviraj pretplatu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Kartice",
+   "opis": "Dodavanje nove kartice i izbor glavne.",
+   "slajd": 95,
+   "id": "p-kartice",
+   "dokaz": "Dodaš novu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "Fakture",
+   "opis": "Spisak računa za preuzimanje.",
+   "slajd": 95,
+   "id": "p-kartice",
+   "dokaz": "Fakture",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.3",
+   "tema": "Stranica pretplate",
+   "opcija": "FitLink na računaru",
+   "opis": "Na stranici pretplate je prečica do kontrolne table, sa linkom za kopiranje.",
+   "slajd": 93,
+   "id": "p-pokretanje",
+   "dokaz": "Prečica do kontrolne table",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Proba bez kartice",
+   "opis": "Koliko dana probe je ostalo.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Proba bez kartice",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Proba sa izabranim planom",
+   "opis": "Datum prve naplate.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Proba sa izabranim planom",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Pretplata je aktivna",
+   "opis": "Datum sledeće naplate ili važenja.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Pretplata je aktivna",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Naplata nije uspela",
+   "opis": "Pristup još traje, a trener je upućen da proveri karticu.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Naplata nije uspela",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Pretplata je otkazana",
+   "opis": "Pristup traje do navedenog datuma.",
+   "slajd": 96,
+   "id": "p-otkazivanje",
+   "dokaz": "Pretplata je otkazana",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Proba je istekla",
+   "opis": "Trener bira plan da nastavi.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Proba je istekla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Pretplata je istekla",
+   "opis": "Bez pristupa dok se ne obnovi.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Pretplata je istekla",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.4",
+   "tema": "Stanja pretplate",
+   "opcija": "Stanje: Još nemaš pretplatu",
+   "opis": "Nalog koji nikad nije pokrenuo pretplatu.",
+   "slajd": 94,
+   "id": "p-stanja",
+   "dokaz": "Još nemaš pretplatu",
+   "status": "na_slajdu"
+  },
+  {
+   "odeljak": "7.5",
+   "tema": "Kad pretplata nije aktivna",
+   "opcija": "Nemaš aktivnu pretplatu",
+   "opis": "Trener može da razgleda aplikaciju, a izmene su zaključane.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Brana pretplate se ne prikazuje"
+  },
+  {
+   "odeljak": "7.5",
+   "tema": "Kad pretplata nije aktivna",
+   "opcija": "Zaključane radnje",
+   "opis": "Potvrda uplate, dodela programa, novi paket i poziv vežbača čekaju pretplatu.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Brana pretplate se ne prikazuje"
+  },
+  {
+   "odeljak": "7.5",
+   "tema": "Kad pretplata nije aktivna",
+   "opcija": "Trener je neaktivan",
+   "opis": "Klijent vidi da trener nema pretplatu i da treba da mu se javi.",
+   "slajd": null,
+   "id": null,
+   "dokaz": null,
+   "status": "izostavljeno",
+   "razlog": "Brana pretplate se ne prikazuje"
+  }
+ ],
+ "slike": {
+  "04-t-pocetna.webp": [
+   "naslovna",
+   "sta-je",
+   "gde-radi",
+   "d-trener",
+   "t-pocetna"
+  ],
+  "10-t-detalj.webp": [
+   "naslovna",
+   "t-uzivo",
+   "s-telefon-trener",
+   "kraj"
+  ],
+  "56-s-set.webp": [
+   "naslovna",
+   "sta-je",
+   "d-sat",
+   "kraj"
+  ],
+  "36-v-pocetna.webp": [
+   "sta-je",
+   "d-vezbac",
+   "v-pocetna"
+  ],
+  "03-w-pocetna.webp": [
+   "gde-radi"
+  ],
+  "20-a-dodaj-namirnicu.webp": [
+   "gde-radi",
+   "t-namirnice"
+  ],
+  "59-s-t-uzivo.webp": [
+   "gde-radi",
+   "d-sat"
+  ],
+  "22-t-kalendar.webp": [
+   "d-trener",
+   "t-kalendar"
+  ],
+  "10-t-uzivo.webp": [
+   "d-trener",
+   "t-uzivo",
+   "s-telefon-trener"
+  ],
+  "04-t-studio.webp": [
+   "t-pocetna"
+  ],
+  "04-t-uredi-pocetnu.webp": [
+   "t-pocetna"
+  ],
+  "05-t-redovnost.webp": [
+   "t-klijenti"
+  ],
+  "05-t-javi-se.webp": [
+   "t-klijenti"
+  ],
+  "06-t-pozovi.webp": [
+   "t-pozivanje"
+  ],
+  "06-t-poslate-meni.webp": [
+   "t-pozivanje"
+  ],
+  "07-t-profil-vrh.webp": [
+   "t-profil-ko"
+  ],
+  "07-t-kontakt.webp": [
+   "t-profil-ko"
+  ],
+  "07-t-beleska.webp": [
+   "t-profil-ko"
+  ],
+  "07-t-statistika.webp": [
+   "t-profil-ko"
+  ],
+  "08-t-dodeli-program.webp": [
+   "t-profil-plan"
+  ],
+  "08-t-iz-sablona.webp": [
+   "t-profil-plan"
+  ],
+  "08-t-dodeli-ishranu.webp": [
+   "t-profil-plan"
+  ],
+  "08-t-clanarina-meni.webp": [
+   "t-profil-plan"
+  ],
+  "09-t-merenja.webp": [
+   "t-profil-napredak"
+  ],
+  "09-t-upisi-trening.webp": [
+   "t-profil-napredak"
+  ],
+  "09-t-zdravlje-kartice.webp": [
+   "t-profil-napredak"
+  ],
+  "09-t-napredak-meni.webp": [
+   "t-profil-napredak"
+  ],
+  "10-t-odmor-puls.webp": [
+   "t-uzivo"
+  ],
+  "11-t-ispravka.webp": [
+   "t-uzivo-serije"
+  ],
+  "11-t-tip-serije.webp": [
+   "t-uzivo-serije"
+  ],
+  "11-t-2x-kg.webp": [
+   "t-uzivo-serije"
+  ],
+  "11-t-pauza.webp": [
+   "t-uzivo-serije"
+  ],
+  "12-t-dodaj-vezbe.webp": [
+   "t-uzivo-plan"
+  ],
+  "12-t-gde-ide.webp": [
+   "t-uzivo-plan"
+  ],
+  "12-t-redosled.webp": [
+   "t-uzivo-plan"
+  ],
+  "12-t-superset.webp": [
+   "t-uzivo-plan"
+  ],
+  "13-t-brze-poruke.webp": [
+   "t-uzivo-poruke"
+  ],
+  "13-t-zaustavi.webp": [
+   "t-uzivo-poruke"
+  ],
+  "60-s-t-zaborav.webp": [
+   "t-uzivo-poruke"
+  ],
+  "14-t-programi.webp": [
+   "t-programi"
+  ],
+  "14-t-novi-program.webp": [
+   "t-programi"
+  ],
+  "14-t-dani.webp": [
+   "t-programi"
+  ],
+  "15-t-serije.webp": [
+   "t-uredjivac"
+  ],
+  "15-t-pauze.webp": [
+   "t-uredjivac"
+  ],
+  "56-s-kardio.webp": [
+   "t-uredjivac"
+  ],
+  "16-t-tipovi-serija.webp": [
+   "t-tipovi-serija"
+  ],
+  "17-t-dodeli-vezbacu.webp": [
+   "t-dodela"
+  ],
+  "17-t-posalji-vezbacu.webp": [
+   "t-dodela"
+  ],
+  "18-t-biblioteka.webp": [
+   "t-biblioteka"
+  ],
+  "18-t-filteri.webp": [
+   "t-biblioteka"
+  ],
+  "18-t-detalj-vezbe.webp": [
+   "t-biblioteka"
+  ],
+  "19-t-planovi.webp": [
+   "t-ishrana"
+  ],
+  "19-t-novi-plan.webp": [
+   "t-ishrana"
+  ],
+  "19-t-dani.webp": [
+   "t-ishrana"
+  ],
+  "19-t-obroci.webp": [
+   "t-ishrana"
+  ],
+  "20-a-nova-namirnica.webp": [
+   "t-namirnice"
+  ],
+  "21-t-nedeljni.webp": [
+   "t-ishrana-nedelja"
+  ],
+  "21-t-dodeli-plan.webp": [
+   "t-ishrana-nedelja"
+  ],
+  "22-t-termin.webp": [
+   "t-kalendar"
+  ],
+  "23-t-upisi-klijenta.webp": [
+   "t-upis"
+  ],
+  "23-t-upisi-gosta.webp": [
+   "t-upis"
+  ],
+  "23-w-lista-cekanja.webp": [
+   "t-upis"
+  ],
+  "24-t-vrste.webp": [
+   "t-nedelja"
+  ],
+  "24-t-raspored.webp": [
+   "t-nedelja"
+  ],
+  "24-t-novi-termin.webp": [
+   "t-nedelja"
+  ],
+  "25-t-finansije.webp": [
+   "t-finansije"
+  ],
+  "25-t-poslednje-uplate.webp": [
+   "t-finansije"
+  ],
+  "26-t-trend.webp": [
+   "t-analitika"
+  ],
+  "26-t-po-paketima.webp": [
+   "t-analitika"
+  ],
+  "27-t-zahtevi.webp": [
+   "t-uplate"
+  ],
+  "27-t-potvrdi.webp": [
+   "t-uplate"
+  ],
+  "27-t-odbij.webp": [
+   "t-uplate"
+  ],
+  "28-t-clanarine.webp": [
+   "t-clanarine"
+  ],
+  "28-t-poredak.webp": [
+   "t-clanarine"
+  ],
+  "28-t-izmeni.webp": [
+   "t-clanarine"
+  ],
+  "29-t-paketi.webp": [
+   "t-paketi"
+  ],
+  "29-t-novi-paket.webp": [
+   "t-paketi"
+  ],
+  "30-t-razgovori.webp": [
+   "t-poruke"
+  ],
+  "30-t-cet.webp": [
+   "t-poruke"
+  ],
+  "30-t-obavestenje-svima.webp": [
+   "t-poruke"
+  ],
+  "31-t-termini.webp": [
+   "t-objave"
+  ],
+  "31-t-mesec.webp": [
+   "t-objave"
+  ],
+  "31-t-rekord.webp": [
+   "t-objave"
+  ],
+  "31-t-zavrsen.webp": [
+   "t-objave"
+  ],
+  "32-t-mesec-klijenta.webp": [
+   "t-objave-izgled"
+  ],
+  "32-t-izgled-polja.webp": [
+   "t-objave-izgled"
+  ],
+  "32-t-potpis-polja.webp": [
+   "t-objave-izgled"
+  ],
+  "33-t-profil.webp": [
+   "t-profil-trenera"
+  ],
+  "33-t-uredi-profil.webp": [
+   "t-profil-trenera"
+  ],
+  "33-t-rezervacije-uplata.webp": [
+   "t-profil-trenera"
+  ],
+  "34-w-javna-stranica.webp": [
+   "t-javna-stranica"
+  ],
+  "45-v-rezervisi.webp": [
+   "d-vezbac",
+   "v-termini"
+  ],
+  "48-v-napredak.webp": [
+   "d-vezbac",
+   "v-napredak"
+  ],
+  "35-v-uvod.webp": [
+   "v-prvi-koraci"
+  ],
+  "35-v-kod-poziva.webp": [
+   "v-prvi-koraci"
+  ],
+  "35-v-dovrsi-profil.webp": [
+   "v-prvi-koraci"
+  ],
+  "35-v-vodic.webp": [
+   "v-prvi-koraci"
+  ],
+  "36-v-tvoj-plan.webp": [
+   "v-pocetna"
+  ],
+  "36-v-ceo-program.webp": [
+   "v-pocetna"
+  ],
+  "37-v-pregled.webp": [
+   "v-trening-start"
+  ],
+  "37-v-povezi-uredjaj.webp": [
+   "v-trening-start"
+  ],
+  "37-v-ekran-treninga.webp": [
+   "v-trening-start",
+   "s-telefon-vezbac"
+  ],
+  "38-v-rpe.webp": [
+   "v-unos-serije"
+  ],
+  "38-v-2x-kg.webp": [
+   "v-unos-serije",
+   "v-superset"
+  ],
+  "38-v-brojcanik.webp": [
+   "v-unos-serije"
+  ],
+  "39-v-odmor.webp": [
+   "v-odmor",
+   "s-telefon-vezbac"
+  ],
+  "39-v-ceo-trening.webp": [
+   "v-odmor"
+  ],
+  "39-v-ispravi.webp": [
+   "v-odmor"
+  ],
+  "56-s-superset.webp": [
+   "v-superset",
+   "s-serija"
+  ],
+  "v-56-s-kardio.webp": [
+   "v-superset",
+   "s-serija"
+  ],
+  "58-s-poruka.webp": [
+   "v-superset",
+   "s-pauza"
+  ],
+  "41-v-slobodan.webp": [
+   "v-slobodan"
+  ],
+  "41-v-trener-dodao.webp": [
+   "v-slobodan"
+  ],
+  "42-v-po-vezbi.webp": [
+   "v-zavrsen"
+  ],
+  "42-v-zavrsen.webp": [
+   "v-zavrsen"
+  ],
+  "42-v-komentar.webp": [
+   "v-zavrsen"
+  ],
+  "43-v-treninzi.webp": [
+   "v-treninzi"
+  ],
+  "44-v-istorija.webp": [
+   "v-istorija"
+  ],
+  "44-v-sa-sata.webp": [
+   "v-istorija"
+  ],
+  "44-v-detalj.webp": [
+   "v-istorija"
+  ],
+  "45-v-lista-cekanja.webp": [
+   "v-termini"
+  ],
+  "45-v-otkazivanje.webp": [
+   "v-termini"
+  ],
+  "46-v-ishrana.webp": [
+   "v-ishrana"
+  ],
+  "46-v-plan-obroka.webp": [
+   "v-ishrana"
+  ],
+  "47-v-trazi.webp": [
+   "v-dnevnik"
+  ],
+  "47-v-na-komad.webp": [
+   "v-dnevnik"
+  ],
+  "48-v-rekordi.webp": [
+   "v-napredak"
+  ],
+  "49-v-novo-merenje.webp": [
+   "v-merenja"
+  ],
+  "49-v-tabela.webp": [
+   "v-merenja",
+   "v-fotografije"
+  ],
+  "49-v-svi-unosi.webp": [
+   "v-merenja"
+  ],
+  "50-i-dodaj.webp": [
+   "v-fotografije"
+  ],
+  "50-i-privatno.webp": [
+   "v-fotografije"
+  ],
+  "50-i-podeli.webp": [
+   "v-fotografije"
+  ],
+  "51-v-istekla.webp": [
+   "v-clanarina"
+  ],
+  "51-v-clanarina.webp": [
+   "v-clanarina"
+  ],
+  "51-v-paketi.webp": [
+   "v-clanarina"
+  ],
+  "52-v-kes-ili-racun.webp": [
+   "v-placanje"
+  ],
+  "52-v-ips-qr.webp": [
+   "v-placanje"
+  ],
+  "52-v-tvoji-zahtevi.webp": [
+   "v-placanje"
+  ],
+  "53-v-poruke.webp": [
+   "v-poruke-profil"
+  ],
+  "53-v-profil.webp": [
+   "v-poruke-profil"
+  ],
+  "53-v-uredi-podatke.webp": [
+   "v-poruke-profil"
+  ],
+  "53-v-podrska.webp": [
+   "v-poruke-profil"
+  ],
+  "54-a-zdravstveni.webp": [
+   "v-zdravlje",
+   "u-zdravlje"
+  ],
+  "54-v-trening-sa-sata.webp": [
+   "v-zdravlje"
+  ],
+  "57-s-prsten.webp": [
+   "d-sat"
+  ],
+  "55-s-nalog.webp": [
+   "s-pocetak"
+  ],
+  "55-s-pocetni.webp": [
+   "s-pocetak"
+  ],
+  "55-s-izbor.webp": [
+   "s-pocetak"
+  ],
+  "55-s-pokretanje.webp": [
+   "s-pocetak"
+  ],
+  "v-56-s-set.webp": [
+   "s-serija"
+  ],
+  "56-s-brojcanik.webp": [
+   "s-serija"
+  ],
+  "57-s-lestvica.webp": [
+   "s-napor"
+  ],
+  "57-s-traka.webp": [
+   "s-napor"
+  ],
+  "v-57-s-prsten.webp": [
+   "s-napor"
+  ],
+  "57-s-tabla.webp": [
+   "s-napor"
+  ],
+  "58-s-pauza.webp": [
+   "s-pauza"
+  ],
+  "58-s-slobodan.webp": [
+   "s-pauza"
+  ],
+  "58-s-kraj.webp": [
+   "s-pauza"
+  ],
+  "v-59-s-t-uzivo.webp": [
+   "s-trener-uzivo",
+   "s-telefon-trener"
+  ],
+  "59-s-t-vezbac.webp": [
+   "s-trener-uzivo"
+  ],
+  "59-s-t-poruka.webp": [
+   "s-trener-uzivo"
+  ],
+  "59-s-t-puls.webp": [
+   "s-trener-uzivo"
+  ],
+  "60-s-t-danas.webp": [
+   "s-trener-dan"
+  ],
+  "60-s-t-termin.webp": [
+   "s-trener-dan"
+  ],
+  "60-s-t-zahtev.webp": [
+   "s-trener-dan"
+  ],
+  "v-60-s-t-zaborav.webp": [
+   "s-trener-dan"
+  ],
+  "65-v-huawei.webp": [
+   "d-uredjaji",
+   "u-huawei"
+  ],
+  "66-v-garmin.webp": [
+   "d-uredjaji",
+   "u-garmin"
+  ],
+  "64-v-senzor.webp": [
+   "d-uredjaji",
+   "u-senzor"
+  ],
+  "63-v-povezani-iphone.webp": [
+   "u-povezani",
+   "u-zdravlje"
+  ],
+  "63-a-povezani.webp": [
+   "u-povezani"
+  ],
+  "64-a-trazi.webp": [
+   "u-senzor"
+  ],
+  "64-a-senzor.webp": [
+   "u-senzor"
+  ],
+  "64-v-kartica-uredjaja.webp": [
+   "u-senzor"
+  ],
+  "68-v-dijagnostika.webp": [
+   "u-pomoc"
+  ],
+  "68-a-izvestaj.webp": [
+   "u-pomoc"
+  ],
+  "68-a-rad-u-pozadini.webp": [
+   "u-pomoc"
+  ],
+  "73-w-kalendar.webp": [
+   "d-web",
+   "w-kalendar"
+  ],
+  "78-w-finansije.webp": [
+   "d-web",
+   "w-finansije"
+  ],
+  "69-w-pocetna.webp": [
+   "w-pocetna"
+  ],
+  "69-w-uredi-pocetnu.webp": [
+   "w-pocetna"
+  ],
+  "70-w-uzivo.webp": [
+   "w-uzivo"
+  ],
+  "70-w-ceo-trening.webp": [
+   "w-uzivo"
+  ],
+  "71-w-vezbaci.webp": [
+   "w-vezbaci"
+  ],
+  "72-w-profil.webp": [
+   "w-profil-klijenta"
+  ],
+  "72-w-merenja.webp": [
+   "w-profil-klijenta"
+  ],
+  "73-w-termin.webp": [
+   "w-kalendar"
+  ],
+  "74-w-termini.webp": [
+   "w-termini"
+  ],
+  "75-w-biblioteka.webp": [
+   "w-biblioteka"
+  ],
+  "76-w-program.webp": [
+   "w-program"
+  ],
+  "76-w-tip-serije.webp": [
+   "w-program"
+  ],
+  "77-w-ishrana.webp": [
+   "w-ishrana"
+  ],
+  "78-w-finansije-klijenti.webp": [
+   "w-finansije"
+  ],
+  "79-w-uplate.webp": [
+   "w-uplate"
+  ],
+  "79-w-clanarine.webp": [
+   "w-uplate"
+  ],
+  "80-w-paketi.webp": [
+   "w-paketi"
+  ],
+  "80-w-novi-paket.webp": [
+   "w-paketi"
+  ],
+  "81-w-poruke.webp": [
+   "w-poruke"
+  ],
+  "82-w-objave.webp": [
+   "w-objave"
+  ],
+  "82-w-objave-kartica.webp": [
+   "w-objave"
+  ],
+  "83-w-podsetnici.webp": [
+   "w-podsetnici"
+  ],
+  "84-w-profil.webp": [
+   "w-profil-trenera"
+  ],
+  "84-w-profil-studio.webp": [
+   "w-profil-trenera"
+  ],
+  "86-t-pred-termin.webp": [
+   "d-obavestenja",
+   "o-podsetnici-trener"
+  ],
+  "87-t-kada-stize.webp": [
+   "d-obavestenja",
+   "o-podsetnici-klijent"
+  ],
+  "85-t-notifikacije.webp": [
+   "d-obavestenja",
+   "o-treneru"
+  ],
+  "85-t-detalj.webp": [
+   "o-treneru"
+  ],
+  "85-t-sta-ti-stize.webp": [
+   "o-treneru"
+  ],
+  "86-t-kako-stize.webp": [
+   "o-podsetnici-trener"
+  ],
+  "86-t-pregled-dana.webp": [
+   "o-podsetnici-trener"
+  ],
+  "87-t-rok-poruka.webp": [
+   "o-podsetnici-klijent"
+  ],
+  "87-t-poruka-klijentima.webp": [
+   "o-podsetnici-klijent"
+  ],
+  "88-v-notifikacije.webp": [
+   "o-vezbacu"
+  ],
+  "88-v-detalj.webp": [
+   "o-vezbacu"
+  ],
+  "89-m-pozivnica.webp": [
+   "o-mejl-vezbac"
+  ],
+  "89-m-clanarina-aktivna.webp": [
+   "o-mejl-vezbac"
+  ],
+  "89-m-clanarina-istice.webp": [
+   "o-mejl-vezbac"
+  ],
+  "90-m-dobrodoslica.webp": [
+   "o-mejl-proba"
+  ],
+  "90-m-proba-7-dana.webp": [
+   "o-mejl-proba"
+  ],
+  "90-m-proba-3-dana.webp": [
+   "o-mejl-proba"
+  ],
+  "90-m-proba-danas.webp": [
+   "o-mejl-proba"
+  ],
+  "91-m-proba-istekla.webp": [
+   "o-mejl-pretplata"
+  ],
+  "91-m-pretplata-aktivna.webp": [
+   "o-mejl-pretplata"
+  ],
+  "91-m-povratak-1.webp": [
+   "o-mejl-pretplata"
+  ],
+  "91-m-povratak-2.webp": [
+   "o-mejl-pretplata"
+  ],
+  "92-s-cena.webp": [
+   "d-pretplata",
+   "p-cena"
+  ],
+  "93-s-izaberi-plan.webp": [
+   "p-pokretanje"
+  ],
+  "94-s-proba-sa-karticom.webp": [
+   "p-stanja"
+  ],
+  "94-s-naplata-nije-uspela.webp": [
+   "p-stanja"
+  ],
+  "95-s-kartice-fakture.webp": [
+   "p-kartice"
+  ],
+  "94-s-otkazana.webp": [
+   "p-otkazivanje"
+  ],
+  "97-s-prijava.webp": [
+   "p-nalog"
+  ],
+  "97-s-brisanje-naloga.webp": [
+   "p-nalog"
+  ],
+  "97-registracija.webp": [
+   "p-nalog"
+  ],
+  "97-prijava.webp": [
+   "p-nalog"
+  ],
+  "97-zaboravljena.webp": [
+   "p-nalog"
+  ],
+  "97-obrisi-nalog.webp": [
+   "p-nalog"
+  ]
+ }
+}

@@ -1,0 +1,1060 @@
+{
+ "naziv": "Vežbač",
+ "uloga": "Za vežbača",
+ "uloga_klasa": "v",
+ "podela": {
+  "nadnaslov": "Drugi deo",
+  "naslov": "Šta dobija\n*vežbač*",
+  "uvod": "Klijent dobija sve od trenera na svoj telefon, besplatno.",
+  "teme": [
+   "Prvi koraci",
+   "Početna",
+   "Trening",
+   "Slobodan trening",
+   "Istorija",
+   "Rezervacija termina",
+   "Ishrana",
+   "Napredak i merenja",
+   "Članarina i plaćanje",
+   "Poruke i profil"
+  ],
+  "ekrani": [
+   {
+    "slika": "45-v-rezervisi.webp",
+    "w": 340,
+    "poz": "left:0;top:128px;z-index:1;"
+   },
+   {
+    "slika": "48-v-napredak.webp",
+    "w": 340,
+    "poz": "left:486px;top:128px;z-index:1;"
+   },
+   {
+    "slika": "36-v-pocetna.webp",
+    "w": 400,
+    "poz": "left:213px;top:60px;z-index:2;"
+   }
+  ],
+  "beleske": "Drugi deo je ono što dobija klijent. Za njega je aplikacija besplatna."
+ },
+ "slajdovi": [
+  {
+   "broj": 35,
+   "id": "v-prvi-koraci",
+   "raspored": "cetiri",
+   "oznaka": "Prvi koraci",
+   "naslov": "Od poziva trenera *do prvog treninga*",
+   "tacke": [
+    {
+     "naslov": "Ulazi na poziv",
+     "tekst": "Upiše mejl i šestocifreni kod koji mu je trener poslao."
+    },
+    {
+     "naslov": "Trener zna s kim radi",
+     "tekst": "Slika, godište, visina, težina, pol i cilj su tu od prvog dana."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Lozinka, uz prikaz koliko je jaka",
+     "Vodič kroz aplikaciju"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "35-v-uvod.webp",
+     "natpis": "Bira ko je"
+    },
+    {
+     "slika": "35-v-kod-poziva.webp",
+     "natpis": "Kod iz mejla"
+    },
+    {
+     "slika": "35-v-dovrsi-profil.webp",
+     "natpis": "Dovrši profil"
+    },
+    {
+     "slika": "35-v-vodic.webp",
+     "natpis": "Kratak vodič"
+    }
+   ],
+   "pokriva": {
+    "2.1": {
+     "Uvodni ekran: Ja sam Trener, Ja sam Vežbač": "Ja sam Vežbač",
+     "Unesi kod poziva": "šestocifreni kod",
+     "Postavi lozinku i jačina lozinke": "koliko je jaka",
+     "Dovrši profil": "Dovrši profil",
+     "Vodič kroz aplikaciju": "Vodič kroz aplikaciju"
+    }
+   },
+   "beleske": "Klijent ne traži aplikaciju sam. Trener mu pošalje poziv na mejl, a on upiše mejl i kod od šest cifara. Postavi lozinku, popuni osnovne podatke o sebi i cilj, pa trener od prvog dana zna s kim radi. Na kraju ga kratak vodič od četiri ekrana provede kroz aplikaciju."
+  },
+  {
+   "broj": 36,
+   "id": "v-pocetna",
+   "raspored": "tri",
+   "istaknut": true,
+   "oznaka": "Početna",
+   "naslov": "Jedan ekran kaže *šta je danas na redu*",
+   "tacke": [
+    {
+     "naslov": "Današnji trening na dodir",
+     "tekst": "Dugme KRENI pokreće sledeći trening iz programa, a NASTAVI vraća u onaj koji već traje."
+    },
+    {
+     "naslov": "Termin i redovnost",
+     "tekst": "Piše da li je današnji trening u terminu, kod kog trenera i koliko nedelja zaredom redovno trenira."
+    },
+    {
+     "naslov": "Tvoj plan na pločicama",
+     "tekst": "Sa dnevnim kalorijama, sledećim terminom, preostalim treninzima, promenom težine i brojem treninga."
+    }
+   ],
+   "uz": {
+    "naslov": "Još na Početnoj",
+    "stavke": [
+     "Slobodan trening",
+     "Ceo program po danima",
+     "Nedavni treninzi",
+     "Najjači rekord",
+     "Bez programa: poruka treneru"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "36-v-tvoj-plan.webp",
+     "natpis": "Tvoj plan"
+    },
+    {
+     "slika": "36-v-pocetna.webp",
+     "natpis": "Početna"
+    },
+    {
+     "slika": "36-v-ceo-program.webp",
+     "natpis": "Ceo program"
+    }
+   ],
+   "pokriva": {
+    "2.2": {
+     "Početna vežbača": "Početna",
+     "Spreman za trening i KRENI": "KRENI",
+     "U toku i NASTAVI": "NASTAVI",
+     "Trening u terminu": "trening u terminu",
+     "Nedelja u nizu": "koliko nedelja zaredom",
+     "Ceo program": "Ceo program",
+     "Tvoj plan: Plan ishrane": "dnevnim kalorijama",
+     "Tvoj plan: Termini": "sledećim terminom",
+     "Tvoj plan: Članarina": "preostalim treninzima",
+     "Tvoj plan: Napredak": "promenom težine",
+     "Tvoj plan: Treninzi": "brojem treninga",
+     "Tvoj plan: Slobodan trening": "Slobodan trening",
+     "Nedavno": "Nedavni treninzi",
+     "Najjači rekord": "Najjači rekord",
+     "Poruka treneru": "poruka treneru"
+    }
+   },
+   "beleske": "Kad klijent otvori aplikaciju, odmah vidi šta danas treba da uradi. Velika kartica vodi na današnji trening, a ako je trening već počeo, vraća ga tačno tamo gde je stao. Ispod su pločice sa ishranom, terminom, članarinom, napretkom i brojem treninga. Ako trener još nije dodelio program, klijent mu odavde piše jednim dodirom."
+  },
+  {
+   "broj": 37,
+   "id": "v-trening-start",
+   "raspored": "koraci",
+   "oznaka": "Trening",
+   "naslov": "Pogleda trening, poveže sat *i krene*",
+   "uvod": "Sa satom ili trakom, puls i kalorije se beleže od prvog minuta.",
+   "ekrani": [
+    {
+     "slika": "37-v-pregled.webp",
+     "natpis": "Vidi šta ga čeka",
+     "opis": "Sve vežbe i serije za taj dan, pa dugme Počni trening."
+    },
+    {
+     "slika": "37-v-povezi-uredjaj.webp",
+     "natpis": "Poveže sat ili traku",
+     "opis": "Trener vidi puls uživo. Može i bez uređaja."
+    },
+    {
+     "slika": "37-v-ekran-treninga.webp",
+     "natpis": "Trenira po planu",
+     "opis": "Slika vežbe, serije, puls, napor i kalorije, i koliko ima baterije."
+    }
+   ],
+   "pokriva": {
+    "2.3": {
+     "Pregled treninga": "Vidi šta ga čeka",
+     "Počni trening": "Počni trening",
+     "Poveži uređaj pre treninga": "Poveže sat ili traku",
+     "Ekran treninga": "Trenira po planu",
+     "Puls, zona i kalorije na treningu": "puls, napor i kalorije",
+     "Kartica uređaja": "koliko ima baterije"
+    },
+    "4.1": {
+     "Pokreni bez uređaja i Ne pitaj me više": "Može i bez uređaja"
+    }
+   },
+   "beleske": "Pre početka klijent vidi ceo trening: koliko je vežbi, koliko serija i šta se radi spojeno. Ako nema povezan sat ili traku, aplikacija ponudi da ih poveže, a može da krene i bez njih i da isključi to pitanje. Na ekranu treninga ima sve na jednom mestu: sliku vežbe, serije, puls, koliko se napreže i potrošene kalorije."
+  },
+  {
+   "broj": 38,
+   "id": "v-unos-serije",
+   "raspored": "kaskada",
+   "oznaka": "Upis serije",
+   "naslov": "Kilažu upisuje *jednim prstom*",
+   "tacke": [
+    {
+     "naslov": "Veliki tasteri",
+     "tekst": "Kilaža i ponavljanja se kucaju na ekranu, bez sistemske tastature, uz prečice kao +2,5 i +5."
+    },
+    {
+     "naslov": "Prošli put je odmah tu",
+     "tekst": "Vidi koliko je digao prošli put, pa zna šta sada da pokuša."
+    },
+    {
+     "naslov": "Bučice po ruci",
+     "tekst": "Upiše težinu jedne bučice, a ukupna kilaža se sama računa duplo."
+    }
+   ],
+   "uz": {
+    "naslov": "Još na seriji",
+    "stavke": [
+     "Ocena težine serije od 1 do 10",
+     "Uputstvo za vežbu",
+     "Pogledaj snimak",
+     "Prijavi lošu sliku",
+     "Slovo za vrstu serije",
+     "Završi set"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "38-v-rpe.webp",
+     "natpis": "Ocena težine"
+    },
+    {
+     "slika": "38-v-2x-kg.webp",
+     "natpis": "Bučice: 2× po ruci"
+    },
+    {
+     "slika": "38-v-brojcanik.webp",
+     "natpis": "Brojčanik"
+    }
+   ],
+   "pokriva": {
+    "2.3": {
+     "Uputstvo": "Uputstvo za vežbu",
+     "Pogledaj snimak": "Pogledaj snimak",
+     "Prijavi lošu sliku": "Prijavi lošu sliku",
+     "Prošli put": "Prošli put",
+     "Brojčanik za kg i ponavljanja": "Brojčanik",
+     "2× KG po ruci": "računa duplo",
+     "RPE · težina 1-10": "od 1 do 10",
+     "Završi set": "Završi set",
+     "Oznake tipa serije": "Slovo za vrstu serije"
+    }
+   },
+   "beleske": "Između dve serije niko ne želi da se bori sa telefonom. Zato su tasteri veliki, a odmah piše koliko je digao prošli put. Kod bučica upisuje težinu jedne, a aplikacija sama računa ukupno. Posle serije može da oceni od 1 do 10 koliko mu je bila teška, pa trener vidi i to. Za svaku vežbu postoji uputstvo i snimak."
+  },
+  {
+   "broj": 39,
+   "id": "v-odmor",
+   "raspored": "tri",
+   "oznaka": "Odmor",
+   "naslov": "Odmor se broji sam, *greška se lako ispravi*",
+   "tacke": [
+    {
+     "naslov": "Odmor sa odbrojavanjem",
+     "tekst": "Vidi koliko je ostalo, kako se puls smiruje i šta je sledeće. Doda +30 ili +60 sekundi, ili preskoči."
+    },
+    {
+     "naslov": "Ceo trening na dlanu",
+     "tekst": "Sve vežbe i koliko je od svake urađeno."
+    },
+    {
+     "naslov": "Pogrešan broj nije problem",
+     "tekst": "Ispravi kilažu ili ponavljanja. Ono što je upisao trener ostaje."
+    }
+   ],
+   "uz": {
+    "naslov": "Kontrola treninga",
+    "stavke": [
+     "Završi trening",
+     "Prekini bez upisa",
+     "Bez interneta: trening čeka vezu",
+     "Samo jedan trening u isto vreme"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "39-v-odmor.webp",
+     "natpis": "Odmor"
+    },
+    {
+     "slika": "39-v-ceo-trening.webp",
+     "natpis": "Ceo trening"
+    },
+    {
+     "slika": "39-v-ispravi.webp",
+     "natpis": "Ispravka serija"
+    }
+   ],
+   "pokriva": {
+    "2.3": {
+     "Odmor": "Odmor sa odbrojavanjem",
+     "Produži odmor +30 i +60": "+30 ili +60",
+     "Preskoči odmor": "preskoči",
+     "Ceo trening": "Ceo trening",
+     "Ispravi serije": "Ispravi kilažu",
+     "Završi trening": "Završi trening",
+     "Prekini bez upisa": "Prekini bez upisa",
+     "Nema interneta": "Bez interneta",
+     "Jedan trening u isto vreme": "Samo jedan trening"
+    }
+   },
+   "beleske": "Čim završi seriju, odmor kreće sam. Klijent vidi koliko je ostalo, kako mu se puls smiruje i šta ga čeka. Ako treba još odmora, doda ga jednim dodirom. Ako je pogrešno upisao broj, ispravi ga, ali ne može da promeni ono što je upisao trener. Ako nestane interneta, aplikacija to jasno kaže i trening čeka vezu."
+  },
+  {
+   "broj": 40,
+   "id": "v-superset",
+   "raspored": "scena",
+   "oznaka": "Na treningu",
+   "naslov": "Superset, kardio i *poruka usred treninga*",
+   "tacke": [
+    {
+     "naslov": "Superset",
+     "tekst": "Dve vežbe jedna za drugom, bez pauze. Aplikacija sama vodi s jedne na drugu."
+    },
+    {
+     "naslov": "Vežba na vreme",
+     "tekst": "Kardio se meri u minutima, umesto u kilažama."
+    },
+    {
+     "naslov": "Poruka trenera",
+     "tekst": "Stigne preko ekrana treninga, na telefonu i na satu."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "38-v-2x-kg.webp",
+     "natpis": "Sledeća vežba odmah",
+     "w": 404,
+     "poz": "left:0;top:18px;"
+    },
+    {
+     "slika": "56-s-superset.webp",
+     "natpis": "Superset na satu",
+     "vrsta": "sat",
+     "w": 316,
+     "poz": "left:470px;top:12px;"
+    },
+    {
+     "slika": "v-56-s-kardio.webp",
+     "natpis": "Vežba na vreme",
+     "vrsta": "sat",
+     "w": 316,
+     "poz": "left:808px;top:12px;"
+    },
+    {
+     "slika": "58-s-poruka.webp",
+     "natpis": "Poruka trenera",
+     "vrsta": "sat",
+     "w": 316,
+     "poz": "left:640px;top:470px;"
+    }
+   ],
+   "pokriva": {
+    "2.3": {
+     "Superset": "Superset",
+     "Vežba na vreme": "Vežba na vreme",
+     "Poruka trenera na treningu": "Poruka trenera"
+    }
+   },
+   "beleske": "Superset su dve vežbe koje se rade jedna za drugom. Aplikacija sama prebacuje klijenta sa jedne na drugu, pa ne mora da razmišlja šta je sledeće. Kardio se meri u minutima. A kad trener želi nešto da mu kaže, poruka se pojavi preko ekrana treninga, usred serije."
+  },
+  {
+   "broj": 41,
+   "id": "v-slobodan",
+   "raspored": "dva",
+   "oznaka": "Slobodan trening",
+   "naslov": "Trenira i bez plana, *sve se beleži*",
+   "tacke": [
+    {
+     "naslov": "Slobodan trening",
+     "tekst": "Štoperica, puls i kalorije, bez ikakvog programa."
+    },
+    {
+     "naslov": "Vreme po stepenu napora",
+     "tekst": "Traka pokazuje koliko je bio u svakoj od pet zona napora, od laganog do najjačeg."
+    },
+    {
+     "naslov": "Trener može da uskoči",
+     "tekst": "Dok klijent trenira, trener mu doda vežbe na ekran."
+    },
+    {
+     "naslov": "Posle nastavlja po svom",
+     "tekst": "Kad završi zadate vežbe, nastavi slobodno."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "41-v-slobodan.webp",
+     "natpis": "Bez plana"
+    },
+    {
+     "slika": "41-v-trener-dodao.webp",
+     "natpis": "Vežbe od trenera"
+    }
+   ],
+   "pokriva": {
+    "2.4": {
+     "Slobodan trening": "Slobodan trening",
+     "Vreme po zonama": "Vreme po stepenu napora",
+     "Vežbe od trenera": "Vežbe od trenera",
+     "Nastavi slobodno": "nastavi slobodno"
+    }
+   },
+   "beleske": "Nije svaki trening po programu. Klijent može da ode na trčanje ili u salu bez plana, a aplikacija i dalje meri vreme, puls i kalorije. Ako je trener tu, može da mu doda vežbe dok trening traje. Kad ih završi, nastavlja po svom."
+  },
+  {
+   "broj": 42,
+   "id": "v-zavrsen",
+   "raspored": "tri",
+   "istaknut": true,
+   "oznaka": "Kraj treninga",
+   "naslov": "Na kraju vidi *koliko je uradio*",
+   "tacke": [
+    {
+     "naslov": "Rezime treninga",
+     "tekst": "Trajanje, ukupno podignuta težina, prosečan i najviši puls, kalorije."
+    },
+    {
+     "naslov": "Novi lični rekord",
+     "tekst": "Aplikacija ga sama prepozna i pokaže koliko je bolji od prošlog."
+    },
+    {
+     "naslov": "Komentar treneru",
+     "tekst": "Napiše kako se osećao, na primer da ga je bolelo koleno."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Grafik pulsa za ceo trening",
+     "Rezime po vežbi",
+     "Ispravka serija još pola sata",
+     "Podeli trening ili rekord na Instagram"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "42-v-po-vezbi.webp",
+     "natpis": "Po vežbi"
+    },
+    {
+     "slika": "42-v-zavrsen.webp",
+     "natpis": "Trening završen"
+    },
+    {
+     "slika": "42-v-komentar.webp",
+     "natpis": "Komentar treneru"
+    }
+   ],
+   "pokriva": {
+    "2.5": {
+     "Trening završen": "Trening završen",
+     "Novi lični rekord": "Novi lični rekord",
+     "Puls tokom treninga": "Grafik pulsa",
+     "Po vežbi": "Rezime po vežbi",
+     "Komentar treneru": "Komentar treneru",
+     "Ispravi serije posle kraja": "Ispravka serija",
+     "Podeli trening i Podeli rekord": "Podeli trening ili rekord"
+    }
+   },
+   "beleske": "Ovo je trenutak koji klijenta motiviše. Vidi koliko je trajalo, koliko je ukupno podigao i kakav mu je bio puls. Ako je oborio rekord, aplikacija to sama primeti i pokaže za koliko. Treneru može da napiše kako se osećao, a rezultat može da podeli kao gotovu sliku za Instagram."
+  },
+  {
+   "broj": 43,
+   "id": "v-treninzi",
+   "raspored": "fokus",
+   "oznaka": "Treninzi",
+   "naslov": "Uvek zna *koji je trening sledeći*",
+   "uvod": "Dani programa se sami smenjuju, pa nikad ne mora da pita šta je danas.",
+   "levo": [
+    {
+     "naslov": "Sledeći trening",
+     "tekst": "Velika kartica sa vežbama koje dolaze i dugmetom KRENI."
+    },
+    {
+     "naslov": "Dani idu redom",
+     "tekst": "Svaki dan programa nosi oznaku: danas, juče, sledeći, urađeno ili posle."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Niz dana",
+     "tekst": "Plamen pokazuje koliko dana zaredom trenira."
+    },
+    {
+     "naslov": "Blag podsetnik",
+     "tekst": "Kad dugo ne trenira, aplikacija ga podseti koliko je dana prošlo."
+    },
+    {
+     "naslov": "Slobodan trening",
+     "tekst": "Uvek jedan dodir ispod programa."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "43-v-treninzi.webp",
+     "natpis": "Tvoji treninzi"
+    }
+   ],
+   "pokriva": {
+    "2.6": {
+     "Tvoji treninzi": "Tvoji treninzi",
+     "Sledeći trening": "Sledeći trening",
+     "Dani u rotaciji: DANAS, JUČE, SLEDEĆI, URAĐENO, POSLE": "danas, juče, sledeći, urađeno ili posle",
+     "Nisi trenirao N dana": "Blag podsetnik"
+    }
+   },
+   "beleske": "Program se vrti u krug, dan po dan. Klijent u svakom trenutku vidi koji je trening sledeći, šta je već uradio i šta dolazi posle. Ako napravi dužu pauzu, aplikacija ga blago podseti."
+  },
+  {
+   "broj": 44,
+   "id": "v-istorija",
+   "raspored": "kaskada",
+   "obrnuto": true,
+   "oznaka": "Istorija",
+   "naslov": "Svaki trening *ostaje zapisan*",
+   "tacke": [
+    {
+     "naslov": "12 nedelja na jednom grafiku",
+     "tekst": "Broj treninga po nedeljama, ukupno podignuta težina i sati vežbanja."
+    },
+    {
+     "naslov": "Iz aplikacije i sa sata",
+     "tekst": "Dva spiska: treninzi iz FitLink-a i oni snimljeni samo na satu."
+    },
+    {
+     "naslov": "Detalj svakog treninga",
+     "tekst": "Svaka serija, puls i vreme u pet zona napora, od laganog do maksimalnog."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Učitaj starije treninge"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "44-v-istorija.webp",
+     "natpis": "Svi treninzi"
+    },
+    {
+     "slika": "44-v-sa-sata.webp",
+     "natpis": "Sa sata"
+    },
+    {
+     "slika": "44-v-detalj.webp",
+     "natpis": "Jedan trening"
+    }
+   ],
+   "pokriva": {
+    "2.6": {
+     "Istorija": "Istorija",
+     "Treninzi po nedeljama": "Broj treninga po nedeljama",
+     "Iz aplikacije i Sa sata": "Iz aplikacije i sa sata",
+     "Učitaj starije treninge": "Učitaj starije treninge",
+     "Detalj treninga vežbača": "Detalj svakog treninga",
+     "Zone pulsa": "pet zona napora"
+    }
+   },
+   "beleske": "Ništa se ne gubi. Klijent vidi sve što je odradio, i ukupno i po nedeljama. Posebno su treninzi iz aplikacije, a posebno oni koje je snimio samo satom, na primer trčanje. Za svaki trening može da otvori detalj sa svakom serijom i pulsom."
+  },
+  {
+   "broj": 45,
+   "id": "v-termini",
+   "raspored": "tri",
+   "oznaka": "Termini",
+   "naslov": "Sam bira termin, *bez dopisivanja*",
+   "tacke": [
+    {
+     "naslov": "Trenerov raspored",
+     "tekst": "Lista dana i jasno stanje svakog termina: slobodno, puno, rezervisano, prošlo ili čekaš."
+    },
+    {
+     "naslov": "Pun termin? Staje u red",
+     "tekst": "Čim se mesto oslobodi, prvi na listi ga dobija. Može i da izađe sa liste."
+    },
+    {
+     "naslov": "Otkazivanje na vreme",
+     "tekst": "Trening se vraća u paket. Posle trenerovog roka aplikacija upozori da se računa."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Na grupnim: ko dolazi, ako trener dozvoli"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "45-v-rezervisi.webp",
+     "natpis": "Rezerviši trening"
+    },
+    {
+     "slika": "45-v-lista-cekanja.webp",
+     "natpis": "Lista čekanja"
+    },
+    {
+     "slika": "45-v-otkazivanje.webp",
+     "natpis": "Otkazivanje"
+    }
+   ],
+   "pokriva": {
+    "2.7": {
+     "Rezerviši trening": "Rezerviši trening",
+     "Izbor dana": "Lista dana",
+     "Stanja termina": "slobodno, puno, rezervisano",
+     "Otkaži rezervaciju": "Otkazivanje na vreme",
+     "Kasno otkazivanje": "Posle trenerovog roka",
+     "Lista čekanja": "prvi na listi",
+     "Skini me sa liste": "izađe sa liste",
+     "Ko dolazi": "ko dolazi"
+    }
+   },
+   "beleske": "Klijent više ne piše treneru da pita kad ima mesta. Otvori raspored, izabere dan i rezerviše. Ako je termin pun, stane na listu čekanja i dobije mesto čim se oslobodi. Ako otkaže na vreme, trening mu se vraća u paket. Posle roka koji odredi trener, aplikacija ga upozori da se trening računa."
+  },
+  {
+   "broj": 46,
+   "id": "v-ishrana",
+   "raspored": "dva",
+   "obrnuto": true,
+   "oznaka": "Ishrana",
+   "naslov": "Plan ishrane *za svaki dan*",
+   "tacke": [
+    {
+     "naslov": "Cilj za danas",
+     "tekst": "Kalorije, proteini, ugljeni hidrati i masti: koliko je pojedeno i koliko je ostalo."
+    },
+    {
+     "naslov": "Obroci po satnici",
+     "tekst": "Doručak, ručak i ostali obroci, sa namirnicama i gramima."
+    },
+    {
+     "naslov": "Napomena trenera",
+     "tekst": "Trenerova uputstva stoje uz plan."
+    }
+   ],
+   "uz": {
+    "naslov": "Uz svaki obrok",
+    "stavke": [
+     "Kalorije",
+     "Proteini",
+     "Ugljeni hidrati",
+     "Masti",
+     "Grami po namirnici"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "46-v-ishrana.webp",
+     "natpis": "Ishrana za danas"
+    },
+    {
+     "slika": "46-v-plan-obroka.webp",
+     "natpis": "Plan obroka"
+    }
+   ],
+   "pokriva": {
+    "2.8": {
+     "Plan ishrane": "Plan ishrane",
+     "Napomena trenera": "Napomena trenera",
+     "Upisano danas": "koliko je pojedeno",
+     "Plan obroka za danas": "Obroci po satnici"
+    }
+   },
+   "beleske": "Plan ishrane koji trener napravi klijent vidi u telefonu, za taj dan. Tačno piše koliko je pojeo i koliko mu je ostalo do cilja, a obroci su poređani po satnici, sa namirnicama i gramima."
+  },
+  {
+   "broj": 47,
+   "id": "v-dnevnik",
+   "raspored": "poredjenje",
+   "oznaka": "Dnevnik ishrane",
+   "naslov": "Upiše šta je pojeo *za par dodira*",
+   "uvod": "U bazi su 1.032 namirnice, a dnevnik radi i sa planom i bez njega.",
+   "paneli": [
+    {
+     "naslov": "Nađe namirnicu",
+     "tekst": "Pretraga spiska, uz kalorije, proteine, ugljene hidrate i masti za svaku namirnicu.",
+     "ekrani": [
+      {
+       "slika": "47-v-trazi.webp"
+      }
+     ]
+    },
+    {
+     "naslov": "Upiše količinu",
+     "tekst": "U gramima ili na komad, kako je lakše: jedno jaje, jedna banana.",
+     "tacke": [
+      {
+       "naslov": "Uz koji obrok",
+       "tekst": "Doručak, ručak, užina ili večera."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "47-v-na-komad.webp"
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "2.8": {
+     "Dnevnik ishrane": "dnevnik",
+     "Traži namirnicu": "Nađe namirnicu",
+     "Grami ili Na komad": "U gramima ili na komad",
+     "Uz koji obrok": "Uz koji obrok"
+    }
+   },
+   "beleske": "Klijent upisuje šta je stvarno pojeo. Ukuca naziv, izabere namirnicu i upiše količinu, u gramima ili na komad, jer niko ne meri jedno jaje na vagi. Izabere uz koji obrok ide, a kalorije se saberu same."
+  },
+  {
+   "broj": 48,
+   "id": "v-napredak",
+   "raspored": "fokus",
+   "oznaka": "Napredak",
+   "naslov": "Napredak *koji se vidi*",
+   "levo": [
+    {
+     "naslov": "Treninzi i telo",
+     "tekst": "Dva jezička: rezultati u sali i promene na telu."
+    },
+    {
+     "naslov": "Dani u nizu",
+     "tekst": "Trenutni i najduži niz treninga."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Aktivnost za 8 nedelja",
+     "tekst": "Svaki trening kao kockica, sa prosekom nedeljno."
+    },
+    {
+     "naslov": "Lični rekordi",
+     "tekst": "Najbolji rezultat po vežbi, uz procenu najveće težine za jedno ponavljanje."
+    },
+    {
+     "naslov": "Mesec u brojkama",
+     "tekst": "Prošli mesec kao gotove slike za Instagram."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "48-v-napredak.webp",
+     "natpis": "Tvoj napredak",
+     "w": 372
+    },
+    {
+     "slika": "48-v-rekordi.webp",
+     "natpis": "Lični rekordi",
+     "w": 372
+    }
+   ],
+   "pokriva": {
+    "2.9": {
+     "Tvoj napredak": "Tvoj napredak",
+     "Statistike: Treninzi i Telo": "Treninzi i telo",
+     "Dana u nizu": "najduži niz",
+     "Aktivnost: poslednjih 8 nedelja": "Aktivnost za 8 nedelja",
+     "Lični rekordi": "Lični rekordi",
+     "Mesec u brojkama": "Mesec u brojkama"
+    }
+   },
+   "beleske": "Ljudi odustaju kad ne vide rezultat. Ovde ga vide: koliko su trenirali, koliko dana zaredom, koliko su redovni u poslednja dva meseca i koji su im najbolji rezultati po vežbi. Svaki mesec mogu da podele kao gotove slike za Instagram, što je ujedno i reklama za trenera."
+  },
+  {
+   "broj": 49,
+   "id": "v-merenja",
+   "raspored": "tri",
+   "obrnuto": true,
+   "oznaka": "Merenja",
+   "naslov": "Merenja tela, *jasno i uporedivo*",
+   "tacke": [
+    {
+     "naslov": "Novo merenje",
+     "tekst": "Težina, grudi, ruke, struk, gluteus, butine i procenat masti. Odnos težine i visine (BMI) računa se sam."
+    },
+    {
+     "naslov": "Tabela poređenja",
+     "tekst": "Odmah se vidi šta je palo, a šta poraslo. Zeleno znači da ide ka cilju."
+    },
+    {
+     "naslov": "Bilo koja dva merenja",
+     "tekst": "Izabere dva datuma i uporedi ih. Pogrešan unos ispravi ili obriše."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "49-v-novo-merenje.webp",
+     "natpis": "Novo merenje"
+    },
+    {
+     "slika": "49-v-tabela.webp",
+     "natpis": "Tabela poređenja"
+    },
+    {
+     "slika": "49-v-svi-unosi.webp",
+     "natpis": "Svi unosi"
+    }
+   ],
+   "pokriva": {
+    "2.9": {
+     "Merenja": "Merenja",
+     "Novo merenje": "Novo merenje",
+     "BMI": "BMI",
+     "Tabela poređenja": "Tabela poređenja",
+     "Svi unosi i Uporedi": "Bilo koja dva merenja",
+     "Izmena i brisanje merenja": "ispravi ili obriše"
+    }
+   },
+   "beleske": "Merenja tela više nisu na papiru. Klijent ili trener upišu težinu i obime, a aplikacija pokaže šta se promenilo od prošlog puta. Zeleno znači da ide ka cilju. Mogu da se uporede bilo koja dva datuma."
+  },
+  {
+   "broj": 50,
+   "id": "v-fotografije",
+   "raspored": "scena",
+   "oznaka": "Fotografije",
+   "naslov": "Fotografije napretka, *privatne dok on ne odluči*",
+   "tacke": [
+    {
+     "naslov": "Promena kroz vreme",
+     "tekst": "Slika kamerom ili bira iz galerije."
+    },
+    {
+     "naslov": "Privatno ili podeljeno",
+     "tekst": "Fotografiju vidi samo klijent, dok je sam ne podeli sa trenerom."
+    },
+    {
+     "naslov": "Pre i sad",
+     "tekst": "Dve fotografije jedna pored druge, pa gotova slika za Instagram."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "49-v-tabela.webp",
+     "natpis": "Napredak, odeljak Telo",
+     "w": 410,
+     "poz": "left:0;top:8px;"
+    },
+    {
+     "slika": "50-i-dodaj.webp",
+     "natpis": "Prva fotografija",
+     "vrsta": "isecak",
+     "w": 640,
+     "poz": "left:484px;top:34px;"
+    },
+    {
+     "slika": "50-i-privatno.webp",
+     "natpis": "On odlučuje ko vidi",
+     "vrsta": "isecak",
+     "w": 640,
+     "poz": "left:484px;top:288px;"
+    },
+    {
+     "slika": "50-i-podeli.webp",
+     "natpis": "Podeli pre i posle",
+     "vrsta": "isecak",
+     "w": 640,
+     "poz": "left:484px;top:584px;"
+    }
+   ],
+   "pokriva": {
+    "2.9": {
+     "Fotografije napretka": "Fotografije napretka",
+     "Privatno ili Podeljeno": "Privatno ili podeljeno",
+     "Pre i sad": "Pre i sad",
+     "Podeli pre i posle": "Podeli pre i posle"
+    }
+   },
+   "beleske": "Fotografije tela su osetljive, zato su podrazumevano privatne. Vidi ih samo klijent, sve dok sam ne uključi da ih vidi i trener. Dve fotografije može da stavi jednu pored druge i da od njih napravi sliku pre i posle. Na slajdu nema stvarnih fotografija, jer su one lične."
+  },
+  {
+   "broj": 51,
+   "id": "v-clanarina",
+   "raspored": "tri",
+   "istaknut": true,
+   "oznaka": "Članarina",
+   "naslov": "Članska kartica *u telefonu*",
+   "tacke": [
+    {
+     "naslov": "Uvek zna gde je",
+     "tekst": "Koliko je treninga ostalo i do kog datuma članarina važi."
+    },
+    {
+     "naslov": "Istekla ili potrošena",
+     "tekst": "Aplikacija to odmah kaže, čak i kad su treninzi potrošeni pre datuma, i ponudi produženje."
+    },
+    {
+     "naslov": "Trenerov cenovnik",
+     "tekst": "Svaki paket sa brojem treninga, trajanjem i cenom po treningu."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "51-v-istekla.webp",
+     "natpis": "Članarina je istekla"
+    },
+    {
+     "slika": "51-v-clanarina.webp",
+     "natpis": "Tvoja članarina"
+    },
+    {
+     "slika": "51-v-paketi.webp",
+     "natpis": "Izaberi paket"
+    }
+   ],
+   "pokriva": {
+    "2.10": {
+     "Tvoja članarina": "Tvoja članarina",
+     "Članarina je istekla": "Članarina je istekla",
+     "Iskoristio si sve treninge": "treninzi potrošeni",
+     "Paketi": "Trenerov cenovnik"
+    }
+   },
+   "beleske": "Nema više papirnih kartica ni pitanja koliko mi je treninga ostalo. Klijent to vidi u telefonu, zajedno sa datumom važenja. Kad članarina istekne ili se treninzi potroše, aplikacija mu odmah ponudi trenerove pakete za produženje."
+  },
+  {
+   "broj": 52,
+   "id": "v-placanje",
+   "raspored": "koraci",
+   "oznaka": "Plaćanje",
+   "naslov": "Plati kako mu odgovara, *trener potvrdi*",
+   "uvod": "Keš ili račun. Za račun postoji IPS QR kod koji se skenira iz aplikacije banke.",
+   "ekrani": [
+    {
+     "slika": "52-v-kes-ili-racun.webp",
+     "natpis": "Izabere paket i način",
+     "opis": "Keš lično ili uplata na trenerov račun."
+    },
+    {
+     "slika": "52-v-ips-qr.webp",
+     "natpis": "Skenira ili kopira",
+     "opis": "IPS QR iz aplikacije banke popuni sve sam, a podaci se kopiraju dodirom."
+    },
+    {
+     "slika": "52-v-tvoji-zahtevi.webp",
+     "natpis": "Prati zahtev",
+     "opis": "Vidi da čeka potvrdu, a dotle može da ga otkaže."
+    }
+   ],
+   "pokriva": {
+    "2.10": {
+     "Izaberi paket: Keš lično": "Keš lično",
+     "Izaberi paket: Na račun": "trenerov račun",
+     "Uplatnica sa IPS QR kodom": "IPS QR",
+     "Kopiraj podatke za uplatu": "kopiraju dodirom",
+     "Tvoji zahtevi": "Prati zahtev",
+     "Otkaži zahtev": "može da ga otkaže"
+    }
+   },
+   "beleske": "Klijent izabere paket i način plaćanja. Ako plaća na račun, u aplikaciji svoje banke skenira IPS QR kod i svi podaci se sami popune, bez prepisivanja. Treneru stiže zahtev, a članarina kreće kad on potvrdi uplatu. QR kod na slajdu je samo primer i ne može da se očita."
+  },
+  {
+   "broj": 53,
+   "id": "v-poruke-profil",
+   "raspored": "cetiri",
+   "oznaka": "Poruke i profil",
+   "naslov": "Trener i pomoć *na jedan dodir*",
+   "tacke": [
+    {
+     "naslov": "Poruke sa trenerom",
+     "tekst": "Brzi odgovori: Stižem, Kasnim 10 min, Hvala. Iz četa može i da pozove trenera."
+    },
+    {
+     "naslov": "Profil koji trener čita",
+     "tekst": "Cilj (mršavljenje, masa, izdržljivost, mobilnost, opšte stanje), telo i beleške o povredama."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Čet sa FitLink podrškom",
+     "Pregled aplikacije"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "53-v-poruke.webp",
+     "natpis": "Poruke"
+    },
+    {
+     "slika": "53-v-profil.webp",
+     "natpis": "Tvoj profil"
+    },
+    {
+     "slika": "53-v-uredi-podatke.webp",
+     "natpis": "Uredi podatke"
+    },
+    {
+     "slika": "53-v-podrska.webp",
+     "natpis": "Podrška"
+    }
+   ],
+   "pokriva": {
+    "2.11": {
+     "Poruke sa trenerom": "Poruke sa trenerom",
+     "Brzi odgovori vežbača": "Brzi odgovori",
+     "Pozovi trenera": "pozove trenera",
+     "Tvoj profil": "Tvoj profil",
+     "Uredi podatke": "Uredi podatke",
+     "Cilj vežbača": "mršavljenje, masa",
+     "Beleške za trenera": "beleške o povredama",
+     "Podrška": "FitLink podrškom",
+     "Pregled aplikacije": "Pregled aplikacije"
+    }
+   },
+   "beleske": "Sva komunikacija sa trenerom ostaje u aplikaciji, a ne rasuta po Viberu i Instagramu. Jednim dodirom javi da kasni. U profilu klijent sam upiše cilj, povrede i alergije, da bi trener to znao. A ako nešto ne radi, tu je čet sa FitLink podrškom."
+  },
+  {
+   "broj": 54,
+   "id": "v-zdravlje",
+   "raspored": "dva",
+   "oznaka": "Zdravstveni podaci",
+   "naslov": "Zdravlje sa sata *na jednom mestu*",
+   "tacke": [
+    {
+     "naslov": "Poslednjih 30 dana",
+     "tekst": "Koraci, kalorije, prosečan puls i treninzi snimljeni na satu."
+    },
+    {
+     "naslov": "Osveži jednim dodirom",
+     "tekst": "Dugme Povuci sa sata odmah donosi nove podatke."
+    },
+    {
+     "naslov": "Svaki trening sa sata",
+     "tekst": "Trčanje, hodanje, bicikl, HIIT, joga, plivanje ili snaga, sa pulsom i vremenom po stepenu napora."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "54-a-zdravstveni.webp",
+     "natpis": "Zdravstveni podaci"
+    },
+    {
+     "slika": "54-v-trening-sa-sata.webp",
+     "natpis": "Trening sa sata"
+    }
+   ],
+   "pokriva": {
+    "2.11": {
+     "Zdravstveni podaci": "Zdravstveni podaci",
+     "Povuci sa sata": "Povuci sa sata",
+     "Trening sa sata: detalj": "Trčanje, hodanje"
+    }
+   },
+   "beleske": "Ako klijent nosi sat, ono što sat izmeri tokom dana stiže u FitLink: koraci, kalorije, puls i treninzi koje je radio sam, na primer trčanje. Tako se u jednoj aplikaciji vidi cela slika, i na iPhone-u i na Androidu."
+  }
+ ]
+}

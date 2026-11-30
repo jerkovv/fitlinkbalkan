@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<!-- Mockup po skill-u unslop, Damir Sokolovsky (@heydamir), CC BY 4.0 -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FitLink Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0B0A10;--bg:#0F0D15;--card:#15121C;--raised:#1F1B28;--extra:#2A2535;
+  --line:rgba(236,228,255,.08);--line2:rgba(236,228,255,.05);--hover:rgba(236,228,255,.04);--hi:rgba(236,228,255,.06);
+  --t1:#F6F3FB;--t2:#B9B2C9;--t3:#8A83A0;
+  --acc:#7C3AED;--acc-ink:#C4A2FF;--acc-hover:#8B4CF2;
+  --btn:linear-gradient(100deg,#7C3AED,#5B4BEF);
+  --bar:#2A2535;--bar-wk:#4B4460;--bar-hover:#6A6280;
+  --pos:#4cc38a;--neg:#e5484d;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --mono:"Geist Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--t1);font-family:"Geist",system-ui,sans-serif;font-size:14px;line-height:20px;-webkit-font-smoothing:antialiased}
+.num{font-variant-numeric:tabular-nums}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+svg.lucide{width:16px;height:16px;flex:none}
+
+.app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+
+/* sidebar */
+.side{background:var(--deep);border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:10px;height:36px;padding:0 8px}
+.mark{width:20px;height:20px;border-radius:6px;background:var(--t1);display:grid;place-items:center}
+.mark span{width:8px;height:8px;border:2px solid var(--deep);border-radius:2px}
+.brand b{font-weight:500;font-size:16px}
+.brand small{font-size:13px;color:var(--t3);margin-left:-4px}
+.search{margin:16px 0 0;height:32px;display:flex;align-items:center;gap:8px;padding:0 8px 0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--t3);font-size:13px}
+.search svg{color:var(--t3)}
+.search .k{margin-left:auto;display:flex;gap:4px}
+.kc{font-family:var(--mono);font-size:11px;line-height:16px;min-width:18px;padding:0 4px;text-align:center;border:1px solid var(--line);border-radius:4px;color:var(--t2);background:var(--raised)}
+.navlabel{font-size:12px;color:var(--t3);padding:0 8px;margin:24px 0 8px}
+nav ul{list-style:none;display:flex;flex-direction:column;gap:2px}
+nav a{display:flex;align-items:center;gap:10px;height:32px;padding:0 8px;border-radius:8px;color:var(--t2);text-decoration:none;font-size:14px;transition:background-color 150ms var(--ease),color 150ms var(--ease)}
+nav a svg{color:var(--t3)}
+nav a:hover{background:var(--hover);color:var(--t1)}
+nav a.on{background:var(--raised);color:var(--t1);box-shadow:inset 0 1px 0 var(--hi)}
+nav a.on svg{color:var(--acc-ink)}
+nav a .cnt{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--t3)}
+.side-foot{margin-top:auto;border-top:1px solid var(--line);padding:12px 8px 0;display:flex;align-items:center;gap:10px}
+.av{width:28px;height:28px;border-radius:50%;background:var(--raised);border:1px solid var(--line);display:grid;place-items:center;font-size:11px;font-weight:500;color:var(--t2);flex:none}
+.side-foot .who{font-size:13px;line-height:16px}
+.side-foot .who small{display:block;color:var(--t3);font-size:12px}
+.side-foot svg{margin-left:auto;color:var(--t3)}
+
+/* main */
+.main{min-width:0}
+.top{height:56px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:0 32px;color:var(--t2);font-size:13px}
+.top svg{color:var(--t3)}
+.top .sp{margin-left:auto;display:flex;align-items:center;gap:8px}
+.btn{height:32px;display:inline-flex;align-items:center;gap:8px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--t1);font:inherit;font-size:13px;cursor:pointer;transition:background-color 150ms var(--ease)}
+.btn:hover{background:var(--raised)}
+.btn.pri{background:var(--btn);border-color:transparent;color:#fff}
+.btn.pri svg{color:#fff}
+.btn.pri:hover{filter:brightness(1.08)}
+.btn svg{color:var(--t2)}
+.wrap{max-width:1480px;padding:32px 32px 64px}
+.head h1{font-size:28px;line-height:32px;font-weight:500;letter-spacing:-.01em}
+.head p{color:var(--t2);margin-top:4px}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.seg{display:flex;padding:2px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.seg button{height:28px;padding:0 12px;border:0;border-radius:8px;background:transparent;color:var(--t2);font:inherit;font-size:13px;cursor:pointer}
+.seg button.on{background:var(--raised);color:var(--t1);box-shadow:inset 0 1px 0 var(--hi)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.stat{padding:16px 20px;min-height:112px;display:flex;flex-direction:column}
+.stat .l{color:var(--t2);font-size:13px}
+.stat .v{font-size:30px;line-height:36px;font-weight:500;margin-top:8px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.stat .v small{font-size:15px;color:var(--t2);font-weight:400;margin-left:4px}
+.stat .c{margin-top:auto;font-family:var(--mono);font-size:12px;color:var(--t3)}
+.stat .c b{font-weight:400;color:var(--pos)}
+
+.row2{display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);gap:12px;margin-top:12px}
+.panel{padding:20px 24px 20px;display:flex;flex-direction:column}
+.ph{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.ph h2{font-size:14px;font-weight:500}
+.ph p{color:var(--t3);font-size:13px;margin-top:2px}
+.big{display:flex;align-items:baseline;gap:12px;margin-top:16px}
+.big .v{font-size:30px;line-height:36px;font-weight:500;font-variant-numeric:tabular-nums}
+.big .c{font-family:var(--mono);font-size:12px;color:var(--t3)}
+.big .c b{font-weight:400;color:var(--t1)}
+
+/* chart */
+.chart{position:relative;margin-top:20px;display:grid;grid-template-columns:28px 1fr;grid-template-rows:240px auto;column-gap:8px}
+.yax{position:relative}
+.yax span{position:absolute;right:0;transform:translateY(50%);font-family:var(--mono);font-size:11px;color:var(--t3)}
+.plot{position:relative;border-bottom:1px solid var(--line)}
+.grid{position:absolute;left:0;right:0;border-top:1px dashed var(--line2)}
+.bars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:6px;padding:0 2px}
+.bar{flex:1;background:var(--bar);border-radius:3px 3px 0 0;min-height:2px;position:relative;transition:background-color 150ms var(--ease)}
+.bar.wk{background:var(--bar-wk)}
+.bar.today{background:var(--acc)}
+.bar:hover{background:var(--bar-hover)}
+.bar.today:hover{background:var(--acc-hover)}
+.bar .tip{display:none;position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--raised);border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-family:var(--mono);font-size:11px;color:var(--t1)}
+.bar:hover .tip{display:block}
+.xax{grid-column:2;display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--t3);margin-top:8px;padding:0 2px}
+.legend{display:flex;gap:16px;font-size:12px;color:var(--t3);margin-top:16px;padding-left:36px}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:0}
+
+/* subscriptions */
+.stack{display:flex;height:8px;border-radius:4px;overflow:hidden;gap:2px;margin-top:24px}
+.stack span{display:block;height:100%}
+.list{list-style:none;margin-top:16px}
+.list li{display:flex;align-items:center;gap:10px;height:36px;border-top:1px solid var(--line2);font-size:14px}
+.list li:first-child{border-top:0}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}
+.dot.ring{background:transparent;box-shadow:inset 0 0 0 1.5px var(--t3)}
+.list .n{margin-left:auto;font-family:var(--mono);font-size:13px;color:var(--t1)}
+.list .p{width:44px;text-align:right;font-family:var(--mono);font-size:12px;color:var(--t3)}
+.mrr{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:13px;color:var(--t2)}
+.mrr span:last-child{font-family:var(--mono);color:var(--t1)}
+
+/* table */
+.row3 .card{overflow:hidden}
+.row3{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:12px;margin-top:12px;align-items:start}
+.tbl-h{padding:20px 24px 12px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.filters{display:flex;gap:8px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:400;font-size:12px;color:var(--t3);height:32px;padding:0 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{padding-left:24px}
+th:last-child,td:last-child{padding-right:24px}
+td{height:48px;padding:0 12px;border-bottom:1px solid var(--line2);font-size:14px;white-space:nowrap}
+tbody tr{transition:background-color 150ms var(--ease);cursor:pointer}
+tbody tr:hover{background:var(--hover)}
+tbody tr:last-child td{border-bottom:0}
+.r{text-align:right}
+.who2{display:flex;align-items:center;gap:10px}
+.who2 small{display:block;font-size:12px;line-height:16px;color:var(--t3)}
+.who2 .nm{line-height:18px}
+.sec{color:var(--t2)}
+.st{display:inline-flex;align-items:center;gap:8px;color:var(--t2)}
+td .chev{color:var(--t3)}
+.tfoot{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;border-top:1px solid var(--line);font-size:12px;color:var(--t3)}
+.tfoot a{color:var(--t2);text-decoration:none}
+.tfoot a:hover{color:var(--t1)}
+
+.check .ph{padding:20px 20px 4px}
+.check ul{list-style:none;padding:4px 8px 8px}
+.check li a{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;border-radius:8px;color:var(--t1);text-decoration:none;transition:background-color 150ms var(--ease)}
+.check li a:hover{background:var(--raised)}
+.check li svg{color:var(--t3)}
+.check li .n{margin-left:auto;font-family:var(--mono);font-size:13px}
+.check li .n.zero{color:var(--t3)}
+.lib{margin-top:12px;padding:20px}
+.lib h2{font-size:14px;font-weight:500}
+.lib dl{margin-top:12px;display:grid;grid-template-columns:1fr auto;row-gap:8px;font-size:14px}
+.lib dt{color:var(--t2)}
+.lib dd{font-family:var(--mono);font-size:13px;text-align:right}
+
+@media (prefers-reduced-motion:no-preference){
+  .wrap>*{animation:rise 400ms var(--ease) both}
+  .wrap>*:nth-child(2){animation-delay:40ms}
+  .wrap>*:nth-child(3){animation-delay:80ms}
+  .wrap>*:nth-child(4){animation-delay:120ms}
+}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+:focus-visible{outline:2px solid var(--acc-ink);outline-offset:2px;border-radius:6px}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><div class="mark"><span></span></div><b>FitLink</b><small>Admin</small></div>
+    <div class="search"><i data-lucide="search"></i>Pretraga<div class="k"><span class="kc">⌘</span><span class="kc">K</span></div></div>
+    <div class="navlabel">Platforma</div>
+    <nav><ul>
+      <li><a class="on" href="#"><i data-lucide="layout-dashboard"></i>Pregled</a></li>
+      <li><a href="#"><i data-lucide="user-cog"></i>Treneri<span class="cnt">12</span></a></li>
+      <li><a href="#"><i data-lucide="users"></i>Vežbači<span class="cnt">47</span></a></li>
+      <li><a href="#"><i data-lucide="clipboard-list"></i>Planovi</a></li>
+      <li><a href="#"><i data-lucide="credit-card"></i>Pretplate<span class="cnt">5</span></a></li>
+    </ul></nav>
+    <div class="navlabel">Sadržaj</div>
+    <nav><ul>
+      <li><a href="#"><i data-lucide="dumbbell"></i>Vežbe<span class="cnt">4.699</span></a></li>
+      <li><a href="#"><i data-lucide="apple"></i>Namirnice<span class="cnt">1.032</span></a></li>
+      <li><a href="#"><i data-lucide="flag"></i>Prijave</a></li>
+      <li><a href="#"><i data-lucide="clapperboard"></i>UGC prijave<span class="cnt">2</span></a></li>
+    </ul></nav>
+    <div class="side-foot"><div class="av">DJ</div><div class="who">Dejan J.<small>Administrator</small></div><i data-lucide="chevrons-up-down"></i></div>
+  </aside>
+
+  <main class="main">
+    <div class="top"><i data-lucide="layout-dashboard"></i>Pregled
+      <div class="sp"><button class="btn"><i data-lucide="download"></i>Izvoz</button><button class="btn"><i data-lucide="external-link"></i>fitlink.rs</button></div>
+    </div>
+
+    <div class="wrap">
+      <div class="head">
+        <div><h1>Pregled</h1><p>Subota, 7. novembar 2026</p></div>
+        <div class="seg"><button>7 dana</button><button class="on">30 dana</button><button>90 dana</button></div>
+      </div>
+
+      <section class="stats">
+        <div class="card stat"><div class="l">Treneri</div><div class="v">12</div><div class="c"><b>+2</b> vs prošle nedelje</div></div>
+        <div class="card stat"><div class="l">Vežbači</div><div class="v">47</div><div class="c"><b>+5</b> vs prošle nedelje</div></div>
+        <div class="card stat"><div class="l">Aktivne pretplate</div><div class="v">3</div><div class="c">1 u probnom periodu</div></div>
+        <div class="card stat"><div class="l">Mesečni prihod</div><div class="v">147<small>EUR</small></div><div class="c">3 × 49 EUR mesečno</div></div>
+      </section>
+
+      <section class="row2">
+        <div class="card panel">
+          <div class="ph"><div><h2>Treninzi po danu</h2><p>Poslednjih 30 dana, svi treneri</p></div></div>
+          <div class="big"><span class="v">75</span><span class="c"><b>41</b> u poslednjih 7 dana</span></div>
+          <div class="chart">
+            <div class="yax"><span style="bottom:100%">8</span><span style="bottom:50%">4</span><span style="bottom:0">0</span></div>
+            <div class="plot">
+              <div class="grid" style="top:0"></div><div class="grid" style="top:50%"></div>
+              <div class="bars" id="bars"></div>
+            </div>
+            <div class="xax"><span>9. okt</span><span>16. okt</span><span>23. okt</span><span>30. okt</span><span>Danas</span></div>
+          </div>
+          <div class="legend"><span><i style="background:var(--bar)"></i>Ranije</span><span><i style="background:var(--bar-wk)"></i>Ova nedelja</span><span><i style="background:var(--acc)"></i>Danas, do 18 h</span></div>
+        </div>
+
+        <div class="card panel">
+          <div class="ph"><div><h2>Pretplate trenera</h2><p>12 trenera na platformi</p></div></div>
+          <div class="stack" aria-label="Raspodela pretplata">
+            <span style="flex:3;background:var(--pos)"></span>
+            <span style="flex:1;background:var(--t2)"></span>
+            <span style="flex:1;background:var(--neg)"></span>
+            <span style="flex:7;background:var(--extra)"></span>
+          </div>
+          <ul class="list">
+            <li><span class="dot" style="background:var(--pos)"></span>Aktivna<span class="n">3</span><span class="p">25%</span></li>
+            <li><span class="dot" style="background:var(--t2)"></span>Probni period<span class="n">1</span><span class="p">8%</span></li>
+            <li><span class="dot" style="background:var(--neg)"></span>Nezavršeno plaćanje<span class="n">1</span><span class="p">8%</span></li>
+            <li><span class="dot ring"></span>Bez pretplate<span class="n">7</span><span class="p">58%</span></li>
+          </ul>
+          <ul class="list" style="margin-top:24px"><li style="color:var(--t2)">Probni period ističe<span class="n">25. nov</span></li><li style="color:var(--t2)">Sledeća naplata<span class="n">12. nov</span></li></ul>
+          <div class="mrr"><span>Godišnje, po ovom tempu</span><span>1.764 EUR</span></div>
+        </div>
+      </section>
+
+      <section class="row3">
+        <div class="card">
+          <div class="tbl-h">
+            <div class="ph"><div><h2>Treneri</h2><p>Po broju vežbača</p></div></div>
+            <div class="filters"><div class="seg"><button class="on">Svi</button><button>Aktivni</button><button>Bez pretplate</button></div></div>
+          </div>
+          <table>
+            <thead><tr><th>Trener</th><th>Grad / studio</th><th class="r">Vežbači</th><th>Poslednji trening</th><th>Pretplata</th></tr></thead>
+            <tbody>
+              <tr><td><div class="who2"><div class="av">NP</div><div><div class="nm">Nikola Petrović</div><small>nikola.petrovic@gmail.com</small></div></div></td><td class="sec">Beograd, Iron Room</td><td class="r mono">14</td><td class="sec">Danas</td><td><span class="st"><span class="dot" style="background:var(--pos)"></span>Aktivna, godišnja</span></td></tr>
+              <tr><td><div class="who2"><div class="av">JM</div><div><div class="nm">Jelena Marković</div><small>jelena@formastudio.rs</small></div></div></td><td class="sec">Novi Sad, Forma studio</td><td class="r mono">9</td><td class="sec">Danas</td><td><span class="st"><span class="dot" style="background:var(--pos)"></span>Aktivna, mesečna</span></td></tr>
+              <tr><td><div class="who2"><div class="av">SI</div><div><div class="nm">Stefan Ilić</div><small>stefan.ilic.pt@gmail.com</small></div></div></td><td class="sec">Niš, Personalni treninzi</td><td class="r mono">7</td><td class="sec">Juče</td><td><span class="st"><span class="dot" style="background:var(--pos)"></span>Aktivna, mesečna</span></td></tr>
+              <tr><td><div class="who2"><div class="av">MJ</div><div><div class="nm">Milica Jovanović</div><small>milica.jovanovic@icloud.com</small></div></div></td><td class="sec">Beograd, Zemun</td><td class="r mono">6</td><td class="sec">Juče</td><td><span class="st"><span class="dot" style="background:var(--t2)"></span>Probni, još 18 dana</span></td></tr>
+              <tr><td><div class="who2"><div class="av">LS</div><div><div class="nm">Luka Stojanović</div><small>luka@lsfit.rs</small></div></div></td><td class="sec">Kragujevac, LS Fit</td><td class="r mono">4</td><td class="sec">Pre 3 dana</td><td><span class="st"><span class="dot" style="background:var(--neg)"></span>Nezavršeno plaćanje</span></td></tr>
+              <tr><td><div class="who2"><div class="av">AĐ</div><div><div class="nm">Ana Đorđević</div><small>ana.djordjevic@gmail.com</small></div></div></td><td class="sec">Subotica</td><td class="r mono">3</td><td class="sec">Pre 6 dana</td><td><span class="st"><span class="dot ring"></span>Bez pretplate</span></td></tr>
+              <tr><td><div class="who2"><div class="av">VN</div><div><div class="nm">Vuk Nikolić</div><small>vuk.nikolic@gmail.com</small></div></div></td><td class="sec">Čačak, Gym 32</td><td class="r mono">2</td><td class="sec">Pre 12 dana</td><td><span class="st"><span class="dot ring"></span>Bez pretplate</span></td></tr>
+              <tr><td><div class="who2"><div class="av">TP</div><div><div class="nm">Tamara Pavlović</div><small>tamara.pavlovic@yahoo.com</small></div></div></td><td class="sec">Beograd, Vračar</td><td class="r mono">0</td><td class="sec">Nema treninga</td><td><span class="st"><span class="dot ring"></span>Bez pretplate</span></td></tr>
+            </tbody>
+          </table>
+          <div class="tfoot"><span>Prikazano 8 od 12</span><a href="#">Svi treneri</a></div>
+        </div>
+
+        <div>
+          <div class="card check">
+            <div class="ph"><div><h2>Za proveru</h2><p>Šta čeka admina</p></div></div>
+            <ul>
+              <li><a href="#"><i data-lucide="flag"></i>Otvorene prijave<span class="n zero">0</span></a></li>
+              <li><a href="#"><i data-lucide="clapperboard"></i>UGC prijave<span class="n">2</span></a></li>
+              <li><a href="#"><i data-lucide="flask-conical"></i>Test nalozi<span class="n">3</span></a></li>
+            </ul>
+          </div>
+          <div class="card lib">
+            <h2>Baza</h2>
+            <dl>
+              <dt>Vežbe</dt><dd>4.699</dd>
+              <dt>Namirnice</dt><dd>1.032</dd>
+              <dt>Novi treneri, 7 dana</dt><dd>2</dd>
+              <dt>Novi vežbači, 7 dana</dt><dd>5</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+// 30 dana, od 9. oktobra do danas (7. novembar). Zbir 75, poslednjih 7 dana 41.
+const d=[1,0,2,1,3,0,1,2,1,0,2,3,1,0,2,1,3,2,1,2,2,1,3,4,7,6,8,5,7,4];
+const start=new Date(2026,9,9), max=8, el=document.getElementById('bars');
+const mes=['jan','feb','mar','apr','maj','jun','jul','avg','sep','okt','nov','dec'];
+d.forEach((n,i)=>{
+  const b=document.createElement('div');
+  b.className='bar'+(i===d.length-1?' today':i>=d.length-7?' wk':'');
+  b.style.height=(n/max*100)+'%';
+  const dt=new Date(start);dt.setDate(start.getDate()+i);
+  b.innerHTML='<span class="tip">'+dt.getDate()+'. '+mes[dt.getMonth()]+', '+n+(n===1?' trening':n>=2&&n<=4?' treninga':' treninga')+'</span>';
+  el.appendChild(b);
+});
+if(window.lucide) lucide.createIcons({attrs:{'stroke-width':1.5}});
+</script>
+</body>
+</html>

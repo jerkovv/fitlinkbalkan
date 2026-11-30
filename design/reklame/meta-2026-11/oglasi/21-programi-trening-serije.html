@@ -1,0 +1,37 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 21: trener sastavi trening (manji telefon levo), klijent ga odradi i upise serije (veci telefon desno, izlazi iz kadra dole).
+   Adresa je u zaglavlju jer veliki telefon zauzima donji desni ugao; dugme ostaje na svom mestu. */
+.zag .oznaka{font-size:26px;font-weight:500;color:#F6F3FB;letter-spacing:.2px}
+.o21 .nas{font-size:86px;line-height:1.07;white-space:nowrap}
+.o21 .pod{font-size:30px;white-space:nowrap}
+.o21 .ozn{position:absolute;font-size:21px;font-weight:600;letter-spacing:2.6px;text-transform:uppercase;color:#C4A2FF;white-space:nowrap}
+.o21 .ozn b{font-weight:600;color:#8A83A0}
+/* senka velikog telefona kao poseban sloj (filter na velikoj slici se u snimku ne iscrta do kraja) */
+.o21 .sen{position:absolute;left:524px;top:520px;width:476px;height:1000px;border-radius:78px;box-shadow:0 50px 90px 30px rgba(0,0,0,.55)}
+</style>
+</head><body><script>
+// Svetlo iza velikog telefona, dole desno. Levo gore ostaje mirno zbog naslova.
+const r = R.platno({ sjaj: [[1000, 1040, 1240], [-160, 1420, 620, 'slabo']] });
+r.classList.add('o21');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje('fitlink.rs')}
+  <div class="aps" style="left:72px;top:150px;width:936px">
+    <div class="nas">Ti sastaviš trening<br><em>Klijent ga odradi</em></div>
+    <div class="pod" style="margin-top:22px">Serije, kilaža i ponavljanja ostaju upisani</div>
+  </div>
+  <div class="ozn" style="left:72px;top:446px">Kod tebe <b>· program</b></div>
+  <div class="ozn" style="left:500px;top:446px">Kod klijenta <b>· trening</b></div>
+  <div class="aps" style="left:72px;top:490px">${R.telefon('t-urednik', 340)}</div>
+  <div class="sen"></div>
+  <div class="aps" style="left:492px;top:490px">${R.telefon('a-trening', 540, 'filter:none')}</div>
+  <div class="dno"><span class="dug">30 dana besplatno</span></div>
+`);
+R.gotovo();
+</script></body></html>

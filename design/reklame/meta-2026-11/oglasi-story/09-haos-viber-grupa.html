@@ -1,0 +1,38 @@
+<!doctype html><html lang="sr" class="story"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 09 story: citat ide niz levu stranu u cetiri reda; grupni razgovor stoji desno od "radi posao", prigusen i nagnut, izlazi iz kadra desno */
+.grupa{position:absolute;left:640px;top:654px;transform:rotate(4.5deg);transform-origin:0 0;filter:saturate(.7) brightness(.86)}
+.grupa .ko{display:block;font:600 21px/1.3 Pop;color:#A9A2BD;margin-bottom:1px}
+/* vreme u zaglavlju razgovora bi bilo odseceno ivicom kadra */
+.grupa>div>div:first-child>div:last-child{display:none}
+/* senka razgovora: manji blur, da se u snimku ne sece na kvadrate */
+.grupa>div{box-shadow:0 22px 44px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.08)!important}
+.pitanje{font:600 48px/1.22 Pop;letter-spacing:-.02em;color:#F6F3FB}
+</style>
+</head><body><script>
+// Svetlo samo dole desno, iza kartice termina (odgovor) i u pojasu koji pokriva Meta. Gornji deo je mrak: tu je navika.
+const r = R.platno({ sjaj: [[1240, 1660, 1450]] });
+const ko = (ime, t) => `<span class="ko">${ime}</span>${t}`;
+const poruke = [
+  ['in', ko('Luka', 'Ko dolazi sutra?')],
+  ['in', ko('Mila', 'Ima li mesta u četvrtak?')],
+  ['in', ko('Stefan', 'Jesam li platio?')],
+];
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:352px;width:900px">
+    <div class="nas" style="font-size:126px;line-height:1.03">“Meni<br>Viber grupa<br><em>radi<br>posao</em>”</div>
+  </div>
+  <div class="grupa">${HAOS.poruke(560, { ime: 'Grupa HIIT', ini: 'G', poruke })}</div>
+  <div class="aps pitanje" style="left:72px;top:952px;width:540px">A ko dolazi u četvrtak<br>i ko je platio?</div>
+  ${R.kartica(FK.slot('sl', { ime: 'Grupa HIIT', pil: '5/8 · 3 slob.', vreme: '18:00 - 18:45', cekaju: false }), { x: 72, y: 1162, z: 3 })}
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

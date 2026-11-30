@@ -1,0 +1,33 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 20: plakat od slova. "na srpskom" je slika, ostalo je tise. Telefon viri odozdo kao dokaz (uplate i clanarine na srpskom), ne gusi stavke. */
+.o20 .nas{font-size:84px;line-height:1.06}
+.o20 .nas .veliko{display:block;font-size:160px;line-height:1;letter-spacing:-.045em;margin-top:6px;white-space:nowrap}
+.o20 .spisak{position:absolute;left:72px;top:664px;width:530px}
+.o20 .spisak .stavka{padding:26px 0;font-size:35px;line-height:1.28}
+.o20 .tel{transform:rotate(-4deg);transform-origin:50% 30%}
+</style>
+</head><body><script>
+const stavke = ['Uplatnica sa QR kodom<br>za aplikaciju banke', 'Domaće namirnice<br>u planu ishrane', 'iPhone, Android i računar'];
+const r = R.platno({ sjaj: [[880, 1100, 1100]] });
+r.classList.add('o20');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje('')}
+  <div class="aps" style="left:72px;top:196px;width:960px">
+    <div class="nas">Aplikacija<br>za trenere, cela<em class="veliko">na srpskom</em></div>
+  </div>
+  <div class="aps" style="left:636px;top:652px">${R.telefon('t-uplate', 424)}</div>
+  <div class="spisak">
+    ${stavke.map(s => `<div class="crta"></div><div class="stavka"><i>${R.stiklir}</i><span>${s}</span></div>`).join('')}
+    <div class="crta"></div>
+  </div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

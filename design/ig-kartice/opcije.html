@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<title>FitLink kartice: opcije, nove ideje i mesto u aplikaciji</title>
+<!-- Drugi list predloga: sta trener moze da menja, nove vrste kartica i gde dugme stoji
+     kod trenera i kod klijenta. Imena i brojke su primer. PNG: python3 snimi.py -->
+<link rel="stylesheet" href="kartice.css">
+<style>
+body{width:2380px}
+.mala .k{zoom:.78}
+.mala figcaption{max-width:281px}
+
+/* teme */
+.k.svetla{--ink:#F3EFE8;--tx:#17131F;--tx2:#5E566B;--tx3:#8E879B;--line:rgba(23,19,31,.13);--v-lt:#6D28D9;--n1:#17131F;--n2:#5B21B6;--sj:rgba(139,61,235,.22)}
+.k.svetla .sjaj{opacity:.3}
+.k.svetla .fl{opacity:.85}
+.k.ugalj{--ink:#0A0A0A;--v-lt:#D7F64A;--n1:#fff;--n2:#fff;--sj:rgba(215,246,74,.22);--g:linear-gradient(135deg,#D7F64A,#A8E030);--a1:#D7F64A;--a2:#A8E030}
+.k.ugalj .sjaj{background:radial-gradient(340px 260px at 8% -4%,rgba(215,246,74,.2),transparent 70%)}
+.k.ugalj .av{color:#0A0A0A;box-shadow:0 0 0 2px #0A0A0A,0 0 0 3px rgba(215,246,74,.6)}
+.k.topla{--v-lt:#FFB37A;--n2:#FFD9BD;--sj:rgba(255,120,60,.5);--g:linear-gradient(135deg,#FF8A3D,#FF4D6D);--a1:#FF8A3D;--a2:#FF4D6D}
+.k.topla .sjaj{background:radial-gradient(330px 260px at 10% -4%,rgba(255,120,60,.5),transparent 70%),radial-gradient(250px 210px at 108% 6%,rgba(255,77,109,.3),transparent 70%)}
+.k.topla .av{box-shadow:0 0 0 2px rgba(11,10,16,.9),0 0 0 3px rgba(255,179,122,.6)}
+.k.foto .sen{background:linear-gradient(180deg,rgba(11,10,16,.6) 0%,rgba(11,10,16,.05) 22%,rgba(11,10,16,.08) 44%,rgba(11,10,16,.86) 66%,#0B0A10 88%)}
+.por{font-size:14px;font-style:italic;font-weight:500;color:var(--tx2);margin-top:10px;line-height:1.45}
+.av.kv{border-radius:11px}
+
+/* pre i posle */
+.pp{position:absolute;inset:0 0 auto 0;height:372px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.pp div{position:relative;z-index:2;background-size:cover;background-position:38% 30%}
+.pp div::before{content:"";position:absolute;inset:auto 0 0 0;height:150px;background:linear-gradient(180deg,transparent,#0B0A10)}
+.pp div:first-child{filter:grayscale(1) brightness(.72) contrast(.95)}
+.pp span{position:absolute;left:12px;top:96px;z-index:2;font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:8px;background:rgba(14,12,20,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14)}
+/* sto tacaka */
+.sto{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;width:150px}
+.sto i{aspect-ratio:1;border-radius:50%;background:rgba(196,162,255,.4)}
+.sto i:last-child{background:#fff;box-shadow:0 0 0 2px var(--ink),0 0 0 3.5px #E24CA6,0 0 14px #E24CA6}
+/* termini */
+.ter{display:flex;flex-direction:column}
+.ter>div{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.ter>div:first-child{border-top:0}
+.ter b{width:62px;font-size:13.5px;font-weight:600}
+.ter b small{display:block;font-size:10.5px;font-weight:400;color:var(--tx3)}
+.ter span{font:italic 700 15px/1 Poppins;padding:8px 11px;border-radius:11px;background:rgba(196,162,255,.14);border:1px solid rgba(196,162,255,.3);font-variant-numeric:tabular-nums}
+.ter em{font-style:normal;font-size:12px;color:var(--tx3)}
+/* grupa i rang */
+.gr{display:flex;flex-direction:column;gap:8px}
+.gr>div{display:grid;grid-template-columns:62px 1fr 44px;align-items:center;gap:10px;font-size:12.5px;font-weight:500}
+.gr u{display:block;height:9px;border-radius:5px;text-decoration:none}
+.gr em{font:italic 700 13.5px/1 Poppins;text-align:right}
+.rang{display:flex;flex-direction:column}
+.rang>div{display:flex;align-items:center;gap:11px;padding:9.5px 0;border-top:1px solid var(--line);font-size:13.5px;font-weight:600}
+.rang>div:first-child{border-top:0}
+.rang i{font:italic 700 20px/1 Poppins;width:22px;color:var(--tx3)}
+.rang>div:first-child i{color:var(--v-lt)}
+.rang em{margin-left:auto;font:italic 700 15px/1 Poppins}
+.rang em small{font:500 10.5px/1 Poppins;color:var(--tx3);margin-left:3px}
+/* vezbe sa slicicom */
+.vz{display:flex;flex-direction:column;gap:8px}
+.vz>div{display:flex;align-items:center;gap:12px;font-size:13.5px;font-weight:600}
+.vz img{width:54px;height:44px;border-radius:11px;object-fit:cover;background:#fff}
+.vz em{margin-left:auto;font:italic 700 15px/1 Poppins;color:var(--v-lt)}
+
+/* telefon: delovi */
+.tel .h1{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.tel .ey{font-size:10px}
+.tel .nz{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--tx2);font-weight:500;margin-bottom:10px}
+.kar{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:20px;padding:13px 14px}
+.rd{display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid var(--line);font-size:13px;font-weight:500}
+.rd:first-child{border-top:0}
+.rd small{display:block;font-size:11px;color:var(--tx2);font-weight:400;line-height:1.35}
+.rd .d{margin-left:auto;flex:none}
+.pil{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:var(--g);font-size:12px;font-weight:600;white-space:nowrap}
+.pil.o{background:transparent;border:1px solid rgba(196,162,255,.5);color:var(--v-lt)}
+.pil svg,.ik svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ik{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(196,162,255,.14);color:var(--v-lt)}
+.novo{position:relative;box-shadow:0 0 0 1.5px var(--v-lt),0 0 26px rgba(139,61,235,.75)}
+.kar.novo{background:rgba(139,61,235,.16)}
+.rd.novo{border-radius:14px;padding:10px 10px;margin:0 -10px;border-top:0;background:rgba(139,61,235,.16)}
+.zn2{position:absolute;right:10px;top:-9px;font-size:8.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--v-lt);border-radius:6px;padding:2px 7px}
+.tb{position:absolute;left:0;right:0;bottom:0;z-index:5;height:86px;background:linear-gradient(180deg,rgba(11,10,16,0),#0B0A10 34%);display:grid;grid-template-columns:repeat(5,1fr);align-items:start;padding:22px 8px 0;font-size:9.5px;font-weight:500;color:var(--tx3);text-align:center}
+.tb span{display:flex;flex-direction:column;align-items:center;gap:4px}
+.tb svg{width:19px;height:19px;fill:currentColor}
+.tb .a{color:var(--tx)}
+.tb .c{width:54px;height:54px;border-radius:50%;background:var(--g);margin:-22px auto 0;box-shadow:0 0 0 5px var(--ink),0 10px 26px rgba(139,61,235,.7);display:grid;place-items:center;color:#fff}
+.mre{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mre .kar{min-height:104px;display:flex;flex-direction:column;justify-content:flex-end}
+.mre .fig{font-size:30px;line-height:1.05;color:var(--v-lt)}
+.mre .fig em{font:500 12px/1 Poppins;color:var(--tx2);margin-left:5px}
+.mre small{font-size:11px;color:var(--tx3)}
+.min{flex:none;width:50px;height:66px;border-radius:9px;overflow:hidden;position:relative;background:var(--s2);box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.min .k{zoom:.139;position:absolute;left:0;top:0;border-radius:0;box-shadow:none}
+.min .k.st{top:-12px}
+.sw{display:flex;gap:10px;align-items:center}
+.sw i{width:28px;height:28px;border-radius:50%}
+.sw .a{box-shadow:0 0 0 2px var(--ink),0 0 0 3.5px #fff}
+.lb{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin:10px 0 6px}
+.seg.c4{grid-template-columns:repeat(4,1fr)}
+.seg.m{margin:0;font-size:11.5px;width:168px}
+.seg.m span{padding:5px 0}
+.polje{border:1px solid rgba(196,162,255,.4);border-radius:13px;padding:10px 12px;font-size:13px;font-style:italic;color:var(--tx);background:rgba(255,255,255,.04);display:flex;justify-content:space-between;gap:10px}
+.polje small{font-style:normal;color:var(--tx3);font-size:11px;white-space:nowrap}
+.rad{flex:none;width:20px;height:20px;border-radius:50%;border:1.6px solid var(--tx3)}
+.rad.a{border:6px solid var(--v)}
+.prk.ne{background:rgba(255,255,255,.14)}
+.prk.ne::after{right:auto;left:2px}
+.tel .pre .k{zoom:.3;border-radius:40px}
+.tel .pre{margin-bottom:10px}
+.tel .seg{margin-bottom:4px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="del" viewBox="0 0 24 24"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
+  <symbol id="i-kuca" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-ljudi" viewBox="0 0 24 24"><circle cx="8.5" cy="8" r="3.5"/><path d="M1.5 20c0-3.6 3-6 7-6s7 2.400 7 6z"/><circle cx="17" cy="9" r="2.800"/><path d="M17 13.500c3 0 5.500 1.800 5.500 5v1.500h-4.500"/></symbol>
+  <symbol id="i-kal" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 5h16v2H4zM7 2h2v4H7zm8 0h2v4h-2z"/></symbol>
+  <symbol id="i-stub" viewBox="0 0 24 24"><path d="M4 12h4v9H4zm6-5h4v14h-4zm6-4h4v18h-4z"/></symbol>
+  <symbol id="i-graf" viewBox="0 0 24 24"><path d="M3 20h18v1.800H3zM4 16l5-6 4 3 6-8 1.600 1.200-7.200 9.600-4-3-3.800 4.500z"/></symbol>
+  <symbol id="i-kart" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2H3zm0 5h18v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-puls" viewBox="0 0 24 24"><path d="M2 12h5l2.500-6 4 12 2.500-6h6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-teg" viewBox="0 0 24 24"><path d="M2 9h2.500v6H2zm4-3h3v12H6zm9 0h3v12h-3zm4.500 3H22v6h-2.500zM9 11h6v2H9z"/></symbol>
+</defs></svg>
+
+<div class="vrh">
+  <div><img src="../motion/zajednicko/logo/asset-6.svg" alt="FitLink"><h1>Opcije, nove ideje i mesto u aplikaciji</h1></div>
+  <p>Drugi list predloga za kartice. Imena i brojke su primer.</p>
+</div>
+
+<!-- ============ A. OPCIJE ============ -->
+<section id="o1">
+  <h2>A. Ista kartica, šest izgleda</h2>
+  <p>Trener menja stil, boju, raspored i šta se vidi. Podaci su isti, a kartica izgleda kao njegova.</p>
+  <div class="red mala" id="var"></div>
+</section>
+
+<section id="o2">
+  <h2>B. Ekran za uređivanje, tri jezička</h2>
+  <p>Izgled, Sadržaj i Potpis. Kad trener jednom namesti svoj stil, svaka sledeća kartica izlazi tako bez podešavanja.</p>
+  <div class="red">
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="nv"><span>Zatvori</span><b>Podeli rekord</b><span style="visibility:hidden">Zatvori</span></div>
+          <div class="pre" data-v="0"></div>
+          <div class="seg"><span class="a">Izgled</span><span>Sadržaj</span><span>Potpis</span></div>
+          <div class="lb">Format</div>
+          <div class="seg c4"><span class="a">Story</span><span>Objava</span><span>Kvadrat</span><span>Nalepnica</span></div>
+          <div class="lb">Stil</div>
+          <div class="poz" style="margin-bottom:0">
+            <div class="p2 a" style="height:46px"><span>Ponoć</span></div>
+            <div style="height:46px;background:#F3EFE8;color:#17131F"><span>Svetla</span></div>
+            <div style="height:46px;background:radial-gradient(60px 40px at 10% 0,rgba(215,246,74,.5),transparent 70%),#0A0A0A"><span>Ugalj</span></div>
+            <div style="height:46px;background-image:url(../assets/squat-rack.jpg)"><span>Foto</span></div>
+          </div>
+          <div class="lb">Boja</div>
+          <div class="sw"><i class="a" style="background:#8B3DEB"></i><i style="background:#E24CA6"></i><i style="background:#FF8A3D"></i><i style="background:#D7F64A"></i><i style="background:#22D3EE"></i><i style="background:#fff"></i><span style="font-size:12px;color:var(--v-lt);font-weight:500;margin-left:auto">Boja studija</span></div>
+          <div class="lb">Raspored</div>
+          <div class="seg" style="grid-template-columns:1fr 1fr"><span class="a">Levo</span><span>Sredina</span></div>
+          <div style="flex:1"></div>
+          <div class="dug">Podeli na Instagram</div>
+        </div>
+      </div>
+      <figcaption><b>Izgled:</b> format, stil, boja i raspored.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="nv"><span>Zatvori</span><b>Podeli rekord</b><span style="visibility:hidden">Zatvori</span></div>
+          <div class="pre" data-v="4"></div>
+          <div class="seg"><span>Izgled</span><span class="a">Sadržaj</span><span>Potpis</span></div>
+          <div style="margin-top:8px">
+            <div class="rd"><span>Ime klijenta<small>Jelena je dozvolila ime</small></span><div class="seg m d" style="grid-template-columns:repeat(3,1fr)"><span>Jelena</span><span>J.</span><span class="a">Sakrij</span></div></div>
+            <div class="rd"><span>Kilaža</span><i class="prk d"></i></div>
+            <div class="rd"><span>Linija napretka</span><i class="prk d"></i></div>
+            <div class="rd"><span>Datum</span><i class="prk d"></i></div>
+            <div class="rd"><span>Puls i kalorije</span><i class="prk ne d"></i></div>
+          </div>
+          <div class="lb">Tvoja poruka</div>
+          <div class="polje"><span>Tri meseca rada. Ponosan sam</span><small>28 / 60</small></div>
+          <div style="flex:1"></div>
+          <div class="dug">Podeli na Instagram</div>
+        </div>
+      </div>
+      <figcaption><b>Sadržaj:</b> šta se vidi na slici i jedna trenerova rečenica.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="nv"><span>Zatvori</span><b>Podeli rekord</b><span style="visibility:hidden">Zatvori</span></div>
+          <div class="pre" data-v="2"></div>
+          <div class="seg"><span>Izgled</span><span>Sadržaj</span><span class="a">Potpis</span></div>
+          <div style="margin-top:8px">
+            <div class="rd"><span class="av" style="width:32px;height:32px;font-size:11px">SJ</span><span>Slika profila</span><em class="d" style="font-style:normal;color:var(--v-lt);font-size:12.5px">Promeni</em></div>
+            <div class="rd"><span>Ime na kartici</span><em class="d" style="font-style:normal;color:var(--tx2);font-size:12.5px">Stefan Jović</em></div>
+            <div class="rd"><span>Instagram</span><em class="d" style="font-style:normal;color:var(--v-lt);font-size:12.5px">@stefan.trener</em></div>
+            <div class="rd"><span>Naziv studija</span><em class="d" style="font-style:normal;color:var(--tx2);font-size:12.5px">Studio Forma</em></div>
+            <div class="rd"><span>Logo studija</span><em class="d" style="font-style:normal;color:var(--v-lt);font-size:12.5px">Dodaj</em></div>
+            <div class="rd novo"><span>Zapamti kao moj stil<small>Sledeće kartice izlaze ovako</small></span><i class="prk d"></i></div>
+            <div class="rd" style="border-top:0"><span style="color:var(--tx3)">FitLink znak<small>Uvek mali, u uglu</small></span></div>
+          </div>
+          <div style="flex:1"></div>
+          <div class="dug">Podeli na Instagram</div>
+        </div>
+      </div>
+      <figcaption><b>Potpis:</b> trenerovo ime, nalog, studio i logo. Jednom se namesti, važi svuda.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ C. NOVE IDEJE ============ -->
+<section id="o3">
+  <h2>C. Šest novih kartica</h2>
+  <p>Sve se prave iz podataka koji već postoje u aplikaciji: fotografije napretka, merenja, raspored termina, treninzi uživo, programi i dolasci.</p>
+  <div class="red">
+    <figure>
+      <div class="k st" id="n1">
+        <div class="pp"><div style="background-image:url(../assets/stretch-outdoor.jpg)"><span>Pre · avg</span></div><div style="background-image:url(../assets/stretch-outdoor.jpg)"><span>Posle · nov</span></div></div>
+        <div class="u">
+          <div class="gl"><span class="ey b">Pre i posle</span><span class="dat">12 nedelja</span></div>
+          <div class="pun"></div>
+          <span class="ey">Milica</span>
+          <div class="broj" style="margin-top:8px"><b style="font-size:88px">-6,4</b><i>kg</i></div>
+          <div class="tri" style="margin:14px 0 16px">
+            <div><b class="fig">-7<em>cm</em></b><span>struk</span></div>
+            <div><b class="fig">-4,1<em>%</em></b><span>masti</span></div>
+            <div><b class="fig">34</b><span>treninga</span></div>
+          </div>
+          <div class="pot"><span class="av">SJ</span><span class="ko"><small>Trener</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="../motion/zajednicko/logo/asset-6.svg" alt=""></div>
+        </div>
+      </div>
+      <figcaption><b>1. Pre i posle.</b> Fotografije napretka i merenja koja klijent već upisuje. Deli se samo uz njegovu potvrdu. Fotografija je ovde primer.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="k st" id="n2">
+        <div class="sjaj"></div><div class="sjaj dole" style="opacity:.5"></div>
+        <div class="u">
+          <div class="gl"><span class="ey b">Slobodni termini</span><span class="dat">23. do 28. nov</span></div>
+          <h3 class="nas" style="margin:12px 0 12px">Ima mesta<br>sledeće nedelje</h3>
+          <div class="ter">
+            <div><b>Pon<small>23. nov</small></b><span>07:00</span><span>18:00</span></div>
+            <div><b>Uto<small>24. nov</small></b><span>19:00</span></div>
+            <div><b>Sre<small>25. nov</small></b><span>07:00</span><span>08:00</span></div>
+            <div><b style="color:var(--tx3)">Čet<small>26. nov</small></b><em>popunjeno</em></div>
+            <div><b>Pet<small>27. nov</small></b><span>17:00</span></div>
+            <div><b>Sub<small>28. nov</small></b><span>10:00</span><span>11:00</span></div>
+          </div>
+          <div class="pun"></div>
+          <p class="sit" style="margin-bottom:12px">Piši mi u poruke i termin je tvoj</p>
+          <div class="pot"><span class="av">SJ</span><span class="ko"><small>Trener</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="../motion/zajednicko/logo/asset-6.svg" alt=""></div>
+        </div>
+      </div>
+      <figcaption><b>2. Slobodni termini.</b> Pravi se iz rasporeda jednim dodirom. Treneri ovo sada kucaju ručno svake nedelje.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="k st" id="n3">
+        <div class="sjaj"></div>
+        <div class="u">
+          <div class="gl"><span class="ey b">Grupni trening</span><span class="dat">čet, 19. nov · 19:00</span></div>
+          <h3 class="nas" style="margin:12px 0 2px;font-size:26px">Kružni trening</h3>
+          <div class="broj" style="margin-top:10px"><b style="font-size:68px">4.020</b><i style="font-size:16px;white-space:nowrap">kcal zajedno</i></div>
+          <p class="sit" style="margin:6px 0 14px">8 vežbača · 52 minuta · prosečan puls 146</p>
+          <div class="gr" id="gr"></div>
+          <div class="pun"></div>
+          <div class="pot"><span class="av">SJ</span><span class="ko"><small>Trener</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="../motion/zajednicko/logo/asset-6.svg" alt=""></div>
+        </div>
+      </div>
+      <figcaption><b>3. Grupni trening.</b> Tabla posle časa, iz praćenja uživo. Boja trake je zona pulsa. Svako iz grupe je deli dalje.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="k st" id="n4">
+        <div class="sjaj"></div>
+        <div class="u">
+          <div class="gl"><span class="ey b">Trening nedelje</span><span class="dat">45 minuta</span></div>
+          <h3 class="nas" style="margin:12px 0 4px">Celo telo</h3>
+          <p class="sit" style="margin-bottom:14px">Šest vežbi, bez sprava osim šipke</p>
+          <div class="vz">
+            <div><img src="../assets/vezbe/cucanj.jpg" alt="">Čučanj<em>4 × 8</em></div>
+            <div><img src="../assets/vezbe/potisak-klupa.jpg" alt="">Potisak sa klupe<em>4 × 8</em></div>
+            <div><img src="../assets/vezbe/veslanje.jpg" alt="">Veslanje u pretklonu<em>3 × 10</em></div>
+            <div><img src="../assets/vezbe/mrtvo-dizanje.jpg" alt="">Mrtvo dizanje<em>3 × 6</em></div>
+            <div><img src="../assets/vezbe/zgibovi.jpg" alt="">Zgibovi<em>3 × max</em></div>
+            <div><img src="../assets/vezbe/trbusnjaci.jpg" alt="">Trbušnjaci<em>3 × 15</em></div>
+          </div>
+          <div class="pun"></div>
+          <p class="sit" style="margin-bottom:12px">Hoćeš plan po svojoj meri? Piši mi</p>
+          <div class="pot"><span class="av">SJ</span><span class="ko"><small>Trener</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="../motion/zajednicko/logo/asset-6.svg" alt=""></div>
+        </div>
+      </div>
+      <figcaption><b>4. Trening nedelje.</b> Dan iz trenerovog programa sa pravim sličicama iz biblioteke vežbi. Koristan sadržaj koji dovodi upite.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="k po" id="n5">
+        <div class="sjaj"></div>
+        <div class="u">
+          <div class="gl"><span class="ey b">Jubilej</span><span class="dat">18. nov 2026</span></div>
+          <div class="pun"></div>
+          <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:12px">
+            <div><div class="broj"><b>100.</b></div><p class="rec" style="margin-top:8px"><b>Jelenin</b> stoti trening</p><p class="sit" style="margin-top:3px">Prvi je bio 14. februara</p></div>
+            <div class="sto" id="sto"></div>
+          </div>
+          <div class="pot" style="margin-top:20px"><span class="av">SJ</span><span class="ko"><small>Trener</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="../motion/zajednicko/logo/asset-6.svg" alt=""></div>
+        </div>
+      </div>
+      <figcaption><b>5. Jubilej.</b> 50, 100, 200 treninga ili godina dana zajedno. Sto tačaka je sto treninga.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="k po" id="n6">
+        <div class="sjaj"></div>
+        <div class="u">
+          <div class="gl"><span class="ey b">Najredovniji</span><span class="dat">oktobar 2026</span></div>
+          <h3 class="nas" style="margin:10px 0 10px;font-size:25px">Ko nije propuštao</h3>
+          <div class="rang">
+            <div><i>1</i>Jelena<em>13<small>od 13</small></em></div>
+            <div><i>2</i>Marko<em>12<small>od 12</small></em></div>
+            <div><i>3</i>Ivana<em>12<small>od 13</small></em></div>
+            <div><i>4</i>Luka<em>11<small>od 12</small></em></div>
+            <div><i>5</i>Ana<em>10<small>od 12</small></em></div>
+          </div>
+          <div class="pun"></div>
+          <div class="pot"><span class="av">SJ</span><span class="ko"><small>Trener</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="../motion/zajednicko/logo/asset-6.svg" alt=""></div>
+        </div>
+      </div>
+      <figcaption><b>6. Najredovniji meseca.</b> Rang po dolascima. Klijenti vole da se vide na listi, pa je dele.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ D. GDE KOD TRENERA ============ -->
+<section id="o4">
+  <h2>D. Gde stoji kod trenera</h2>
+  <p>Na četiri mesta. Novo je označeno ljubičastim prstenom, sve ostalo na ekranima već postoji.</p>
+  <div class="red">
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <span class="ey">Danas</span><div class="h1" style="margin:2px 0 12px">Obaveštenja</div>
+          <div class="kar novo" style="margin-bottom:10px"><i class="zn2" style="font-style:normal">novo</i>
+            <div class="rd"><span class="av" style="width:34px;height:34px;font-size:11.5px">JM</span><span>Jelena je oborila rekord<small>Čučanj 85 kg × 3 · pre 4 min</small></span></div>
+            <div style="display:flex;gap:8px;margin-top:6px"><span class="pil"><svg><use href="#del"/></svg>Podeli rekord</span><span class="pil o">Čestitaj</span></div>
+          </div>
+          <div class="kar" style="margin-bottom:10px">
+            <div class="rd"><span class="av" style="width:34px;height:34px;font-size:11.5px">MP</span><span>Marko je završio trening<small>Gornji deo · 54 min · 512 kcal</small></span><span class="ik d novo"><svg><use href="#del"/></svg></span></div>
+          </div>
+          <div class="kar">
+            <div class="rd"><span class="ik"><svg viewBox="0 0 24 24"><use href="#i-kal"/></svg></span><span>Nova rezervacija<small>Ivana · sreda 18:00</small></span></div>
+            <div class="rd"><span class="ik"><svg viewBox="0 0 24 24"><use href="#i-kart"/></svg></span><span>Uplata na čekanju<small>Luka · 6.000 RSD</small></span></div>
+          </div>
+        </div>
+        <div class="tb"><span><svg><use href="#i-kuca"/></svg>Početna</span><span><svg><use href="#i-ljudi"/></svg>Vežbači</span><span><i class="c"><svg><use href="#i-puls"/></svg></i></span><span><svg><use href="#i-kal"/></svg>Kalendar</span><span><svg><use href="#i-stub"/></svg>Finansije</span></div>
+      </div>
+      <figcaption><b>1. Obaveštenja.</b> Rekord i završen trening dobijaju dugme "Podeli". Ovo je glavni okidač, jer stiže u trenutku kad se nešto desilo.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="nz">‹ Vežbači<span class="pil o d novo" style="margin-left:auto"><svg><use href="#del"/></svg>Podeli</span></div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px"><span class="av" style="width:48px;height:48px;font-size:16px">JM</span><div><div style="font-size:20px;font-weight:700;letter-spacing:-.02em">Jelena Marković</div><div style="font-size:12px;color:var(--tx2)">Trenirala danas · aktivna do 27. nov</div></div></div>
+          <div class="kar novo" style="margin-bottom:10px;display:flex;align-items:center;gap:11px"><i class="zn2" style="font-style:normal">novo</i><div class="min" id="m-mesec"></div><span style="font-size:13px;font-weight:600">Jelenin oktobar je spreman<small style="display:block;font-size:11px;color:var(--tx2);font-weight:400">Karusel od 5 slika</small></span><span class="pil d" style="margin-left:auto">Pogledaj</span></div>
+          <div class="kar" style="margin-bottom:10px">
+            <span class="ey" style="color:var(--tx2)">Lični rekordi</span>
+            <div class="rd" style="border-top:0"><span>Čučanj<small>85 kg × 3 · 23. okt</small></span><span class="ik d novo"><svg><use href="#del"/></svg></span></div>
+            <div class="rd"><span>Mrtvo dizanje<small>100 kg × 2 · 9. okt</small></span><span class="ik d"><svg><use href="#del"/></svg></span></div>
+            <div class="rd"><span>Potisak sa klupe<small>45 kg × 5 · 28. okt</small></span><span class="ik d"><svg><use href="#del"/></svg></span></div>
+          </div>
+          <div class="kar" style="display:flex;align-items:center;gap:11px"><span style="font-size:13px;font-weight:500">Fotografije napretka<small style="display:block;font-size:11px;color:var(--tx2)">avgust i novembar</small></span><span class="pil o d novo" style="margin-left:auto">Pre i posle</span></div>
+        </div>
+        <div class="tb"><span><svg><use href="#i-kuca"/></svg>Početna</span><span class="a"><svg><use href="#i-ljudi"/></svg>Vežbači</span><span><i class="c"><svg><use href="#i-puls"/></svg></i></span><span><svg><use href="#i-kal"/></svg>Kalendar</span><span><svg><use href="#i-stub"/></svg>Finansije</span></div>
+      </div>
+      <figcaption><b>2. Profil vežbača.</b> Dugme gore deli bilo šta o tom klijentu, a uz svaki rekord i uz fotografije stoji znak za deljenje.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin:4px 0 12px"><b style="font-size:17px;font-weight:600">Tvoj studio</b><span style="font-size:11.500px;color:var(--tx3)">šabloni i raspored</span></div>
+          <div class="mre">
+            <div class="kar"><span class="ey" style="color:var(--tx2)">Programi</span><b class="fig">6<em>programa</em></b><small>Snaga 8 nedelja</small></div>
+            <div class="kar"><span class="ey" style="color:var(--tx2)">Ishrana</span><b class="fig">4<em>plana</em></b><small>Cut 2200 kcal</small></div>
+            <div class="kar"><span class="ey" style="color:var(--tx2)">Paketi</span><b class="fig">3<em>aktivna</em></b><small>od 1.500 po treningu</small></div>
+            <div class="kar"><span class="ey" style="color:var(--tx2)">Termini</span><b class="fig">15<em>nedeljno</em></b><small>60 mesta · 3 vrste</small></div>
+            <div class="kar novo" style="grid-column:1/-1;min-height:118px;flex-direction:row;align-items:center;justify-content:flex-start;gap:14px"><i class="zn2" style="font-style:normal">novo</i>
+              <div style="display:flex"><div class="min" id="m-a" style="transform:rotate(-7deg)"></div><div class="min" id="m-b" style="margin-left:-16px;position:relative;z-index:2"></div><div class="min" id="m-c" style="margin-left:-16px;transform:rotate(7deg)"></div></div>
+              <div><span class="ey" style="color:var(--tx2)">Objave</span><br><b class="fig" style="font-size:30px;color:var(--v-lt)">4<em style="font:500 12px/1 Poppins;color:var(--tx2);margin-left:5px">spremne</em></b><br><small style="font-size:11px;color:var(--tx3)">Rekord, mesec, termini</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="tb"><span class="a"><svg><use href="#i-kuca"/></svg>Početna</span><span><svg><use href="#i-ljudi"/></svg>Vežbači</span><span><i class="c"><svg><use href="#i-puls"/></svg></i></span><span><svg><use href="#i-kal"/></svg>Kalendar</span><span><svg><use href="#i-stub"/></svg>Finansije</span></div>
+      </div>
+      <figcaption><b>3. Početna, "Tvoj studio".</b> Nova pločica "Objave" pokazuje koliko gotovih slika čeka. Lepeza su prave kartice.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="nz">‹ Početna<span style="margin-left:auto;color:var(--v-lt);font-size:13px">Moj stil</span></div>
+          <span class="ey">Gotove slike iz tvojih podataka</span><div class="h1" style="margin:2px 0 12px">Objave</div>
+          <div class="seg" style="grid-template-columns:1fr 1fr;margin-bottom:10px"><span class="a">Spremno 4</span><span>Podeljeno 12</span></div>
+          <div class="kar" style="padding-top:4px;padding-bottom:4px">
+            <div class="rd"><div class="min" id="m-1"></div><span>Rekord: Jelena<small>Čučanj 85 kg · danas</small></span><span class="pil d">Podeli</span></div>
+            <div class="rd"><div class="min" id="m-2"></div><span>Jelenin oktobar<small>Karusel od 5 slika</small></span><span class="pil d">Podeli</span></div>
+            <div class="rd"><div class="min" id="m-3"></div><span>Slobodni termini<small>23. do 28. nov · 9 mesta</small></span><span class="pil d">Podeli</span></div>
+            <div class="rd"><div class="min" id="m-4"></div><span>Moj oktobar u sali<small>142 treninga</small></span><span class="pil d">Podeli</span></div>
+          </div>
+          <div class="lb" style="margin-top:14px">Napravi sam</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="pil o">Trening nedelje</span><span class="pil o">Pre i posle</span><span class="pil o">Najredovniji</span></div>
+        </div>
+        <div class="tb"><span class="a"><svg><use href="#i-kuca"/></svg>Početna</span><span><svg><use href="#i-ljudi"/></svg>Vežbači</span><span><i class="c"><svg><use href="#i-puls"/></svg></i></span><span><svg><use href="#i-kal"/></svg>Kalendar</span><span><svg><use href="#i-stub"/></svg>Finansije</span></div>
+      </div>
+      <figcaption><b>4. Ekran "Objave".</b> Aplikacija sama predloži šta je vredno objave, trener samo pregleda i podeli. Ovde je i "Moj stil".</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ E. GDE KOD KLIJENTA ============ -->
+<section id="o5">
+  <h2>E. Gde stoji kod klijenta</h2>
+  <p>Na dva mesta gde se rezultat već vidi, plus jedno podešavanje: klijent odlučuje šta trener sme da objavi.</p>
+  <div class="red">
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="h1" style="font-size:26px;margin-top:6px">Trening završen</div>
+          <div style="font-size:12.500px;color:var(--tx2);margin:3px 0 12px">Noge · Sjajan posao</div>
+          <div class="kar" style="margin-bottom:10px;background:rgba(139,61,235,.14)">
+            <span class="ey">Novi lični rekord</span>
+            <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-top:4px"><div><b class="fig" style="font-size:30px">85 kg × 3</b><div style="font-size:11px;color:#3DDC97">+5 kg od prošlog puta</div></div><span class="pil novo"><svg><use href="#del"/></svg>Podeli rekord</span></div>
+          </div>
+          <div class="kar" style="margin-bottom:10px;padding-bottom:6px"><b style="font-size:13.500px;font-weight:600">Puls tokom treninga</b><div class="hr" data-h="74" style="margin:6px -14px 0"></div></div>
+          <div class="dva" style="margin-bottom:12px">
+            <div class="cel"><span class="ey">Puls</span><span class="fig" style="font-size:30px">142<em>prosek</em></span></div>
+            <div class="cel"><span class="ey">Kalorije</span><span class="fig" style="font-size:30px">486<em>kcal</em></span></div>
+          </div>
+          <div style="flex:1"></div>
+          <div class="dug novo" style="background:transparent;border:0;box-shadow:0 0 0 1.5px var(--v-lt),0 0 26px rgba(139,61,235,.75);color:var(--v-lt);height:46px;font-size:14px;display:flex;gap:8px;align-items:center;justify-content:center"><svg style="width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><use href="#del"/></svg>Podeli trening</div>
+          <div class="dug" style="margin-bottom:6px">Vrati se na početnu</div>
+        </div>
+      </div>
+      <figcaption><b>1. Ekran "Trening završen".</b> Dva dugmeta: "Podeli rekord" na kartici rekorda i "Podeli trening" iznad povratka na početnu.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <span class="ey">Statistike</span><div class="h1" style="margin:2px 0 12px">Tvoj napredak</div>
+          <div class="kar" style="margin-bottom:10px;display:flex;justify-content:space-between;align-items:center"><div><span class="ey" style="color:var(--tx2)">Sa trenerom Stefan</span><br><b class="fig" style="font-size:40px;color:var(--v-lt)">48</b> <span style="font-size:12px;color:var(--tx2)">treninga</span></div><div style="text-align:center;width:74px;height:74px;border-radius:50%;border:1.5px solid rgba(255,201,138,.5);display:flex;flex-direction:column;justify-content:center"><b class="fig" style="font-size:24px;color:#FFE1B0">12</b><span style="font-size:8.500px;color:#FFC98A">dana u nizu</span></div></div>
+          <div class="kar novo" style="margin-bottom:10px;display:flex;align-items:center;gap:11px"><i class="zn2" style="font-style:normal">novo</i><div class="min" id="m-5"></div><span style="font-size:13px;font-weight:600">Tvoj oktobar je spreman<small style="display:block;font-size:11px;color:var(--tx2);font-weight:400">13 treninga, 3 rekorda</small></span><span class="pil d" style="margin-left:auto">Podeli</span></div>
+          <div class="kar">
+            <b style="font-size:15px;font-weight:600">Lični rekordi</b>
+            <div class="rd" style="border-top:0"><span>Čučanj<small>85 kg × 3 · 1RM oko 90 kg</small></span><span class="ik d novo"><svg><use href="#del"/></svg></span></div>
+            <div class="rd"><span>Mrtvo dizanje<small>100 kg × 2 · 1RM oko 103 kg</small></span><span class="ik d"><svg><use href="#del"/></svg></span></div>
+            <div class="rd"><span>Potisak sa klupe<small>45 kg × 5 · 1RM oko 51 kg</small></span><span class="ik d"><svg><use href="#del"/></svg></span></div>
+          </div>
+        </div>
+        <div class="tb"><span><svg><use href="#i-kuca"/></svg>Početna</span><span><svg><use href="#i-kal"/></svg>Rezerviši</span><span><i class="c"><svg><use href="#i-teg"/></svg></i></span><span class="a"><svg><use href="#i-graf"/></svg>Napredak</span><span><svg><use href="#i-kart"/></svg>Članarina</span></div>
+      </div>
+      <figcaption><b>2. Jezičak "Napredak".</b> Mesec koji je gotov i znak za deljenje uz svaki lični rekord. Isto važi za pre i posle u delu "Telo".</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tel"><div class="sjaj"></div><div class="sb"><span>9:41</span><i><u></u></i></div>
+        <div class="tu">
+          <div class="nz">‹ Profil</div>
+          <div class="h1" style="font-size:24px;margin-bottom:6px">Deljenje rezultata</div>
+          <div style="font-size:12.500px;color:var(--tx2);line-height:1.5;margin-bottom:12px">Tvoj trener Stefan može da objavi tvoje rekorde i treninge na Instagramu. Ti biraš kako.</div>
+          <div class="kar novo" style="margin-bottom:10px"><i class="zn2" style="font-style:normal">novo</i>
+            <div class="rd"><span>Sa mojim imenom<small>Na slici piše "Jelena"</small></span><i class="rad a d"></i></div>
+            <div class="rd"><span>Bez imena<small>Vide se samo vežba i brojke</small></span><i class="rad d"></i></div>
+            <div class="rd"><span>Ne sme da deli<small>Ništa moje ne izlazi iz aplikacije</small></span><i class="rad d"></i></div>
+          </div>
+          <div class="kar">
+            <div class="rd"><span>Fotografije napretka<small>Trener mora da pita za svaku</small></span><i class="prk ne d"></i></div>
+            <div class="rd"><span>Označi trenera kad ja delim<small>@stefan.trener na mojoj slici</small></span><i class="prk d"></i></div>
+          </div>
+          <div style="font-size:11.500px;color:var(--tx3);line-height:1.5;margin-top:12px">Možeš da promeniš kad god hoćeš. Dok ne izabereš, trener deli samo bez imena.</div>
+        </div>
+      </div>
+      <figcaption><b>3. Profil, "Deljenje rezultata".</b> Klijent bira: sa imenom, bez imena ili nikako. Fotografije idu samo uz posebnu potvrdu.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<script>
+const LB='../motion/zajednicko/logo/asset-6.svg',LT='../motion/zajednicko/logo/asset-2.svg';let br=0;
+function linija(){const n=++br;return `<div class="lin"><svg viewBox="0 0 316 64" preserveAspectRatio="none">
+<defs><linearGradient id="vl${n}" x1="0" x2="1"><stop offset="0" style="stop-color:var(--a1,#8B3DEB)"/><stop offset="1" style="stop-color:var(--a2,#E24CA6)"/></linearGradient>
+<linearGradient id="vp${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--a1,#8B3DEB);stop-opacity:.4"/><stop offset="1" style="stop-color:var(--a1,#8B3DEB);stop-opacity:0"/></linearGradient></defs>
+<path d="M4 54 L66 48 L128 40 L190 33 L252 24 L308 8 L308 64 L4 64Z" fill="url(#vp${n})"/>
+<path d="M4 54 L66 48 L128 40 L190 33 L252 24 L308 8" fill="none" stroke="url(#vl${n})" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g style="fill:var(--ink);stroke:var(--v-lt)" stroke-width="2"><circle cx="4" cy="54" r="3.5"/><circle cx="66" cy="48" r="3.5"/><circle cx="128" cy="40" r="3.5"/><circle cx="190" cy="33" r="3.5"/><circle cx="252" cy="24" r="3.5"/></g>
+<circle cx="308" cy="8" r="6" fill="#fff" style="stroke:var(--a2,#E24CA6)" stroke-width="3"/></svg>
+<div class="ose"><span>avgust <b>70 kg</b></span><span>oktobar <b>85 kg</b></span></div></div>`}
+// Jedna kartica rekorda u razlicitim izgledima.
+function rekord(o){const c=o.centar;return `<div class="k st ${o.cls||''}">${o.foto?`<div class="bg" style="background-image:url(../assets/squat-rack.jpg);background-position:70% 50%"></div>${o.cls=='foto'?'':'<div class="ton"></div>'}<div class="sen"></div>`:`<div class="sjaj"></div>${c?'<div class="sjaj dole"></div>':''}`}
+<div class="u" ${c?'style="align-items:center;text-align:center"':''}>
+<div class="gl" style="align-self:stretch"><span class="ey b">Novi rekord</span><span class="dat">23. okt 2026</span></div>
+<div class="pun"></div>
+<span class="ey">${o.nad||'Čučanj'}</span>
+<div class="broj" style="margin-top:8px"><b ${o.vel?`style="font-size:${o.vel}px"`:''}>85</b><i>kg</i></div>
+${o.rec?`<p class="rec" style="margin-top:12px">${o.rec}</p>`:''}${o.poruka?`<p class="por">“${o.poruka}”</p>`:''}
+${o.linija===false?(c&&!o.dole?'<div class="pun"></div>':'<div style="height:22px"></div>'):linija()}
+<div class="pot" style="align-self:stretch;text-align:left">${o.studio?'<span class="av kv">SF</span>':'<span class="av">SJ</span>'}<span class="ko"><small>${o.studio||'Trener'}</small><b>Stefan Jović</b><i>@stefan.trener</i></span><img class="fl" src="${o.cls=='svetla'?LT:LB}" alt=""></div></div></div>`}
+const V=[
+ [{foto:1,rec:'Jelena diže <b>15 kg više</b> nego u avgustu'},'<b>Ponoć sa fotografijom.</b> Osnovni izgled.'],
+ [{cls:'svetla',rec:'Jelena diže <b>15 kg više</b> nego u avgustu'},'<b>Svetla.</b> Za trenere čiji je profil svetao.'],
+ [{cls:'ugalj',studio:'Studio Forma',rec:'Jelena diže <b>15 kg više</b> nego u avgustu'},'<b>Boja i logo studija.</b> Crna pozadina, trenerova boja i znak.'],
+ [{cls:'foto',foto:1,centar:1,dole:1,linija:false,nad:'Jelena · Čučanj'},'<b>Fotografija preko cele.</b> Raspored u sredini, bez linije.'],
+ [{cls:'topla',rec:'<b>15 kg više</b> za tri meseca',poruka:'Tri meseca rada. Ponosan sam'},'<b>Bez imena klijenta</b>, sa trenerovom porukom i toplom bojom.'],
+ [{centar:1,linija:false,vel:150,nad:'Čučanj · novi rekord'},'<b>Samo brojka.</b> Sve ostalo isključeno.'],
+];
+document.getElementById('var').innerHTML=V.map(v=>`<figure>${rekord(v[0])}<figcaption>${v[1]}</figcaption></figure>`).join('');
+document.querySelectorAll('.pre').forEach(p=>p.innerHTML=rekord(V[+p.dataset.v][0]));
+
+// Grupni trening: traka je kalorije, boja je zona pulsa.
+(function(){const g=[['Marko',612,'#FF453A'],['Ivana',548,'#FF9F0A'],['Luka',530,'#FF9F0A'],['Ana',512,'#FF9F0A'],['Jelena',486,'#FFD60A'],['Nikola',470,'#FFD60A'],['Sara',455,'#FFD60A'],['Petar',407,'#30D158']];
+ document.getElementById('gr').innerHTML=g.map(x=>`<div>${x[0]}<u style="width:${x[1]/612*100}%;background:${x[2]};box-shadow:0 0 10px ${x[2]}66"></u><em>${x[1]}</em></div>`).join('');})();
+document.getElementById('sto').innerHTML='<i></i>'.repeat(100);
+
+// Kriva pulsa (ista kao na kartici treninga).
+document.querySelectorAll('.hr').forEach(el=>{const w=360,h=+el.dataset.h;let s=20261023;const r=()=>(s=(s*16807)%2147483647)/2147483647;const n=72,v=[];
+ for(let i=0;i<n;i++){const t=i/(n-1);let b=t<.09?92+t/.09*36:t>.93?152-(t-.93)/.07*44:132+20*Math.sin(t*Math.PI*11)+12*Math.sin(t*Math.PI*2.4+.6);v.push(b+(r()-.5)*9);}
+ const y=x=>(h-6)-(x-88)/88*(h-14);const p=v.map((x,i)=>(i?'L':'M')+(i/(n-1)*w).toFixed(1)+' '+y(x).toFixed(1)).join(' ');
+ el.innerHTML=`<svg viewBox="0 0 ${w} ${h}" style="display:block;width:100%;height:${h}px"><defs><linearGradient id="zz" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="${h}"><stop offset="0" stop-color="#FF453A"/><stop offset=".3" stop-color="#FF9F0A"/><stop offset=".52" stop-color="#FFD60A"/><stop offset=".76" stop-color="#30D158"/><stop offset="1" stop-color="#0A84FF"/></linearGradient></defs><path d="${p}" fill="none" stroke="url(#zz)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>`;});
+
+// Slicice u telefonima su prave kartice, umanjene.
+const izvor={'m-1':()=>rekord(V[0][0]),'m-a':()=>rekord(V[0][0]),'m-b':'n2','m-c':'n5','m-3':'n2','m-2':'mesec','m-mesec':'mesec','m-5':'mesec','m-4':'krug'};
+const MESEC=`<div class="k po"><div class="bg" style="background-image:url(../assets/gym-dumbbells.jpg);background-position:64% 30%"></div><div class="ton"></div><div class="sen"></div><div class="u"><div class="pun"></div><h3 class="nas" style="font-size:44px">Jelenin<br>oktobar</h3></div></div>`;
+const KRUG=`<div class="k st"><div class="sjaj"></div><div class="u" style="align-items:center;justify-content:center"><div class="broj"><b style="font-size:120px">142</b></div></div></div>`;
+for(const id in izvor){const e=document.getElementById(id);if(!e)continue;const s=izvor[id];
+ if(typeof s=='function')e.innerHTML=s();else if(s=='mesec')e.innerHTML=MESEC;else if(s=='krug')e.innerHTML=KRUG;
+ else{const c=document.getElementById(s).cloneNode(true);c.removeAttribute('id');e.appendChild(c);}}
+
+// Snimanje: #n1 samo ta kartica u 1080 px, #o1 samo ta celina.
+(function(){const h=location.hash.slice(1);if(!h)return;const e=document.getElementById(h);if(!e)return;
+ const svg=document.querySelector('body>svg');document.body.innerHTML='';document.body.appendChild(svg);document.body.appendChild(e);
+ document.body.className=h[0]=='o'?'celina':'jedna';})();
+</script>
+</body>
+</html>

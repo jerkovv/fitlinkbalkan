@@ -1,0 +1,22 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+</head><body><script>
+const r = R.platno({ sjaj: [[820, 900, 1200], [60, 0, 600, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:190px;width:560px">
+    <div class="nad">Trening uživo</div>
+    <div class="nas" style="margin-top:22px;font-size:88px">Vidiš ko<br>trenira<br><em>dok trenira</em></div>
+    <div class="pod" style="margin-top:30px;width:430px">Puls, kalorije i zona svakog vežbača, na jednom ekranu.</div>
+  </div>
+  <div class="aps" style="left:560px;top:250px">${R.telefon('t-uzivo-spisak', 560)}</div>
+  <div class="aps" style="left:420px;top:900px">${R.sat('sat-t-p-uzivo', 230)}</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

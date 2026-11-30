@@ -1,0 +1,321 @@
+{
+ "naziv": "Uređaji",
+ "uloga": "Puls",
+ "uloga_klasa": "n",
+ "podela": {
+  "nadnaslov": "Četvrti deo",
+  "naslov": "Puls sa trake\n*ili sata*",
+  "uvod": "Trening radi i bez ikakvog uređaja. Kad klijent nosi traku ili sat, trener vidi puls uživo.",
+  "teme": [
+   "Bluetooth traka za puls",
+   "Huawei sat",
+   "Garmin sat",
+   "Apple Health i Health Connect",
+   "Pomoć kad neće da se poveže"
+  ],
+  "ekrani": [
+   {
+    "slika": "65-v-huawei.webp",
+    "w": 340,
+    "poz": "left:0;top:128px;z-index:1;"
+   },
+   {
+    "slika": "66-v-garmin.webp",
+    "w": 340,
+    "poz": "left:486px;top:128px;z-index:1;"
+   },
+   {
+    "slika": "64-v-senzor.webp",
+    "w": 400,
+    "poz": "left:213px;top:60px;z-index:2;"
+   }
+  ],
+  "beleske": "Četvrti deo su uređaji. Traka za puls i sportski satovi se povezuju i na iPhone i na Android."
+ },
+ "slajdovi": [
+  {
+   "broj": 63,
+   "id": "u-povezani",
+   "raspored": "poredjenje",
+   "oznaka": "Povezani uređaji",
+   "naslov": "Sve što meri puls, *na jednom ekranu*",
+   "uvod": "Trening radi i bez uređaja. Traka za puls i sportski satovi se povezuju i na iPhone-u i na Androidu.",
+   "uz": {
+    "naslov": "Podržano",
+    "stavke": [
+     "Bluetooth trake za grudi",
+     "Huawei",
+     "Garmin",
+     "Apple Watch",
+     "Narukvica HSK",
+     "Stižu i novi modeli"
+    ]
+   },
+   "paneli": [
+    {
+     "naslov": "iPhone",
+     "tekst": "Traka za puls, Huawei i Garmin, a uz njih i Apple Watch, koji radi samo sa iPhone-om.",
+     "ekrani": [
+      {
+       "slika": "63-v-povezani-iphone.webp"
+      }
+     ]
+    },
+    {
+     "naslov": "Android",
+     "tekst": "Traka za puls, Huawei i Garmin, uz Health Connect i podešavanje za rad u pozadini.",
+     "ekrani": [
+      {
+       "slika": "63-a-povezani.webp"
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "4.1": {
+     "Povezani uređaji": "Povezani uređaji",
+     "Apple Watch": "Apple Watch"
+    }
+   },
+   "beleske": "Uređaj nije obavezan, trening radi i bez njega. Ali ako klijent nosi traku ili sat, trener vidi njegov puls uživo. Traka i sportski satovi rade i na iPhone-u i na Androidu. Apple Watch ima punu aplikaciju i radi samo uz iPhone. Spisak podržanih satova se širi."
+  },
+  {
+   "broj": 64,
+   "id": "u-senzor",
+   "raspored": "cetiri",
+   "oznaka": "Traka i narukvica",
+   "naslov": "Poveže se jednom, *posle radi sama*",
+   "tacke": [
+    {
+     "naslov": "Telefon sam pronađe uređaje",
+     "tekst": "Prikaže one u blizini sa jačinom signala, po želji samo one koji šalju puls."
+    },
+    {
+     "naslov": "Pamti tvoj uređaj",
+     "tekst": "Sledeći put se poveže sam. Možeš i da ga zaboraviš."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Stanje baterije",
+     "Upozori ako se uređaj ne javi",
+     "Narukvica HSK, meri na komandu"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "64-v-senzor.webp",
+     "natpis": "Pre traženja"
+    },
+    {
+     "slika": "64-a-trazi.webp",
+     "natpis": "Nađeni uređaji"
+    },
+    {
+     "slika": "64-a-senzor.webp",
+     "natpis": "Šalje puls"
+    },
+    {
+     "slika": "64-v-kartica-uredjaja.webp",
+     "natpis": "Na treningu"
+    }
+   ],
+   "pokriva": {
+    "4.1": {
+     "Senzor pulsa": "Senzor pulsa",
+     "Traži uređaje": "Telefon sam pronađe",
+     "Prikaži samo uređaje sa pulsom": "samo one koji šalju puls",
+     "Zapamćen uređaj i Zaboravi": "Pamti tvoj uređaj",
+     "Baterija uređaja": "Stanje baterije",
+     "Ne javljaju se svi": "ne javi",
+     "Narukvica koja meri na komandu (HSK)": "Narukvica HSK"
+    }
+   },
+   "beleske": "Klijent stavi traku oko grudi, telefon je pronađe i poveže. Sledeći put se poveže sam. Pre treninga aplikacija kaže ako se neki sačuvani uređaj ne javlja, a tokom treninga pokazuje stanje baterije. Radi i jeftina narukvica HSK, jer je aplikacija sama pita za merenje pulsa."
+  },
+  {
+   "broj": 65,
+   "id": "u-huawei",
+   "raspored": "fokus",
+   "oznaka": "Huawei sat",
+   "naslov": "Huawei sat *šalje puls treneru*",
+   "uvod": "Podržani su Huawei Watch GT, Watch Fit i slični modeli.",
+   "levo": [
+    {
+     "naslov": "Uputstvo u aplikaciji",
+     "tekst": "Tri kratka koraka, sa tačnim nazivima iz menija sata."
+    },
+    {
+     "naslov": "iPhone i Android",
+     "tekst": "Huawei sat se povezuje na oba telefona."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Jedna opcija na satu",
+     "tekst": "U podešavanjima sata uključi HR Data Broadcasts, odnosno emitovanje pulsa."
+    },
+    {
+     "naslov": "Kako znaš da li radi",
+     "tekst": "Ako te opcije nema u meniju, taj model nije podržan."
+    },
+    {
+     "naslov": "Stižu i novi modeli",
+     "tekst": "Spisak podržanih satova se širi."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "65-v-huawei.webp",
+     "natpis": "Uputstvo za Huawei sat"
+    }
+   ],
+   "pokriva": {
+    "4.1": {
+     "Huawei sat": "Huawei Watch GT"
+    }
+   },
+   "beleske": "Mnogo ljudi već nosi Huawei sat i ne treba im nova oprema. Na satu uključe jednu opciju, emitovanje pulsa, i telefon ga pronađe kao traku. Aplikacija pokazuje tačan put kroz meni. Ako model nema tu opciju, aplikacija to kaže unapred. Radimo na podršci za još modela."
+  },
+  {
+   "broj": 66,
+   "id": "u-garmin",
+   "raspored": "spisak",
+   "kolone": 2,
+   "oznaka": "Garmin sat",
+   "naslov": "Garmin sat, *sa putem za svaki model*",
+   "uvod": "Opcija Broadcast Heart Rate šalje puls, a aplikacija pokazuje gde je u meniju baš tog sata.",
+   "stavke": [
+    {
+     "slovo": "1",
+     "boja": "#C4A2FF",
+     "naslov": "Venu 4, Vivoactive 6, Fenix 8, Fenix E",
+     "tekst": "I Forerunner 165, 255, 265, 570, 955, 965, 970. Put: Podešavanja > Health & Wellness > Wrist Heart Rate > Broadcast Heart Rate."
+    },
+    {
+     "slovo": "2",
+     "boja": "#FF86CC",
+     "naslov": "Venu 3, Vivoactive 5",
+     "tekst": "Put: Podešavanja > Watch Sensors > Wrist Heart Rate > Broadcast Heart Rate."
+    },
+    {
+     "slovo": "3",
+     "boja": "#5AA9FF",
+     "naslov": "Fenix 7 i stariji, Epix, Enduro, Tactix",
+     "tekst": "I Instinct 2 i 3, Instinct Crossover. Put: drži MENU > Sensors & Accessories > Wrist Heart Rate > Broadcast Heart Rate."
+    },
+    {
+     "slovo": "4",
+     "boja": "#5FD49A",
+     "naslov": "Venu 2, Venu Sq, Vivoactive 4 i stariji",
+     "tekst": "Put: Podešavanja (zupčanik) > Wrist Heart Rate > Broadcast."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Radi i na iPhone-u i na Androidu",
+     "Stižu i novi modeli"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "66-v-garmin.webp",
+     "natpis": "Gde je na tvom modelu"
+    }
+   ],
+   "pokriva": {
+    "4.1": {
+     "Garmin sat": "Broadcast Heart Rate",
+     "Uputstvo: Garmin, Venu 4, Vivoactive 6, Forerunner 165, 255, 265, 570, 955, 965, 970, Fenix 8, Fenix E": "Forerunner 165, 255, 265, 570, 955, 965, 970",
+     "Uputstvo: Garmin, Venu 3, Vivoactive 5": "Venu 3, Vivoactive 5",
+     "Uputstvo: Garmin, Fenix 7 i stariji, Epix, Enduro, Tactix, Instinct 2 i 3, Instinct Crossover": "Fenix 7 i stariji",
+     "Uputstvo: Garmin, Venu 2, Venu Sq, Vivoactive 4 i stariji": "Venu 2, Venu Sq, Vivoactive 4"
+    }
+   },
+   "beleske": "Garmin menije drugačije raspoređuje od modela do modela. Zato aplikacija za svaku grupu satova pokazuje tačan put do opcije koja šalje puls. Klijent nađe svoj model, uključi opciju i sat radi kao traka za puls."
+  },
+  {
+   "broj": 67,
+   "id": "u-zdravlje",
+   "raspored": "dva",
+   "oznaka": "Zdravlje",
+   "naslov": "Apple Health i Health Connect, *bez prepisivanja*",
+   "tacke": [
+    {
+     "naslov": "Na iPhone-u: Apple Health",
+     "tekst": "Uz dozvolu čita puls, kalorije, korake, distancu i puls u mirovanju."
+    },
+    {
+     "naslov": "Na Androidu: Health Connect",
+     "tekst": "Isti podaci preko Google Health Connect-a."
+    },
+    {
+     "naslov": "Trener ne vidi sve",
+     "tekst": "Samo ono što je važno za trening, bez privatnih podataka."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "63-v-povezani-iphone.webp",
+     "natpis": "iPhone: red Zdravlje"
+    },
+    {
+     "slika": "54-a-zdravstveni.webp",
+     "natpis": "Android: podaci sa sata"
+    }
+   ],
+   "pokriva": {
+    "4.1": {
+     "Zdravlje (Apple Health)": "Apple Health",
+     "Zdravlje (Health Connect)": "Health Connect"
+    }
+   },
+   "beleske": "Telefon već skuplja podatke o zdravlju. Uz dozvolu korisnika, FitLink ih čita iz Apple Health-a na iPhone-u, odnosno iz Health Connect-a na Androidu, pa niko ne mora ništa da prepisuje. Trener vidi samo ono što je važno za trening."
+  },
+  {
+   "broj": 68,
+   "id": "u-pomoc",
+   "raspored": "tri",
+   "oznaka": "Pomoć",
+   "naslov": "Uređaj neće da se poveže? *Aplikacija pokaže zašto*",
+   "tacke": [
+    {
+     "naslov": "Snimi šta uređaj šalje",
+     "tekst": "Za sat ili narukvicu koji se ne povezuju, aplikacija proveri da li daju puls i na koji način."
+    },
+    {
+     "naslov": "Izveštaj za podršku",
+     "tekst": "Rezultat se kopira ili pošalje jednim dodirom."
+    },
+    {
+     "naslov": "Rad u pozadini na Androidu",
+     "tekst": "Uputstvo po proizvođaču telefona, da puls ne stane dok je telefon zaključan."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "68-v-dijagnostika.webp",
+     "natpis": "Dijagnostika"
+    },
+    {
+     "slika": "68-a-izvestaj.webp",
+     "natpis": "Izveštaj"
+    },
+    {
+     "slika": "68-a-rad-u-pozadini.webp",
+     "natpis": "Rad u pozadini"
+    }
+   ],
+   "pokriva": {
+    "4.1": {
+     "Rad u pozadini": "Rad u pozadini",
+     "Dijagnostika: Šta uređaj šalje": "Snimi šta uređaj šalje",
+     "Dijagnostika: izveštaj": "Izveštaj za podršku"
+    }
+   },
+   "beleske": "Uređaja ima mnogo i neki neće odmah da rade. Zato aplikacija ima svoju dijagnostiku: snimi šta sat ili narukvica šalje i napravi izveštaj koji klijent pošalje podršci. Na Androidu postoji i uputstvo po proizvođaču telefona, da sistem ne ugasi puls dok je telefon zaključan."
+  }
+ ]
+}

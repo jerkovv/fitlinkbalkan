@@ -1,0 +1,28 @@
+<!doctype html><html lang="sr" class="story"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 06 story: samo tipografija. Citat drzi skoro ceo srednji deo; otvoreni navodnik visi levo od stupca.
+   Izgovor je u boji, obecanje "javljam se sutra" je sivo jer od njega trener nema nista. */
+.citat{font-weight:600;font-size:176px;line-height:1.07;letter-spacing:-.04em;color:#F6F3FB;white-space:nowrap}
+.citat .nav{position:absolute;right:100%;top:0;color:#C4A2FF;padding-right:.04em}
+.citat .hl{background:linear-gradient(120deg,#D9C2FF 0%,#B57BFF 45%,#8C7DFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  padding:.12em .06em .24em .04em;margin:-.12em -.06em -.24em -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.citat .tiho{color:#8A83A0}
+</style>
+</head><body><script>
+// Jedan izvor svetla dole desno, u pojasu koji pokriva Meta; tekst ostaje na mraku.
+const r = R.platno({ sjaj: [[1200, 1700, 1250, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps nad" style="left:72px;top:360px">Sat pred trening</div>
+  <div class="aps citat" style="left:150px;top:406px"><span class="nav">“</span><span class="hl">Ne mogu<br>večeras,</span><br><span class="tiho">javljam se<br>sutra”</span></div>
+  <div class="aps pod" style="left:72px;top:1200px;width:936px;font-size:50px;line-height:1.3">Kasno otkazivanje<br><b>se računa kao trening</b>,<br>a rok određuješ ti</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

@@ -1,0 +1,1885 @@
+{
+ "naziv": "Trener",
+ "uloga": "Za trenera",
+ "podela": {
+  "nadnaslov": "Prvi deo",
+  "naslov": "Šta dobija\n*trener*",
+  "uvod": "Sve što trener danas vodi u svesci, Viberu i Excelu, ovde je na jednom mestu.",
+  "teme": [
+   "Početna",
+   "Klijenti i pozivnice",
+   "Profil klijenta",
+   "Praćenje uživo",
+   "Programi treninga",
+   "Biblioteka vežbi",
+   "Planovi ishrane",
+   "Kalendar i termini",
+   "Finansije i naplata",
+   "Poruke",
+   "Objave za Instagram",
+   "Profil i javna stranica"
+  ],
+  "ekrani": [
+   {
+    "slika": "22-t-kalendar.webp",
+    "w": 340,
+    "poz": "left:0;top:128px;z-index:1;",
+    "alt": "Kalendar trenera"
+   },
+   {
+    "slika": "10-t-uzivo.webp",
+    "w": 340,
+    "poz": "left:486px;top:128px;z-index:1;",
+    "alt": "Ko trenira uživo"
+   },
+   {
+    "slika": "04-t-pocetna.webp",
+    "w": 400,
+    "poz": "left:213px;top:60px;z-index:2;",
+    "alt": "Početna trenera"
+   }
+  ],
+  "beleske": "Prvi i najveći deo je ono što dobija trener, jer on i plaća aplikaciju. Idemo redom, kako mu izgleda radni dan: početna, klijenti, praćenje uživo, programi, ishrana, kalendar, novac, poruke i objave."
+ },
+ "slajdovi": [
+  {
+   "broj": 4,
+   "id": "t-pocetna",
+   "raspored": "tri",
+   "oznaka": "Početna",
+   "naslov": "Otvoriš aplikaciju i odmah znaš *šta te čeka*",
+   "tacke": [
+    {
+     "naslov": "Uplate na čekanju",
+     "tekst": "Kartica se pojavi samo kad neko čeka da mu potvrdiš uplatu."
+    },
+    {
+     "naslov": "Ko trenira uživo",
+     "tekst": "Klijenti koji upravo vežbaju, sa pulsom i serijom."
+    },
+    {
+     "naslov": "Današnji termini",
+     "tekst": "Ceo dan po satnici, sa imenima klijenata."
+    },
+    {
+     "naslov": "Složi je po svom",
+     "tekst": "Prevuci delove kojim redom želiš, a višak sakrij jednim dodirom."
+    }
+   ],
+   "uz": {
+    "naslov": "Još na početnoj",
+    "stavke": [
+     "Aktivni klijenti",
+     "Članarina ističe za 14 dana",
+     "Programi",
+     "Ishrana i paketi",
+     "Termini",
+     "Objave",
+     "Biblioteka vežbi",
+     "Vrati kako je bilo",
+     "Savet: složi početnu po svom"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "04-t-pocetna.webp",
+     "natpis": "Početna"
+    },
+    {
+     "slika": "04-t-studio.webp",
+     "natpis": "Tvoj studio"
+    },
+    {
+     "slika": "04-t-uredi-pocetnu.webp",
+     "natpis": "Uredi početnu"
+    }
+   ],
+   "pokriva": {
+    "1.1": {
+     "Početna": "Početna",
+     "Aktivnih i ≤ 14 dana": "Članarina ističe za 14 dana",
+     "Uplate na čekanju": "Uplate na čekanju",
+     "Ko trenira uživo": "Ko trenira uživo",
+     "Danas": "Današnji termini",
+     "Tvoj studio: Programi": "Programi",
+     "Tvoj studio: Ishrana i paketi": "Ishrana i paketi",
+     "Tvoj studio: Termini": "Termini",
+     "Tvoj studio: Objave": "Objave",
+     "Tvoj studio: Biblioteka vežbi": "Biblioteka vežbi",
+     "Uredi početnu": "Uredi početnu",
+     "Sakrij sa početne": "višak sakrij",
+     "Vrati kako je bilo": "Vrati kako je bilo",
+     "Novo: složi početnu po svom": "složi početnu po svom"
+    }
+   },
+   "beleske": "Ovo je prvi ekran koji trener vidi. Na vrhu je ono što čeka njegovu odluku, recimo uplata koju treba da potvrdi. Ispod su klijenti koji upravo treniraju i današnji termini. Niže su prečice do programa, ishrane, paketa, termina i objava. Trener sam bira koje delove vidi i kojim redom, a uvek može da vrati početni raspored."
+  },
+  {
+   "broj": 5,
+   "id": "t-klijenti",
+   "raspored": "dva",
+   "oznaka": "Klijenti",
+   "naslov": "Svi klijenti na jednom spisku, i *ko je prestao da dolazi*",
+   "tacke": [
+    {
+     "naslov": "Odmah vidiš ko je redovan",
+     "tekst": "Krug deli klijente na one koji su trenirali u poslednjih 14 dana, one koji su usporili (15 do 45 dana) i one koji su skoro nestali (45+ dana)."
+    },
+    {
+     "naslov": "Javi im se pre nego što odu",
+     "tekst": "Poseban spisak onih koji ne dolaze, podeljen na Usporili i Nestali. Izaberi jednog ili sve odjednom."
+    },
+    {
+     "naslov": "Poruka sa imenom",
+     "tekst": "Svako je dobija u svom četu, naslovljenu svojim imenom."
+    }
+   ],
+   "uz": {
+    "naslov": "Pretraga i filteri",
+    "stavke": [
+     "Pretraži ime",
+     "Svi",
+     "Aktivni",
+     "Uskoro ističu",
+     "Istekli",
+     "Izaberi sve",
+     "Poništi"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "05-t-redovnost.webp",
+     "natpis": "Spisak i redovnost"
+    },
+    {
+     "slika": "05-t-javi-se.webp",
+     "natpis": "Javi se vežbačima"
+    }
+   ],
+   "pokriva": {
+    "1.2": {
+     "Vežbači": "Vežbači",
+     "Pretraži ime": "Pretraži ime",
+     "Filter: Svi": "Svi 6",
+     "Filter: Aktivni": "Aktivni 3",
+     "Filter: Uskoro": "Uskoro 1",
+     "Filter: Istekli": "Istekli 2",
+     "Redovnost: do 14 dana": "poslednjih 14 dana",
+     "Redovnost: 15-45 dana": "15 do 45 dana",
+     "Redovnost: 45+ dana": "45+ dana",
+     "Javi se vežbačima": "Javi se vežbačima",
+     "Javi se: Usporili i Nestali": "Usporili i Nestali",
+     "Javi se: Izaberi sve i Poništi": "Izaberi sve",
+     "Javi se: poruka sa imenom": "Poruka sa imenom"
+    }
+   },
+   "beleske": "Najskuplji klijent je onaj koji tiho prestane da dolazi. Zato spisak pokazuje ko je redovan, ko je usporio i ko je skoro nestao. Na jedan dodir trener otvara spisak tih ljudi, označi kome piše i pošalje poruku. Svako je dobija u svom četu, sa svojim imenom."
+  },
+  {
+   "broj": 6,
+   "id": "t-pozivanje",
+   "raspored": "poredjenje",
+   "oznaka": "Pozivanje",
+   "naslov": "Novog klijenta pozoveš *imenom i mejlom*",
+   "uvod": "Klijent dobija mejl sa kodom i time se povezuje sa tobom u aplikaciji.",
+   "pokriva": {
+    "1.2": {
+     "Pozovi novog vežbača": "Pozovi novog vežbača",
+     "Primer mejla": "primer mejla",
+     "Poslate pozivnice": "Poslate pozivnice",
+     "Pošalji ponovo": "Pošalji ponovo",
+     "Obriši pozivnicu": "obrišeš pozivnicu"
+    }
+   },
+   "beleske": "Dovesti klijenta u aplikaciju je pitanje jednog minuta. Trener upiše ime i mejl, a klijent dobije pozivnicu sa kodom. Pre slanja trener vidi kako će mejl izgledati. Na spisku poslatih vidi ko još nije prihvatio, može da pošalje ponovo ili da pozivnicu obriše.",
+   "paneli": [
+    {
+     "naslov": "Pozoveš klijenta",
+     "tacke": [
+      {
+       "naslov": "Upišeš ime i mejl",
+       "tekst": "FitLink šalje pozivnicu sa šestocifrenim kodom."
+      },
+      {
+       "naslov": "Vidiš primer mejla",
+       "tekst": "Pre slanja znaš tačno šta će klijent dobiti."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "06-t-pozovi.webp",
+       "natpis": "Pozovi novog vežbača"
+      }
+     ]
+    },
+    {
+     "naslov": "Pratiš ko se javio",
+     "tacke": [
+      {
+       "naslov": "Pratiš poslate pozivnice",
+       "tekst": "Za svaku piše da li čeka ili je istekla."
+      },
+      {
+       "naslov": "Pošalji ponovo ili obriši",
+       "tekst": "Kad obrišeš pozivnicu, njen kod više ne radi."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "06-t-poslate-meni.webp",
+       "natpis": "Poslate pozivnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "broj": 7,
+   "id": "t-profil-ko",
+   "raspored": "cetiri",
+   "oznaka": "Profil klijenta",
+   "naslov": "Sve o jednom klijentu, *na jednom ekranu*",
+   "tacke": [
+    {
+     "naslov": "Beleška pre prve serije",
+     "tekst": "Povrede i dogovori su ti stalno pred očima."
+    },
+    {
+     "naslov": "Statistika na dlanu",
+     "tekst": "Ukupno treninga, ovog meseca, rekordi i podignuta težina."
+    }
+   ],
+   "uz": {
+    "naslov": "Još na profilu",
+    "stavke": [
+     "Trenira sada",
+     "Uredi podatke",
+     "Najveća težina za jedno ponavljanje",
+     "Upisana ishrana za 30 dana",
+     "Poslednji treninzi",
+     "Svi treninzi",
+     "Detalj treninga",
+     "Ukloni vežbača"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "07-t-profil-vrh.webp",
+     "natpis": "Profil"
+    },
+    {
+     "slika": "07-t-kontakt.webp",
+     "natpis": "Članarina i kontakt"
+    },
+    {
+     "slika": "07-t-beleska.webp",
+     "natpis": "Podaci i beleška"
+    },
+    {
+     "slika": "07-t-statistika.webp",
+     "natpis": "Statistika"
+    }
+   ],
+   "pokriva": {
+    "1.3": {
+     "Profil vežbača": "Profil vežbača",
+     "Trenira sada": "Trenira sada",
+     "Kontakt": "kontakt",
+     "Uredi podatke vežbača": "Uredi podatke",
+     "Beleška": "Beleška",
+     "Statistika": "Statistika",
+     "Najjači 1RM": "Najveća težina za jedno ponavljanje",
+     "Dana ishrane /30": "Upisana ishrana za 30 dana",
+     "Poslednji treninzi": "Poslednji treninzi",
+     "Svi treninzi (Istorija)": "Svi treninzi",
+     "Detalj treninga": "Detalj treninga",
+     "Ukloni vežbača": "Ukloni vežbača"
+    }
+   },
+   "beleske": "Kad trener otvori klijenta, na jednom ekranu ima sve: cilj, telo, program, ishranu, članarinu i kontakt. Ako klijent baš tada trenira, to piše na vrhu. Beleška je mesto za povrede i dogovore, da ih trener zna pre prve serije. Statistika pokazuje koliko je klijent trenirao, rekorde, ukupno podignutu težinu i procenu najveće težine koju može da podigne jednom."
+  },
+  {
+   "broj": 8,
+   "id": "t-profil-plan",
+   "raspored": "red",
+   "oznaka": "Profil klijenta",
+   "naslov": "Program, ishrana i članarina, *sve se daje odavde*",
+   "uvod": "Započet plan ostaje sačuvan, a klijent ga vidi tek kad ga pošalješ.",
+   "uz": {
+    "naslov": "Na istom mestu",
+    "stavke": [
+     "Nastavi započet plan",
+     "Odbaci započet plan",
+     "Ukloni plan ishrane",
+     "Bonus treninzi"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "08-t-dodeli-program.webp",
+     "natpis": "Gotov program ili od nule"
+    },
+    {
+     "slika": "08-t-iz-sablona.webp",
+     "natpis": "Izaberi iz svojih programa"
+    },
+    {
+     "slika": "08-t-dodeli-ishranu.webp",
+     "natpis": "Plan ishrane"
+    },
+    {
+     "slika": "08-t-clanarina-meni.webp",
+     "natpis": "Članarina i bonus treninzi"
+    }
+   ],
+   "pokriva": {
+    "1.3": {
+     "Dodeli program: Iz šablona": "Izaberi iz svojih programa",
+     "Dodeli program: Napravi od nule": "Gotov program ili od nule",
+     "Nastavi započet plan": "Nastavi započet plan",
+     "Odbaci započet plan": "Odbaci započet plan",
+     "Dodeli plan ishrane": "Plan ishrane",
+     "Ukloni plan ishrane": "Ukloni plan ishrane",
+     "Članarina na profilu": "Članarina i bonus",
+     "Bonus treninzi": "Bonus treninzi"
+    }
+   },
+   "beleske": "Sa profila trener daje klijentu program: neki od svojih gotovih ili pravi nov, samo za tog klijenta. Isto važi za plan ishrane. Ako nije završio, plan ostaje sačuvan i klijent ga ne vidi dok ga trener ne pošalje. Tu je i članarina: koliko je treninga potrošeno, do kada važi i da li je plaćena. Trener može da doda i bonus treninge, bez promene datuma."
+  },
+  {
+   "broj": 9,
+   "id": "t-profil-napredak",
+   "raspored": "scena",
+   "obrnuto": true,
+   "oznaka": "Profil klijenta",
+   "naslov": "Napredak klijenta, *u brojkama*",
+   "tacke": [
+    {
+     "naslov": "Merenja",
+     "tekst": "Težina, obimi i procenat masti, sa promenom između dva datuma."
+    },
+    {
+     "naslov": "Zdravlje",
+     "tekst": "Puls u mirovanju, koraci, san i kalorije sa klijentovog sata ili telefona."
+    },
+    {
+     "naslov": "Upiši trening",
+     "tekst": "Ako je klijent vežbao bez telefona, trener sam upiše šta je urađeno."
+    },
+    {
+     "naslov": "Fotografije napretka",
+     "tekst": "Slike pre i posle, kad ih klijent sam podeli sa trenerom."
+    }
+   ],
+   "uz": {
+    "naslov": "Jednim dodirom",
+    "stavke": [
+     "Podeli mesec: gotova slika za Instagram"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "09-t-merenja.webp",
+     "natpis": "Merenja",
+     "w": 370,
+     "poz": "left:0;top:14px;z-index:1;"
+    },
+    {
+     "slika": "09-t-upisi-trening.webp",
+     "natpis": "Upiši trening",
+     "w": 370,
+     "poz": "left:290px;top:92px;z-index:2;"
+    },
+    {
+     "vrsta": "isecak",
+     "slika": "09-t-zdravlje-kartice.webp",
+     "w": 420,
+     "natpis": "Zdravlje",
+     "poz": "left:700px;top:66px;"
+    },
+    {
+     "vrsta": "isecak",
+     "slika": "09-t-napredak-meni.webp",
+     "w": 420,
+     "natpis": "Sve na profilu klijenta",
+     "alt": "Profil klijenta: treninzi, merenja, zdravlje i fotografije",
+     "poz": "left:700px;top:330px;"
+    }
+   ],
+   "pokriva": {
+    "1.3": {
+     "Merenja vežbača": "Merenja",
+     "Zdravlje vežbača": "Zdravlje",
+     "Fotografije napretka": "Fotografije napretka",
+     "Upiši trening": "Upiši trening",
+     "Podeli mesec": "Podeli mesec"
+    }
+   },
+   "beleske": "Ovde trener vidi da li rad daje rezultat. Merenja pokazuju šta se promenilo između dva datuma, zeleno je pomak ka cilju. Sa klijentovog sata ili telefona stižu puls u mirovanju, koraci, san i kalorije. Ako je neko vežbao bez telefona, trener sam upiše trening. Fotografije napretka vidi samo kad ih klijent podeli."
+  },
+  {
+   "broj": 10,
+   "id": "t-uzivo",
+   "raspored": "tri",
+   "istaknut": true,
+   "oznaka": "Uživo",
+   "naslov": "Vidiš svakog klijenta *dok trenira*",
+   "tacke": [
+    {
+     "naslov": "Ko vežba, a ko odmara",
+     "tekst": "Svi koji upravo treniraju, sa pulsom i kalorijama u poravnatim kolonama."
+    },
+    {
+     "naslov": "Koliko se napreže",
+     "tekst": "Puls i zona u boji. Zona 1 je lagano, zona 5 je najjači napor."
+    },
+    {
+     "naslov": "Šta radi u ovom trenutku",
+     "tekst": "Velika oznaka: trenira sad, na odmoru ili završio, sa vremenom odmora."
+    }
+   ],
+   "uz": {
+    "naslov": "Još uživo",
+    "stavke": [
+     "Brojač: trening upaljen duže od 2 sata",
+     "Sat ili traka i stanje baterije",
+     "Puls za 10 minuta",
+     "Prošli put i rekord"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "10-t-uzivo.webp",
+     "natpis": "Ko trenira sada"
+    },
+    {
+     "slika": "10-t-detalj.webp",
+     "natpis": "Jedan klijent izbliza"
+    },
+    {
+     "slika": "10-t-odmor-puls.webp",
+     "natpis": "Klijent na odmoru"
+    }
+   ],
+   "pokriva": {
+    "1.4": {
+     "Trenira uživo": "TRENIRA UŽIVO",
+     "Brojači: vežba, odmor, upaljen dugo": "trening upaljen duže",
+     "Puls i kalorije u spisku": "sa pulsom i kalorijama",
+     "Detalj uživo": "Jedan klijent izbliza",
+     "Stanje: TRENIRA SAD, NA ODMORU, ZAVRŠIO": "trenira sad, na odmoru ili završio",
+     "Puls i zona": "Puls i zona",
+     "Izvor pulsa i baterija": "Sat ili traka i stanje baterije",
+     "Puls, poslednjih 10 min": "Puls za 10 minuta",
+     "Tajmer odmora": "vremenom odmora",
+     "Prošli put i rekord": "Prošli put i rekord"
+    }
+   },
+   "beleske": "Ovo je ono po čemu se FitLink najviše razlikuje. Dok klijent trenira, trener na svom telefonu vidi njegov puls, kalorije i koliko se napreže. Boja i broj zone govore koliki je napor, od laganog do najjačeg. Za svakog klijenta vidi trenutnu vežbu, seriju, koliko je digao prošli put i koliko mu je odmora ostalo. Puls stiže sa trake za puls ili sata."
+  },
+  {
+   "broj": 11,
+   "id": "t-uzivo-serije",
+   "raspored": "cetiri",
+   "oznaka": "Uživo",
+   "naslov": "Upisuješ serije *dok klijent vežba*",
+   "tacke": [
+    {
+     "naslov": "Ispravi broj na licu mesta",
+     "tekst": "Kilaža i ponavljanja, velikim tasterima."
+    },
+    {
+     "naslov": "Izmena važi samo za danas",
+     "tekst": "Originalni program ostaje netaknut."
+    }
+   ],
+   "uz": {
+    "naslov": "Za svaku seriju",
+    "stavke": [
+     "Cilj serije",
+     "Dodaj seriju",
+     "Ukloni seriju",
+     "Vrsta serije",
+     "Bučice: kg po ruci",
+     "Dužina pauze",
+     "Označi celu vežbu kao urađenu"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "11-t-ispravka.webp",
+     "natpis": "Kilaža i ponavljanja"
+    },
+    {
+     "slika": "11-t-tip-serije.webp",
+     "natpis": "Vrsta serije"
+    },
+    {
+     "slika": "11-t-2x-kg.webp",
+     "natpis": "Bučice: 2× po ruci"
+    },
+    {
+     "slika": "11-t-pauza.webp",
+     "natpis": "Pauza do sledeće serije"
+    }
+   ],
+   "pokriva": {
+    "1.4": {
+     "Ispravka serije": "Ispravi broj",
+     "Cilj serije": "Cilj serije",
+     "Dodaj seriju i Ukloni seriju": "Ukloni seriju",
+     "Tip serije uživo": "Vrsta serije",
+     "2× Kg uživo": "kg po ruci",
+     "Pauza uživo": "Dužina pauze",
+     "Označi celu vežbu kao urađenu": "Označi celu vežbu kao urađenu",
+     "Izmena važi samo za danas": "Izmena važi samo za danas"
+    }
+   },
+   "beleske": "Trener stoji pored klijenta i može sve da upisuje umesto njega, ili da ispravi pogrešan broj. Menja cilj naredne serije, dodaje ili sklanja serije, označava vrstu serije, a za bučice upisuje težinu po ruci i aplikacija sama računa duplo. Sve što promeni uživo važi samo za današnji trening, program ostaje kakav je bio."
+  },
+  {
+   "broj": 12,
+   "id": "t-uzivo-plan",
+   "raspored": "red",
+   "oznaka": "Uživo",
+   "naslov": "Sprava zauzeta? *Promeni trening dok traje*",
+   "uvod": "Klijent promenu vidi odmah. Superset su vežbe koje se rade jedna za drugom, bez odmora.",
+   "uz": {
+    "naslov": "Još izmena uživo",
+    "stavke": [
+     "Zamena vežbe",
+     "Razdvoji superset",
+     "Obriši vežbe",
+     "Vežbe i u slobodnom treningu"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "12-t-dodaj-vezbe.webp",
+     "natpis": "Dodaj vežbe"
+    },
+    {
+     "slika": "12-t-gde-ide.webp",
+     "natpis": "Gde ide nova vežba?"
+    },
+    {
+     "slika": "12-t-redosled.webp",
+     "natpis": "Promeni redosled"
+    },
+    {
+     "slika": "12-t-superset.webp",
+     "natpis": "Spoji u superset"
+    }
+   ],
+   "pokriva": {
+    "1.4": {
+     "Zamena vežbe": "Zamena vežbe",
+     "Dodaj vežbe": "Dodaj vežbe",
+     "Gde ide nova vežba?": "Gde ide nova vežba?",
+     "Promeni redosled": "Promeni redosled",
+     "Spoji u superset": "Spoji u superset",
+     "Razdvoji superset": "Razdvoji superset",
+     "Obriši vežbe": "Obriši vežbe",
+     "Slobodan trening uživo": "Vežbe i u slobodnom treningu"
+    }
+   },
+   "beleske": "U sali se plan stalno menja: sprava je zauzeta, klijenta nešto boli, ima manje vremena. Trener usred treninga menja vežbu, dodaje novu i bira da li ide odmah, sledeća ili na kraj. Prevlačenjem menja redosled, spaja vežbe u superset ili ih razdvaja. Klijent sve vidi odmah. I kad klijent vežba bez plana, trener može da mu doda vežbe."
+  },
+  {
+   "broj": 13,
+   "id": "t-uzivo-poruke",
+   "raspored": "dva",
+   "tris": true,
+   "oznaka": "Uživo",
+   "naslov": "Poruka stiže klijentu *usred treninga*",
+   "tacke": [
+    {
+     "naslov": "Brze poruke na dodir",
+     "tekst": "Bravo samo tako, Smanji tempo, Spusti težinu, Diši dublje."
+    },
+    {
+     "naslov": "Ili napiši svoju",
+     "tekst": "Do 200 znakova, pojavi se preko ekrana treninga."
+    },
+    {
+     "naslov": "Zaustavi zaboravljen trening",
+     "tekst": "Kad neko ode iz sale, a trening ostane upaljen, završiš ga i urađeno ostaje sačuvano."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Poslate poruke",
+     "Upozorenje: trening možda nije ugašen",
+     "Ko trenira, vidiš i kad ti je telefon zaključan"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "13-t-brze-poruke.webp",
+     "natpis": "Poruka na ekran treninga"
+    },
+    {
+     "slika": "13-t-zaustavi.webp",
+     "natpis": "Zaustavi trening"
+    },
+    {
+     "vrsta": "sat",
+     "slika": "60-s-t-zaborav.webp",
+     "natpis": "Upozorenje na satu"
+    }
+   ],
+   "pokriva": {
+    "1.4": {
+     "Brze poruke": "Brze poruke",
+     "Poruka na ekran treninga": "Poruka na ekran treninga",
+     "Poslate poruke": "Poslate poruke",
+     "Zaustavi trening": "Zaustavi trening",
+     "Trening možda nije ugašen": "trening možda nije ugašen",
+     "Ko trenira na zaključanom ekranu": "kad ti je telefon zaključan"
+    }
+   },
+   "beleske": "Trener može da se javi klijentu dok ovaj vežba, i kad nisu u istoj prostoriji. Na dodir šalje gotove poruke, ili napiše svoju, i ona se pojavi preko ekrana treninga. Ako je neko zaboravio da ugasi trening, aplikacija upozori trenera, a on ga jednim dodirom završi i sačuva ono što je urađeno. Spisak onih koji treniraju može da mu stoji i na zaključanom telefonu."
+  },
+  {
+   "broj": 14,
+   "id": "t-programi",
+   "raspored": "kaskada",
+   "oznaka": "Programi",
+   "naslov": "Program napraviš jednom, *daješ ga kome god treba*",
+   "tacke": [
+    {
+     "naslov": "Tvoja biblioteka programa",
+     "tekst": "Najnoviji je istaknut, sa prikazom koje mišiće najviše radi."
+    },
+    {
+     "naslov": "Novi program",
+     "tekst": "Upišeš naziv, cilj, nivo i kratak opis."
+    },
+    {
+     "naslov": "Slaže se po danima",
+     "tekst": "Na primer Grudi i triceps, pa Noge, a dani se smenjuju."
+    }
+   ],
+   "uz": [
+    {
+     "naslov": "Cilj",
+     "stavke": [
+      "Rast mišića",
+      "Snaga",
+      "Mršavljenje",
+      "Kondicija",
+      "Opšte",
+      "Svoj upis"
+     ]
+    },
+    {
+     "naslov": "Nivo i dani",
+     "stavke": [
+      "Početni",
+      "Srednji",
+      "Napredni",
+      "Novi dan",
+      "Preimenuj dan",
+      "Obriši dan"
+     ]
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "14-t-programi.webp",
+     "natpis": "Svi programi"
+    },
+    {
+     "slika": "14-t-novi-program.webp",
+     "natpis": "Novi program"
+    },
+    {
+     "slika": "14-t-dani.webp",
+     "natpis": "Dani programa"
+    }
+   ],
+   "pokriva": {
+    "1.5": {
+     "Programi": "Tvoja biblioteka programa",
+     "Najnoviji program i udeo mišića": "koje mišiće najviše radi",
+     "Novi program": "Novi program",
+     "Cilj programa": "Rast mišića",
+     "Nivo programa": "Napredni",
+     "Dani programa": "Slaže se po danima",
+     "Novi dan, Preimenuj dan, Obriši dan": "Preimenuj dan"
+    }
+   },
+   "beleske": "Trener program sastavi jednom i posle ga daje kome hoće, umesto da ga svaki put piše iznova. Bira cilj, na primer rast mišića ili mršavljenje, i nivo klijenta. Program se slaže po danima koji se smenjuju, a na vrhu vidi koje mišiće program najviše radi."
+  },
+  {
+   "broj": 15,
+   "id": "t-uredjivac",
+   "raspored": "dva",
+   "tris": true,
+   "obrnuto": true,
+   "oznaka": "Uređivač programa",
+   "naslov": "Za svaku seriju zadaješ *kilažu, ponavljanja i pauzu*",
+   "tacke": [
+    {
+     "naslov": "Serija po serija",
+     "tekst": "Posebna kilaža, ponavljanja i pauza za svaku."
+    },
+    {
+     "naslov": "Bučice: 2× po ruci",
+     "tekst": "Oznaka da je upisana težina jedne bučice."
+    },
+    {
+     "naslov": "Superset",
+     "tekst": "Spoji vežbe koje se rade jedna za drugom."
+    },
+    {
+     "naslov": "Kardio vežba",
+     "tekst": "Meri se u minutima umesto u serijama, vidi se i na satu."
+    }
+   ],
+   "uz": {
+    "naslov": "Još u uređivaču",
+    "stavke": [
+     "Dodaj vežbe u dan",
+     "Redosled vežbi"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "15-t-serije.webp",
+     "natpis": "Serije i kilaža"
+    },
+    {
+     "slika": "15-t-pauze.webp",
+     "natpis": "Pauza po seriji"
+    },
+    {
+     "vrsta": "sat",
+     "slika": "56-s-kardio.webp",
+     "natpis": "Kardio na satu"
+    }
+   ],
+   "pokriva": {
+    "1.5": {
+     "Dodaj vežbe u dan": "Dodaj vežbe u dan",
+     "Serije, ponavljanja, kilaža": "Serije i kilaža",
+     "Pauza po seriji": "Pauza po seriji",
+     "2× po ruci": "2× po ruci",
+     "Kardio vežba": "Kardio vežba",
+     "Superset u programu": "Superset",
+     "Redosled vežbi": "Redosled vežbi"
+    }
+   },
+   "beleske": "U uređivaču trener za svaku vežbu zadaje serije, ponavljanja, kilažu i pauzu, svaku seriju posebno. Za bučice označi da je upisana težina po ruci. Vežbe koje se rade jedna za drugom spaja u superset. Kardio vežbe se mere u minutima, pa ih klijent na satu podešava krunom."
+  },
+  {
+   "broj": 16,
+   "id": "t-tipovi-serija",
+   "raspored": "spisak",
+   "kolone": 2,
+   "oznaka": "Vrste serija",
+   "naslov": "Jedanaest vrsta serija, *svaka sa svojim slovom*",
+   "uvod": "Klijent na treningu vidi obojeno slovo i zna kako da uradi seriju.",
+   "stavke": [
+    {
+     "slovo": "W",
+     "boja": "#F5C84B",
+     "naslov": "Zagrevanje",
+     "tekst": "Laka serija pred radne serije."
+    },
+    {
+     "slovo": "F",
+     "boja": "#FF6B5E",
+     "naslov": "Do otkaza",
+     "tekst": "Do poslednjeg mogućeg ponavljanja."
+    },
+    {
+     "slovo": "D",
+     "boja": "#5AA9FF",
+     "naslov": "Drop set",
+     "tekst": "Odmah se spusti težina i nastavi."
+    },
+    {
+     "slovo": "L",
+     "boja": "#5FD49A",
+     "naslov": "Leva strana",
+     "tekst": "Serija samo za levu stranu tela."
+    },
+    {
+     "slovo": "R",
+     "boja": "#B58CFF",
+     "naslov": "Desna strana",
+     "tekst": "Serija samo za desnu stranu tela."
+    },
+    {
+     "slovo": "N",
+     "boja": "#FF9A4D",
+     "naslov": "Negativna ponavljanja",
+     "tekst": "Akcenat na sporom spuštanju."
+    },
+    {
+     "slovo": "P",
+     "boja": "#C6E04D",
+     "naslov": "Delimična ponavljanja",
+     "tekst": "Pokret kroz deo putanje."
+    },
+    {
+     "slovo": "M",
+     "boja": "#FF8A4D",
+     "naslov": "Myo-reps",
+     "tekst": "Teška serija, pa kratke uz minimalan odmor."
+    },
+    {
+     "slovo": "FE",
+     "boja": "#F5C84B",
+     "naslov": "Feeder",
+     "tekst": "Lagana serija koja dovodi krv u mišić."
+    },
+    {
+     "slovo": "T",
+     "boja": "#7EA6FF",
+     "naslov": "Top set",
+     "tekst": "Najteža serija tog treninga."
+    },
+    {
+     "slovo": "B",
+     "boja": "#5FD49A",
+     "naslov": "Back-off set",
+     "tekst": "Lakša serija posle najteže."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "16-t-tipovi-serija.webp",
+     "natpis": "Izbor vrste serije"
+    }
+   ],
+   "pokriva": {
+    "1.5": {
+     "Tip serije: Zagrevanje (W)": "Zagrevanje",
+     "Tip serije: Do otkaza (F)": "Do otkaza",
+     "Tip serije: Drop set (D)": "Drop set",
+     "Tip serije: Leva strana (L)": "Leva strana",
+     "Tip serije: Desna strana (R)": "Desna strana",
+     "Tip serije: Negativna ponavljanja (N)": "Negativna ponavljanja",
+     "Tip serije: Delimična ponavljanja (P)": "Delimična ponavljanja",
+     "Tip serije: Myo-reps (M)": "Myo-reps",
+     "Tip serije: Feeder (FE)": "Feeder",
+     "Tip serije: Top set (T)": "Top set",
+     "Tip serije: Back-off set (B)": "Back-off set"
+    }
+   },
+   "beleske": "Ozbiljan trener ne radi samo obične serije. Zato svaka serija može da bude označena: zagrevanje, do otkaza, drop set, samo leva ili desna strana i tako dalje, ukupno jedanaest vrsta. Klijent na ekranu vidi obojeno slovo i zna šta se od njega traži."
+  },
+  {
+   "broj": 17,
+   "id": "t-dodela",
+   "raspored": "poredjenje",
+   "oznaka": "Dodela programa",
+   "naslov": "Program stiže klijentu *jednim dodirom*",
+   "uvod": "Kad obrišeš program sa spiska, klijenti koji ga već imaju zadržavaju svoju kopiju.",
+   "paneli": [
+    {
+     "naslov": "Dodeli vežbaču",
+     "tekst": "Gotov program iz tvoje biblioteke ide izabranom klijentu.",
+     "tacke": [
+      {
+       "naslov": "Klijent dobija obaveštenje",
+       "tekst": "Program mu se odmah pojavi u aplikaciji."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "17-t-dodeli-vezbacu.webp"
+      }
+     ]
+    },
+    {
+     "naslov": "Pošalji vežbaču",
+     "tekst": "Program napravljen za jednog klijenta.",
+     "tacke": [
+      {
+       "naslov": "Vidi ga tek kad ga pošalješ",
+       "tekst": "Slobodno ga doteruj, klijent ne vidi nedovršeno."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "17-t-posalji-vezbacu.webp"
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "1.5": {
+     "Dodeli vežbaču": "Dodeli vežbaču",
+     "Pošalji vežbaču": "Pošalji vežbaču",
+     "Obriši program": "obrišeš program"
+    }
+   },
+   "beleske": "Postoje dva načina. Gotov program iz svoje biblioteke trener daje izabranom klijentu i ovaj odmah dobija obaveštenje. A program koji pravi baš za jednog klijenta može da doteruje koliko hoće, jer ga klijent vidi tek kad ga trener pošalje. Ako trener obriše program sa spiska, klijenti koji ga već imaju zadržavaju svoju kopiju."
+  },
+  {
+   "broj": 18,
+   "id": "t-biblioteka",
+   "raspored": "tri",
+   "oznaka": "Biblioteka vežbi",
+   "naslov": "Sve vežbe, *svaka sa snimkom*",
+   "brojka": {
+    "vrednost": "4.699",
+    "tekst": "vežbi u aplikaciji,\nsve sa snimkom"
+   },
+   "tacke": [
+    {
+     "naslov": "Lako je nađeš",
+     "tekst": "Pretraži po imenu ili filtriraj po mišiću i opremi."
+    },
+    {
+     "naslov": "Dodaj svoju vežbu",
+     "tekst": "Naziv, mišić, opis i link snimka sa YouTube-a ili Vimea."
+    }
+   ],
+   "uz": [
+    {
+     "naslov": "Po mišiću",
+     "stavke": [
+      "Grudi",
+      "Leđa",
+      "Ramena",
+      "Ruke",
+      "Core",
+      "Noge",
+      "Glutei",
+      "Vrat",
+      "Celo telo",
+      "Kardio"
+     ]
+    },
+    {
+     "naslov": "Po opremi i izvoru",
+     "stavke": [
+      "Šipka",
+      "Bučice",
+      "Kettlebell",
+      "Mašina",
+      "Kabl",
+      "Sopstvena težina",
+      "Guma",
+      "Medicinka",
+      "Kardio oprema",
+      "Ostalo",
+      "Sve vežbe",
+      "Uz FitLink",
+      "Moje vežbe",
+      "Omiljene"
+     ]
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "18-t-biblioteka.webp",
+     "natpis": "Biblioteka"
+    },
+    {
+     "slika": "18-t-filteri.webp",
+     "natpis": "Filteri po mišiću"
+    },
+    {
+     "slika": "18-t-detalj-vezbe.webp",
+     "natpis": "Detalj vežbe"
+    }
+   ],
+   "pokriva": {
+    "1.6": {
+     "Biblioteka vežbi": "Biblioteka vežbi",
+     "Pretraži vežbe": "Pretraži po imenu",
+     "Filter po mišiću": "Po mišiću",
+     "Filter po opremi": "Po opremi",
+     "Filter: Sve, Globalne, Moje": "Moje vežbe",
+     "Omiljene vežbe": "Omiljene",
+     "Detalj vežbe": "Detalj vežbe",
+     "Pogledaj na YouTube-u ili Vimeu": "YouTube-a ili Vimea",
+     "Nova vežba": "Dodaj svoju vežbu"
+    }
+   },
+   "beleske": "U aplikaciji je 4.699 vežbi i sve imaju snimak. Trener ih nalazi po imenu, po mišiću ili po opremi koju ima u sali. Svaka vežba ima sliku, mišiće i opis. Vežbe koje često koristi čuva u omiljenima, a može da doda i svoje, sa linkom ka snimku."
+  },
+  {
+   "broj": 19,
+   "id": "t-ishrana",
+   "raspored": "cetiri",
+   "oznaka": "Ishrana",
+   "naslov": "Jedan plan ishrane, *za koliko god klijenata*",
+   "tacke": [
+    {
+     "naslov": "Cilj i dnevne kalorije",
+     "tekst": "Mršavljenje, održavanje ili masa, sa proteinima, ugljenim hidratima i mastima."
+    },
+    {
+     "naslov": "Dan sa treningom i dan odmora",
+     "tekst": "Svaki dan može da ima svoj jelovnik."
+    }
+   ],
+   "uz": {
+    "naslov": "U planu",
+    "stavke": [
+     "Beleške za vežbača",
+     "Obroci sa satnicom"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "19-t-planovi.webp",
+     "natpis": "Planovi ishrane"
+    },
+    {
+     "slika": "19-t-novi-plan.webp",
+     "natpis": "Novi plan"
+    },
+    {
+     "slika": "19-t-dani.webp",
+     "natpis": "Dani plana"
+    },
+    {
+     "slika": "19-t-obroci.webp",
+     "natpis": "Obroci"
+    }
+   ],
+   "pokriva": {
+    "1.7": {
+     "Planovi ishrane": "Planovi ishrane",
+     "Novi plan ishrane": "Novi plan",
+     "Cilj plana": "Mršavljenje, održavanje ili masa",
+     "Beleške za vežbača": "Beleške za vežbača",
+     "Dani plana": "Dani plana",
+     "Obroci": "Obroci"
+    }
+   },
+   "beleske": "Ishrana radi kao i programi. Trener napravi plan jednom i daje ga više klijenata. Upiše cilj, dnevne kalorije, proteine, ugljene hidrate i masti, doda napomene, na primer dva litra vode dnevno. Plan može da ima različit jelovnik za dan sa treningom i dan odmora, a obroci idu po satnici."
+  },
+  {
+   "broj": 20,
+   "id": "t-namirnice",
+   "raspored": "dva",
+   "oznaka": "Namirnice",
+   "naslov": "Dodaš namirnicu, *kalorije se računaju same*",
+   "brojka": {
+    "vrednost": "1.032",
+    "tekst": "namirnice\nspremne za izbor"
+   },
+   "tacke": [
+    {
+     "naslov": "Meri se kako je prirodno",
+     "tekst": "Grami, mililitri ili na komad: dva jajeta umesto 120 grama."
+    },
+    {
+     "naslov": "Promeniš količinu",
+     "tekst": "Kalorije se odmah preračunaju. Možeš da dodaš i svoju namirnicu."
+    }
+   ],
+   "uz": [
+    {
+     "naslov": "Način ishrane",
+     "stavke": [
+      "Vegan",
+      "Bez glutena",
+      "Posno"
+     ]
+    },
+    {
+     "naslov": "Kategorije",
+     "stavke": [
+      "Meso",
+      "Riba",
+      "Jaja i mleko",
+      "Povrće",
+      "Voće",
+      "Ugljeni hidrati",
+      "Mahunarke",
+      "Orašasti plodovi",
+      "Masnoće",
+      "Začini",
+      "Pića",
+      "Suplementi",
+      "Gotova jela",
+      "Slatkiši"
+     ]
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "20-a-dodaj-namirnicu.webp",
+     "natpis": "Dodaj namirnicu"
+    },
+    {
+     "slika": "20-a-nova-namirnica.webp",
+     "natpis": "Nova namirnica"
+    }
+   ],
+   "pokriva": {
+    "1.7": {
+     "Dodaj namirnicu": "Dodaj namirnicu",
+     "Filteri namirnica: Vegan, Bez glutena, Posno": "Bez glutena",
+     "Kategorije namirnica": "Orašasti plodovi",
+     "Količina: Grami, Mililitri, Na komad": "Grami, mililitri ili na komad",
+     "Izmena količine": "Promeniš količinu",
+     "Nova namirnica": "Nova namirnica"
+    }
+   },
+   "beleske": "U aplikaciji je 1.032 namirnice. Trener izabere namirnicu, upiše količinu i kalorije se računaju same. Količina može u gramima, mililitrima ili na komad, jer je lakše reći dva jajeta nego 120 grama. Spisak se sužava po načinu ishrane klijenta, na primer vegan, bez glutena ili posno. Ovi ekrani su sa Android telefona, a isto izgleda i na iPhone-u."
+  },
+  {
+   "broj": 21,
+   "id": "t-ishrana-nedelja",
+   "raspored": "poredjenje",
+   "oznaka": "Ishrana",
+   "naslov": "Drugačiji jelovnik *za svaki dan u nedelji*",
+   "uvod": "Plan napravljen za jednog klijenta on vidi tek kad mu ga pošalješ.",
+   "paneli": [
+    {
+     "naslov": "Nedeljni raspored",
+     "tekst": "Za svaki dan u nedelji biraš koji jelovnik važi.",
+     "tacke": [
+      {
+       "naslov": "Trening ili odmor",
+       "tekst": "Utorak jedan jelovnik, sreda drugi, kako klijent trenira."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "21-t-nedeljni.webp"
+      }
+     ]
+    },
+    {
+     "naslov": "Dodeli plan",
+     "tekst": "Plan ishrane jednim dodirom ide klijentu.",
+     "tacke": [
+      {
+       "naslov": "Pošalji vežbaču",
+       "tekst": "Zamenjuje plan koji klijent trenutno ima."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "21-t-dodeli-plan.webp"
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "1.7": {
+     "Nedeljni raspored": "Nedeljni raspored",
+     "Dodeli plan": "Dodeli plan",
+     "Pošalji vežbaču (ishrana)": "Pošalji vežbaču"
+    }
+   },
+   "beleske": "Trener za svaki dan u nedelji bira koji jelovnik važi, pa klijent u dane treninga jede drugačije nego u dane odmora. Kad je plan gotov, jednim dodirom ide klijentu. Ako je pravljen baš za njega, klijent ga vidi tek kad ga trener pošalje."
+  },
+  {
+   "broj": 22,
+   "id": "t-kalendar",
+   "raspored": "fokus",
+   "oznaka": "Kalendar",
+   "naslov": "Ceo dan, *termin po termin*",
+   "levo": [
+    {
+     "naslov": "Brojači dana",
+     "tekst": "Koliko je rezervacija, termina, slobodnih mesta i ljudi na čekanju."
+    },
+    {
+     "naslov": "Linija Sada",
+     "tekst": "Oznaka pokazuje gde si trenutno u danu."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Detalj termina",
+     "tekst": "Ko dolazi, koliko je mesta slobodno i ko čeka."
+    },
+    {
+     "naslov": "Otkaži termin za ovaj dan",
+     "tekst": "Otkažeš jedan termin, a raspored ostaje. Možeš i da ga vratiš."
+    },
+    {
+     "naslov": "Podeli slobodne termine",
+     "tekst": "Gotova slika za Instagram sa slobodnim mestima za narednih sedam dana."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "22-t-kalendar.webp",
+     "w": 372,
+     "natpis": "Kalendar dana"
+    },
+    {
+     "slika": "22-t-termin.webp",
+     "w": 372,
+     "natpis": "Detalj termina"
+    }
+   ],
+   "pokriva": {
+    "1.8": {
+     "Kalendar": "Kalendar",
+     "Brojači dana": "Brojači dana",
+     "Linija Sada": "Linija Sada",
+     "Detalj termina": "Detalj termina",
+     "Otkaži termin za ovaj dan": "Otkaži termin za ovaj dan",
+     "Vrati termin za ovaj dan": "da ga vratiš",
+     "Podeli slobodne termine": "Podeli slobodne termine"
+    }
+   },
+   "beleske": "Kalendar pokazuje ceo dan: koliko je rezervacija, koji termini su puni, gde ima mesta i gde je trener trenutno u danu. Na dodir termina vidi ko dolazi. Ako jedan termin mora da se otkaže, otkaže ga samo za taj dan, a nedeljni raspored ostaje. Slobodne termine može jednim dodirom da podeli kao gotovu sliku na Instagramu."
+  },
+  {
+   "broj": 23,
+   "id": "t-upis",
+   "raspored": "tri",
+   "oznaka": "Upis u termin",
+   "naslov": "Upišeš klijenta ili gosta, *lista čekanja radi sama*",
+   "tacke": [
+    {
+     "naslov": "Klijent ti se javio?",
+     "tekst": "Upiši ga sam i izaberi da li se dolazak skida sa članarine."
+    },
+    {
+     "naslov": "Gost na probnom treningu",
+     "tekst": "Zauzima mesto u terminu, a nalog mu ne treba."
+    },
+    {
+     "naslov": "Lista čekanja",
+     "tekst": "Kad je termin pun, ljudi čekaju, a prvi na listi sam dobija oslobođeno mesto."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Ukloni iz termina",
+     "Kasno otkazali: trening se računa"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "23-t-upisi-klijenta.webp",
+     "natpis": "Upiši klijenta"
+    },
+    {
+     "slika": "23-t-upisi-gosta.webp",
+     "natpis": "Upiši gosta"
+    },
+    {
+     "vrsta": "isecak",
+     "slika": "23-w-lista-cekanja.webp",
+     "natpis": "Ko dolazi i ko čeka",
+     "alt": "Detalj termina na računaru: ko dolazi i lista čekanja"
+    }
+   ],
+   "pokriva": {
+    "1.8": {
+     "Upiši u termin: klijent": "Upiši klijenta",
+     "Skini trening sa članarine": "skida sa članarine",
+     "Upiši gosta": "Upiši gosta",
+     "Ukloni iz termina": "Ukloni iz termina",
+     "Lista čekanja": "Lista čekanja",
+     "Kasno otkazali": "Kasno otkazali"
+    }
+   },
+   "beleske": "Kad se klijent javi porukom ili telefonom, trener ga sam upiše u termin i bira da li se taj dolazak računa u paket. U termin može da upiše i gosta bez naloga, recimo na probni trening. Kad je termin pun, ljudi staju na listu čekanja, a čim se mesto oslobodi, prvi sa liste ga automatski dobija. Ko otkaže posle roka koji trener odredi, tom se trening računa."
+  },
+  {
+   "broj": 24,
+   "id": "t-nedelja",
+   "raspored": "kaskada",
+   "obrnuto": true,
+   "oznaka": "Radna nedelja",
+   "naslov": "Radnu nedelju složiš *jednom*",
+   "tacke": [
+    {
+     "naslov": "Vrste treninga",
+     "tekst": "Personalni, mala grupa ili grupni, svaki sa svojim trajanjem, brojem mesta i bojom."
+    },
+    {
+     "naslov": "Nedeljna mreža",
+     "tekst": "Dani i sati u kojima radiš, na jednom pogledu."
+    },
+    {
+     "naslov": "Novi termin",
+     "tekst": "Jednim unosom dodaješ isti termin za više dana u nedelji."
+    }
+   ],
+   "uz": {
+    "naslov": "Nova vrsta treninga",
+    "stavke": [
+     "Naziv",
+     "Najviše ljudi",
+     "Trajanje",
+     "Šest boja"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "24-t-vrste.webp",
+     "natpis": "Vrste sesija"
+    },
+    {
+     "slika": "24-t-raspored.webp",
+     "natpis": "Nedeljni raspored"
+    },
+    {
+     "slika": "24-t-novi-termin.webp",
+     "natpis": "Novi termin"
+    }
+   ],
+   "pokriva": {
+    "1.8": {
+     "Podešavanja rasporeda (Termini)": "Radnu nedelju",
+     "Vrste sesija": "Vrste sesija",
+     "Nova vrsta: naziv, Max ljudi, trajanje": "Najviše ljudi",
+     "Boja vrste": "Šest boja",
+     "Nedeljni raspored termina": "Nedeljna mreža",
+     "Novi termin": "Novi termin"
+    }
+   },
+   "beleske": "Trener jednom sastavi svoju radnu nedelju. Definiše vrste treninga, na primer personalni ili grupni, sa trajanjem, brojem mesta i bojom. Zatim u mreži dana i sati postavi termine, a jednim unosom može da doda isti termin za više dana. Klijenti posle sami biraju slobodna mesta."
+  },
+  {
+   "broj": 25,
+   "id": "t-finansije",
+   "raspored": "fokus",
+   "oznaka": "Finansije",
+   "naslov": "Koliko je stiglo, *a ko još duguje*",
+   "levo": [
+    {
+     "naslov": "Ovaj mesec",
+     "tekst": "Prihod ovog meseca, poređen sa istim delom prošlog."
+    },
+    {
+     "naslov": "Uplatilo",
+     "tekst": "Koliko je klijenata platilo od ukupnog broja."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Prosek po klijentu",
+     "tekst": "Koliko u proseku donosi jedan aktivan klijent."
+    },
+    {
+     "naslov": "Na čekanju",
+     "tekst": "Broj i iznos uplata koje još nisi potvrdio."
+    },
+    {
+     "naslov": "Nije plaćeno",
+     "tekst": "Ko trenira, a novac još nije stigao."
+    },
+    {
+     "naslov": "Poslednje uplate",
+     "tekst": "U detalju su paket, iznos, način plaćanja, datum i beleška."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "25-t-finansije.webp",
+     "w": 372,
+     "natpis": "Pregled"
+    },
+    {
+     "slika": "25-t-poslednje-uplate.webp",
+     "w": 372,
+     "natpis": "Nije plaćeno i uplate"
+    }
+   ],
+   "pokriva": {
+    "1.9": {
+     "Finansije": "Finansije",
+     "Ovaj mesec": "Ovaj mesec",
+     "Uplatilo": "Uplatilo",
+     "Prosek po aktivnom klijentu": "Prosek po klijentu",
+     "Na čekanju": "Na čekanju",
+     "Nije plaćeno": "Nije plaćeno",
+     "Poslednje uplate": "Poslednje uplate",
+     "Detalj uplate": "način plaćanja"
+    }
+   },
+   "beleske": "Trener u svakom trenutku zna koliko je zaradio ovog meseca i koliko je klijenata platilo. Vidi prosek po klijentu, uplate koje čekaju njegovu potvrdu i spisak onih koji treniraju, a novac još nije stigao. Na dodir uplate vidi sve detalje i može da je označi kao plaćenu ili neplaćenu. Iznosi na ekranima su primeri."
+  },
+  {
+   "broj": 26,
+   "id": "t-analitika",
+   "raspored": "dva",
+   "obrnuto": true,
+   "oznaka": "Finansije",
+   "naslov": "Koji paketi i klijenti *donose najviše novca*",
+   "tacke": [
+    {
+     "naslov": "Period od 3, 6 ili 12 meseci",
+     "tekst": "Trend prihoda na jednom grafiku."
+    },
+    {
+     "naslov": "Po paketima",
+     "tekst": "Koji paketi donose najviše novca."
+    },
+    {
+     "naslov": "Najbolji klijenti",
+     "tekst": "Ko je najviše uplatio u izabranom periodu."
+    },
+    {
+     "naslov": "Aktivne članarine mesečno",
+     "tekst": "Koliko mesečno vrede sve aktivne članarine."
+    },
+    {
+     "naslov": "Ističu u 14 dana",
+     "tekst": "Ko uskoro treba da produži, sa dugmetom za poruku."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "26-t-trend.webp",
+     "natpis": "Trend za 12 meseci"
+    },
+    {
+     "slika": "26-t-po-paketima.webp",
+     "natpis": "Po paketima i klijentima"
+    }
+   ],
+   "pokriva": {
+    "1.9": {
+     "Period 3, 6, 12 meseci": "Period od 3, 6 ili 12 meseci",
+     "Trend": "Trend",
+     "Aktivne članarine mesečno": "Aktivne članarine mesečno",
+     "Ističu u 14 dana": "Ističu u 14 dana",
+     "Po paketima": "Po paketima",
+     "Najbolji klijenti": "Najbolji klijenti"
+    }
+   },
+   "beleske": "Trener bira period od tri, šest ili dvanaest meseci i vidi kako se prihod kretao. Odmah zna koji paketi donose najviše novca, ko su mu najbolji klijenti i koliko mesečno vrede sve aktivne članarine. Tu je i spisak onih kojima članarina ističe u narednih 14 dana, sa dugmetom da im se javi."
+  },
+  {
+   "broj": 27,
+   "id": "t-uplate",
+   "raspored": "koraci",
+   "oznaka": "Uplate",
+   "naslov": "Klijent izabere paket, *ti potvrdiš uplatu*",
+   "uvod": "Zahtevi stižu odvojeno za keš i uplatu na račun.",
+   "ekrani": [
+    {
+     "slika": "27-t-zahtevi.webp",
+     "natpis": "Stiže zahtev",
+     "opis": "Vidiš ko je izabrao koji paket i kako plaća."
+    },
+    {
+     "slika": "27-t-potvrdi.webp",
+     "natpis": "Plaćeno ili platiće kasnije",
+     "opis": "Članarina odmah kreće. Ako duguje, vidiš to u zaradi."
+    },
+    {
+     "slika": "27-t-odbij.webp",
+     "natpis": "Ili odbiješ zahtev",
+     "opis": "Ako nešto nije u redu, jednim dodirom."
+    }
+   ],
+   "pokriva": {
+    "1.9": {
+     "Zahtevi i uplate": "Stiže zahtev",
+     "Potvrdi: Plaćeno": "Plaćeno ili platiće kasnije",
+     "Potvrdi: Nije plaćeno, platiće kasnije": "platiće kasnije",
+     "Odbij zahtev": "odbiješ zahtev"
+    }
+   },
+   "beleske": "Klijent u aplikaciji izabere paket i kaže da li plaća kešom ili na račun. Treneru stiže zahtev. Kad potvrdi da je plaćeno, članarina odmah kreće. Ako klijent plaća kasnije, može da trenira, a trener vidi da novac još duguje. Zahtev može i da odbije."
+  },
+  {
+   "broj": 28,
+   "id": "t-clanarine",
+   "raspored": "tri",
+   "obrnuto": true,
+   "oznaka": "Članarine",
+   "naslov": "Sve članarine na spisku, *bez tabele u Excelu*",
+   "tacke": [
+    {
+     "naslov": "Ko ističe, a ko nije platio",
+     "tekst": "Filteri: sve, aktivne, ističe uskoro, istekle, bez članarine i nije plaćeno."
+    },
+    {
+     "naslov": "Složi kako ti treba",
+     "tekst": "Po isteku, po imenu ili po aktivnosti."
+    },
+    {
+     "naslov": "Izmeni šta god treba",
+     "tekst": "Plan, cena, broj treninga, datumi i status: aktivna, pauzirana, istekla ili otkazana."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Dodaj članarinu",
+     "Popuni iz paketa",
+     "Produži +7, +30, +90 dana",
+     "Plaćeno ili Nije plaćeno"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "28-t-clanarine.webp",
+     "natpis": "Članarine vežbača"
+    },
+    {
+     "slika": "28-t-poredak.webp",
+     "natpis": "Poredak"
+    },
+    {
+     "slika": "28-t-izmeni.webp",
+     "natpis": "Izmeni članarinu"
+    }
+   ],
+   "pokriva": {
+    "1.9": {
+     "Članarine vežbača": "Članarine vežbača",
+     "Filteri članarina": "Filteri",
+     "Poredak: Po isteku, Po imenu, Po aktivnosti": "Po isteku, po imenu ili po aktivnosti",
+     "Dodaj članarinu": "Dodaj članarinu",
+     "Izmeni članarinu": "Izmeni članarinu",
+     "Status članarine": "pauzirana",
+     "Iz paketa": "Popuni iz paketa",
+     "Brzo produženje (+dana)": "Produži",
+     "Plaćeno i Nije plaćeno na članarini": "Plaćeno ili Nije plaćeno"
+    }
+   },
+   "beleske": "Umesto tabele, trener ima spisak svih članarina. Jednim dodirom vidi kome ističe, ko je istekao i ko nije platio. Spisak slaže po datumu isteka, po imenu ili po aktivnosti. Članarinu može da izmeni, popuni iz gotovog paketa ili da je produži za nekoliko dana. Oznaka plaćeno određuje da li iznos ulazi u zaradu."
+  },
+  {
+   "broj": 29,
+   "id": "t-paketi",
+   "raspored": "poredjenje",
+   "oznaka": "Paketi",
+   "naslov": "Tvoj cenovnik, *uvek kod klijenta u džepu*",
+   "uvod": "Klijenti vide pakete u aplikaciji i sami biraju. Možeš da imaš do 20 aktivnih paketa.",
+   "paneli": [
+    {
+     "naslov": "Paketi članarina",
+     "tekst": "Aplikacija sama računa cenu po treningu i ističe najpovoljniji paket.",
+     "tacke": [
+      {
+       "naslov": "Uključi ili isključi",
+       "tekst": "Paket sklanjaš iz ponude bez brisanja."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "29-t-paketi.webp"
+      }
+     ]
+    },
+    {
+     "naslov": "Novi paket",
+     "tekst": "Naziv, broj treninga, trajanje i cena.",
+     "tacke": [
+      {
+       "naslov": "Obriši paket",
+       "tekst": "Nestaje za klijente, a postojeće članarine ostaju."
+      }
+     ],
+     "ekrani": [
+      {
+       "slika": "29-t-novi-paket.webp"
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "1.9": {
+     "Paketi članarina": "Paketi članarina",
+     "Novi paket": "Novi paket",
+     "Cena po treningu i Najbolja cena": "cenu po treningu",
+     "Uključi ili isključi paket": "Uključi ili isključi",
+     "Obriši paket": "Obriši paket"
+    }
+   },
+   "beleske": "Trener složi svoj cenovnik: naziv paketa, koliko treninga ima, koliko traje i koliko košta. Aplikacija sama izračuna cenu po treningu i istakne najpovoljniji paket. Klijenti taj cenovnik vide u aplikaciji i biraju. Paket može privremeno da se skloni iz ponude, a kad se obriše, postojeće članarine ostaju."
+  },
+  {
+   "broj": 30,
+   "id": "t-poruke",
+   "raspored": "tri",
+   "oznaka": "Poruke",
+   "naslov": "Razgovor sa klijentom ostaje *u aplikaciji*",
+   "tacke": [
+    {
+     "naslov": "Čet sa svakim klijentom",
+     "tekst": "U zaglavlju su njegov sledeći termin i stanje paketa."
+    },
+    {
+     "naslov": "Brzi odgovori",
+     "tekst": "Naravno, Vidimo se, Bravo samo tako, Kako se osećaš."
+    },
+    {
+     "naslov": "Obaveštenje svima",
+     "tekst": "Jedna poruka svim klijentima, u aplikaciju i na mejl. Može i samo onima sa aktivnom članarinom."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Broj nepročitanih",
+     "Pročitano",
+     "Vidi profil"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "30-t-razgovori.webp",
+     "natpis": "Razgovori"
+    },
+    {
+     "slika": "30-t-cet.webp",
+     "natpis": "Čet"
+    },
+    {
+     "slika": "30-t-obavestenje-svima.webp",
+     "natpis": "Obaveštenje svima"
+    }
+   ],
+   "pokriva": {
+    "1.10": {
+     "Razgovori": "Razgovori",
+     "Čet sa vežbačem": "Čet sa svakim klijentom",
+     "Brzi odgovori": "Brzi odgovori",
+     "Pročitano": "Pročitano",
+     "Vidi profil": "Vidi profil",
+     "Termin i članarina u četu": "sledeći termin i stanje paketa",
+     "Pošalji obaveštenje svima": "Obaveštenje svima",
+     "Samo sa aktivnom članarinom": "aktivnom članarinom"
+    }
+   },
+   "beleske": "Poruke sa klijentima ne moraju više da se mešaju sa privatnim Viberom. U svakom četu trener vidi klijentov sledeći termin i stanje paketa, i šalje gotove odgovore na dodir. Kad treba svima da javi nešto, na primer da sala ne radi za praznik, šalje jedno obaveštenje koje stiže u aplikaciju i na mejl."
+  },
+  {
+   "broj": 31,
+   "id": "t-objave",
+   "raspored": "red",
+   "oznaka": "Objave",
+   "naslov": "Gotove slike za Instagram, *iz tvojih podataka*",
+   "uvod": "Aplikacija sama složi sliku od pravih rezultata. Treneru ostaje da je podeli.",
+   "ekrani": [
+    {
+     "slika": "31-t-termini.webp",
+     "natpis": "Slobodni termini"
+    },
+    {
+     "slika": "31-t-mesec.webp",
+     "natpis": "Moj mesec u brojkama"
+    },
+    {
+     "slika": "31-t-rekord.webp",
+     "natpis": "Rekord klijenta"
+    },
+    {
+     "slika": "31-t-zavrsen.webp",
+     "natpis": "Završen trening"
+    }
+   ],
+   "pokriva": {
+    "1.11": {
+     "Objave": "Gotove slike za Instagram",
+     "Kartica: Slobodni termini": "Slobodni termini",
+     "Kartica: Moj mesec u brojkama": "Moj mesec u brojkama",
+     "Kartica: Rekord": "Rekord klijenta",
+     "Kartica: Završen trening": "Završen trening"
+    }
+   },
+   "beleske": "Treneru je Instagram glavni izlog, a nema vremena da pravi slike. FitLink ih pravi sam, od pravih podataka: slobodni termini za narednu nedelju, trenerov mesec u brojkama, novi rekord klijenta ili završen trening. Trener izabere, pregleda i podeli."
+  },
+  {
+   "broj": 32,
+   "id": "t-objave-izgled",
+   "raspored": "tri",
+   "obrnuto": true,
+   "oznaka": "Objave",
+   "naslov": "Svaka slika nosi *tvoj potpis i tvoj stil*",
+   "tacke": [
+    {
+     "naslov": "Mesec klijenta",
+     "tekst": "Niz slika za listanje, plus kartica Pre i posle sa promenom težine i mera."
+    },
+    {
+     "naslov": "Ti biraš šta se vidi",
+     "tekst": "Datum, linija napretka, kriva pulsa, spisak vežbi, rekordi meseca i tvoja poruka."
+    },
+    {
+     "naslov": "Privatnost klijenta",
+     "tekst": "Na slici stoji ime, samo prvo slovo ili ništa."
+    }
+   ],
+   "uz": [
+    {
+     "naslov": "Izgled",
+     "stavke": [
+      "Story",
+      "Objava",
+      "Kvadrat",
+      "Ponoć",
+      "Svetla",
+      "Ugalj",
+      "Foto",
+      "Šest boja",
+      "Levo",
+      "Sredina"
+     ]
+    },
+    {
+     "naslov": "Na kraju",
+     "stavke": [
+      "Poziv na kraju",
+      "Označi trenera",
+      "Zapamti kao moj stil",
+      "Sačuvaj sliku",
+      "Podeli"
+     ]
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "32-t-mesec-klijenta.webp",
+     "w": 370,
+     "natpis": "Mesec klijenta"
+    },
+    {
+     "vrsta": "kolona",
+     "stavke": [
+      {
+       "vrsta": "isecak",
+       "slika": "32-t-izgled-polja.webp",
+       "w": 404,
+       "natpis": "Format, stil i boja"
+      },
+      {
+       "vrsta": "isecak",
+       "slika": "32-t-potpis-polja.webp",
+       "w": 404,
+       "natpis": "Tvoj potpis"
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "1.11": {
+     "Kartica: Mesec klijenta": "Mesec klijenta",
+     "Kartica: Pre i posle": "Pre i posle",
+     "Format: Story, Objava, Kvadrat": "Kvadrat",
+     "Stil: Ponoć, Svetla, Ugalj, Foto": "Ugalj",
+     "Boja": "Šest boja",
+     "Raspored: Levo, Sredina": "Sredina",
+     "Ime klijenta: Ime, Slovo, Sakrij": "samo prvo slovo",
+     "Sadržaj: datum, linija napretka, kriva pulsa, spisak vežbi, rekordi meseca": "kriva pulsa",
+     "Tvoja poruka i Poziv na kraju": "Poziv na kraju",
+     "Potpis: ime, Instagram, naziv studija": "Tvoj potpis",
+     "Označi trenera": "Označi trenera",
+     "Zapamti kao moj stil": "Zapamti kao moj stil",
+     "Sačuvaj sliku i Podeli": "Sačuvaj sliku"
+    }
+   },
+   "beleske": "Svaka slika može da se prilagodi: format za priču, objavu ili kvadrat, četiri izgleda, šest boja i raspored teksta. Trener bira šta se vidi na slici, dodaje svoju poruku i poziv, na primer piši mi za termin. Zbog privatnosti klijenta može da stoji puno ime, samo prvo slovo ili ništa. Slika nosi trenerov potpis, a izabrani stil aplikacija pamti za sledeći put."
+  },
+  {
+   "broj": 33,
+   "id": "t-profil-trenera",
+   "raspored": "kaskada",
+   "oznaka": "Profil trenera",
+   "naslov": "Tvoj nalog, tvoja pravila *rezervacija i uplata*",
+   "tacke": [
+    {
+     "naslov": "Ko si i šta radiš",
+     "tekst": "Ime, slika, opis, studio, grad, godine iskustva, Instagram i specijalnosti."
+    },
+    {
+     "naslov": "Rok za besplatno otkazivanje",
+     "tekst": "Bez ograničenja ili 2, 4, 6, 12, 24 ili 48 sati pre termina."
+    },
+    {
+     "naslov": "Uplata na račun",
+     "tekst": "Primalac, račun, banka, model, poziv na broj i svrha, što klijent vidi pri plaćanju."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Mesec u brojkama",
+     "Vežbači vide ko dolazi",
+     "Kopiraj link",
+     "Podeli",
+     "Stranica je vidljiva",
+     "Podrška",
+     "Uslovi i privatnost"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "33-t-profil.webp",
+     "natpis": "Profil"
+    },
+    {
+     "slika": "33-t-uredi-profil.webp",
+     "natpis": "Uredi profil"
+    },
+    {
+     "slika": "33-t-rezervacije-uplata.webp",
+     "natpis": "Rezervacije i uplata"
+    }
+   ],
+   "pokriva": {
+    "1.12": {
+     "Profil trenera": "Profil",
+     "Mesec u brojkama": "Mesec u brojkama",
+     "Uredi profil: Osnovno": "Ime, slika, opis",
+     "Uredi profil: Studio": "godine iskustva",
+     "Specijalnosti": "specijalnosti",
+     "Link, Kopiraj link, Podeli": "Kopiraj link",
+     "Stranica je vidljiva": "Stranica je vidljiva",
+     "Besplatno otkazivanje": "besplatno otkazivanje",
+     "Vežbači vide ko dolazi": "Vežbači vide ko dolazi",
+     "Uplata na račun": "Uplata na račun",
+     "Podrška": "Podrška",
+     "Uslovi i privatnost": "Uslovi i privatnost"
+    }
+   },
+   "beleske": "Na profilu trener upisuje ko je i čime se bavi. Tu postavlja pravila: do kada klijent može besplatno da otkaže termin i da li na grupnim terminima vežbači vide ko još dolazi. Upisuje i podatke za uplatu na račun, pa ih klijent dobija gotove pri plaćanju. Odavde stiže i do podrške FitLink tima."
+  },
+  {
+   "broj": 34,
+   "id": "t-javna-stranica",
+   "raspored": "racunar",
+   "oznaka": "Javna stranica",
+   "naslov": "Tvoja lična stranica, *spremna za Instagram*",
+   "uvod": "Svaki trener dobija svoju adresu na fitlink.rs, koju može da stavi u opis profila.",
+   "tacke": [
+    {
+     "naslov": "Ko si i čime se baviš",
+     "tekst": "Opis, iskustvo i specijalnosti."
+    },
+    {
+     "naslov": "Tvoji paketi",
+     "tekst": "Posetilac odmah vidi ponudu i cene."
+    },
+    {
+     "naslov": "Postani moj vežbač",
+     "tekst": "Jedno dugme i posetilac otvara nalog baš kod tebe."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "34-w-javna-stranica.webp",
+     "adresa": "fitlink.rs/t/studio-forma",
+     "natpis": "Ovako je vidi svako ko otvori tvoj link"
+    }
+   ],
+   "pokriva": {
+    "1.12": {
+     "Javna stranica": "Javna stranica",
+     "Postani moj vežbač": "Postani moj vežbač"
+    }
+   },
+   "beleske": "Svaki trener dobija svoju stranicu na fitlink.rs, sa opisom, specijalnostima i paketima. Link stavi u Instagram profil. Ko je otvori, jednim dugmetom postaje njegov klijent. Ovo je put kojim novi ljudi dolaze do trenera i bez njegovog poziva."
+  }
+ ]
+}

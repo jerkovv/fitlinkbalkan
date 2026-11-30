@@ -1,8 +1,71 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "fitlink-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 8080 },
-    { "name": "design-static", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8091", "--directory", "design"], "port": 8091 },
-    { "name": "landing-static", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8092", "--directory", "/Users/jerkov/Documents/fitlink-landing"], "port": 8092 }
+    {
+      "name": "fitlink-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 8080
+    },
+    {
+      "name": "fitlink-web-opcije",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/jerkov/Documents/fitlinkbalkan/.claude/worktrees/web-opcije",
+        "run",
+        "dev"
+      ],
+      "port": 8080
+    },
+    {
+      "name": "fitlink-placanja",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/jerkov/Documents/fitlinkbalkan/.claude/worktrees/placanja",
+        "run",
+        "dev"
+      ],
+      "port": 8080
+    },
+    {
+      "name": "design-static",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8091",
+        "--directory",
+        "design"
+      ],
+      "port": 8091
+    },
+    {
+      "name": "landing-static",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8092",
+        "--directory",
+        "/Users/jerkov/Documents/fitlink-landing"
+      ],
+      "port": 8092
+    },
+    {
+      "name": "fitlink-ishrana",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/jerkov/Documents/fitlinkbalkan/.claude/worktrees/ishrana",
+        "run",
+        "dev"
+      ],
+      "port": 8080
+    }
   ]
 }

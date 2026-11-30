@@ -1,0 +1,52 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* sveska sa zaradom: isti papir, linije, spirala i mastilo kao HAOS.sveska, samo je sadrzaj sabiranje uplata */
+.sv{position:absolute;width:330px;height:418px;border-radius:9px;overflow:hidden;background:#EDE7D9;
+  box-shadow:0 34px 60px rgba(0,0,0,.6),inset 0 0 0 1px rgba(0,0,0,.08);transform:rotate(-7deg);filter:brightness(.86) saturate(.9)}
+.sv .lin{position:absolute;inset:0;background:repeating-linear-gradient(180deg,transparent 0 44.5px,rgba(80,110,190,.36) 44.5px 46px);background-position:0 26px}
+.sv .mar{position:absolute;left:58px;top:0;bottom:0;width:2px;background:rgba(220,80,80,.5)}
+.sv .rupa{position:absolute;left:18px;width:18px;height:18px;border-radius:50%;background:#0B0A10;box-shadow:inset 0 2px 3px rgba(0,0,0,.6)}
+.sv .r{position:absolute;left:74px;right:18px;display:flex;justify-content:space-between;font:500 24px/1 Pop;color:#2F3E8F;white-space:nowrap}
+.sv .r b{font-weight:500}
+.sv .crv{color:#C0392B}
+.sv svg{position:absolute}
+/* snimak: Chrome crta u prozoru visokom 1263 px, a slika je 1350; plocice ispod y=1280 nekad ostanu prazne.
+   Sloj pomeren 30 px navise drzi poslednji red plocica u vidnom polju, pa se dno uvek iscrta. Izgled je isti. */
+body{position:absolute;left:0;top:-30px;width:1080px;height:1380px;will-change:transform}
+#r{top:30px}
+</style>
+</head><body><script>
+// 03: naslov preko cele sirine gore, telefon nagnut dole desno izlazi iz kadra, sveska je tihi rekvizit levo
+const r = R.platno({ sjaj: [[900, 1210, 1250], [-220, 330, 560, 'slabo']] });
+const red = (i, a, b, rot, c = '') => `<div class="r" style="top:${84 + i * 46}px;transform:rotate(${rot}deg)"><span>${a}</span><b class="${c}">${b}</b></div>`;
+const sveska = `<div class="sv" style="left:84px;top:592px">
+  <div class="lin"></div><div class="mar"></div>
+  ${[0, 1, 2, 3, 4, 5, 6].map(i => `<div class="rupa" style="top:${34 + i * 58}px"></div>`).join('')}
+  <div class="r" style="top:28px;font-weight:600;font-size:22px;transform:rotate(-1.5deg)"><span>UPLATE - novembar</span></div>
+  ${red(0, 'Ana', '14.000', -1.2)}
+  ${red(1, 'Luka', '22.000 ?', .8, 'crv')}
+  ${red(2, 'Stefan', 'platio??', -1, 'crv')}
+  ${red(3, 'Jovana', '14.000', .9)}
+  ${red(4, 'Nikola', 'sutra', -1.3, 'crv')}
+  <svg style="left:70px;top:316px" width="250" height="12" viewBox="0 0 250 12"><path d="M2 7 C50 2 110 10 170 5 S230 4 248 6" stroke="#2F3E8F" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+  <div class="r" style="top:346px;font-weight:600;font-size:27px;transform:rotate(-2deg)"><span>ukupno</span><b>= ???</b></div>
+  <svg style="right:8px;top:326px" width="120" height="62" viewBox="0 0 120 62"><ellipse cx="60" cy="31" rx="55" ry="26" stroke="#C0392B" stroke-width="2.4" fill="none" transform="rotate(-6 60 31)"/></svg>
+</div>`;
+r.insertAdjacentHTML('beforeend', `
+  <div class="zag">${R.logo()}<span class="adr">fitlink.rs</span></div>
+  <div class="aps" style="left:72px;top:168px;width:940px">
+    <div class="nas" style="font-size:106px"><em>Kraj meseca</em>,<br>a zaradu sabiraš<br>iz sveske</div>
+  </div>
+  ${sveska}
+  <div class="aps" style="left:512px;top:560px;transform:rotate(5deg);transform-origin:50% 0">${R.telefon('t-finansije', 640)}</div>
+  <div class="aps pod" style="left:72px;top:1066px;width:360px;font-size:30px;line-height:1.36">Prihod po mesecu i po paketu stoji u aplikaciji</div>
+  ${R.dno('30 dana besplatno', '')}
+`);
+R.gotovo();
+</script></body></html>

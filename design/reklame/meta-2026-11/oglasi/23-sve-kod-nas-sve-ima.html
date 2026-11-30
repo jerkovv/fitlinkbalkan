@@ -1,0 +1,31 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 23: ceo spisak onoga sto aplikacija ima, levo u jednoj koloni; desno pravi ekran koji izlazi iz kadra dole i desno. */
+.o23 .nas{font-size:124px;line-height:1.02}
+.o23 .red{display:flex;align-items:center;gap:18px;height:54px;font-size:29px;font-weight:500;letter-spacing:-.01em;color:#F6F3FB;white-space:nowrap}
+.o23 .red i{flex:none;width:34px;height:34px;border-radius:17px;background:rgba(61,220,151,.14);display:grid;place-items:center}
+.o23 .red i svg{width:19px;height:19px}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[1120, 880, 1150]] });
+r.classList.add('o23');
+const sve = ['Programi treninga', '4.699 vežbi sa snimkom', 'Plan ishrane do grama', 'Termini i rezervacije', 'Lista čekanja',
+  'Članarine i uplate', 'Uplatnica sa QR kodom', 'Podsetnici pred istek', 'Puls i kalorije uživo', 'Poruke vežbaču',
+  'Napredak i rekordi', 'Apple Watch i traka za puls', 'iPhone, Android i računar'];
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:150px;width:560px">
+    <div class="nas">Kod nas<br><em>sve ima</em></div>
+  </div>
+  <div class="aps" style="left:72px;top:446px">${sve.map(t => `<div class="red"><i>${R.stiklir}</i>${t}</div>`).join('')}</div>
+  <div class="aps" style="left:604px;top:306px">${R.telefon('t-pocetna', 520)}</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

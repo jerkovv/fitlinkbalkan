@@ -1,0 +1,41 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 08: naslov gore preko cele sirine, ispod krupan kadar DONJE polovine telefona.
+   Telefon je pravi ekran; gornji deo (sat 9:41) ostaje iznad prozora i topi se u pozadinu mekom maskom,
+   pa kartica uzivo dobija svu velicinu. Telefon se zavrsava iznad dugmeta. */
+.o08 .nas{font-size:90px;line-height:1.07}
+.o08 .kadar{position:absolute;left:0;top:534px;width:1080px;height:816px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) 32px,#000 76px);mask-image:linear-gradient(180deg,transparent 0,rgba(0,0,0,.3) 32px,#000 76px)}
+.o08 .kadar .tel{position:absolute}
+/* isti snimak ekrana u punoj rezoluciji (1206 px) preko pojasa sa karticom uzivo, da kartica na ovom uvecanju ostane ostra;
+   ivice pojasa su meko stopljene, okvir telefona i ostatak ekrana ostaju iz R.telefon */
+.o08 .ostro{position:absolute;display:block;height:auto;
+  -webkit-mask-image:linear-gradient(180deg,transparent 63.6%,#000 66%,#000 87.6%,transparent 90%),linear-gradient(90deg,transparent .9%,#000 2.9%,#000 97.1%,transparent 99.1%);
+  mask-image:linear-gradient(180deg,transparent 63.6%,#000 66%,#000 87.6%,transparent 90%),linear-gradient(90deg,transparent .9%,#000 2.9%,#000 97.1%,transparent 99.1%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}
+</style>
+</head><body><script>
+// telefon: slika 760x1543; kartica uzivo je na 1045..1292 px slike, dno telefona na 1543
+// ekran unutar okvira: 678 x 1474 px slike, pomeren (42, 36.5)
+const W = 850, S = W / 760, DNO = 1172, TOP = DNO - 1543 * S, KADAR = 534, LEVO = (1080 - W) / 2;
+const r = R.platno({ sjaj: [[540, 1010, 1120]] });
+r.classList.add('o08');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:140px;width:936px">
+    <div class="nad">Na iPhone-u</div>
+    <div class="nas" style="margin-top:14px">Vidiš <em>puls svih</em><br>i na zaključanom<br>telefonu</div>
+  </div>
+  <div class="kadar">${R.telefon('zakljucan-ekran', W, `left:${LEVO}px;top:${TOP - KADAR}px`)}
+    <img class="ostro" src="../../../motion/zajednicko/ekrani-hd/zakljucan-ekran.png" style="left:${LEVO + 42 * S}px;top:${TOP - KADAR + 36.5 * S}px;width:${678 * S}px" alt=""></div>
+  <div class="aps pod" style="left:72px;top:478px;width:936px;font-size:33px;white-space:nowrap">Telefon ostaje na klupi, a ti gledaš vežbače</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

@@ -1,0 +1,45 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<script src="../osnova/znaci.js"></script>
+<style>
+/* 24: tipografski oglas. Levo precrtano ono sto trener danas koristi, desno ono sto to menja u aplikaciji. */
+.o24 .nas{font-size:98px;line-height:1.05;white-space:nowrap}
+.o24 .kol{position:absolute;top:440px;font-size:21px;font-weight:600;letter-spacing:2.6px;text-transform:uppercase}
+.o24 .red{position:absolute;left:72px;right:72px;height:112px;display:flex;align-items:center;border-top:1px solid rgba(236,228,255,.1)}
+.o24 .levo{width:430px;display:flex;align-items:center;gap:18px}
+.o24 .papir{flex:none;width:50px;height:50px;border-radius:12px;background:#F3EEE2;position:relative;overflow:hidden}
+.o24 .papir::before{content:"";position:absolute;left:10px;right:10px;top:12px;bottom:10px;background:repeating-linear-gradient(180deg,#8FA0CF 0 2px,transparent 2px 8px)}
+.o24 .staro{font-size:32px;font-weight:400;color:#B9B2C9;white-space:nowrap;text-decoration:line-through;text-decoration-color:#FF6B61;text-decoration-thickness:2px}
+.o24 .novo{display:flex;align-items:center;gap:20px;font-size:35px;font-weight:600;letter-spacing:-.015em;color:#F6F3FB;white-space:nowrap}
+.o24 .novo i{flex:none;width:42px;height:42px;border-radius:21px;background:rgba(61,220,151,.14);display:grid;place-items:center}
+.o24 .novo i svg{width:23px;height:23px}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[1160, 1240, 1000], [-120, 60, 620, 'slabo']] });
+r.classList.add('o24');
+const papir = '<div class="papir"></div>';
+const parovi = [
+  [papir, 'Sveska za termine', 'Kalendar i rezervacije'],
+  [R.obican('tabela', 50), 'Excel za uplate', 'Članarine i finansije'],
+  [R.obican('dokument', 50), 'PDF sa programom', 'Program u aplikaciji'],
+  [R.obican('poruke', 50), '“Jesi li uplatio?”', 'Podsetnik stiže sam'],
+  [papir, 'Papir za kilažu', 'Serije i kilaža upisane'],
+  [R.obican('tabela', 50), 'Tabela za ishranu', 'Plan ishrane do grama'],
+];
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:150px;width:936px">
+    <div class="nas">Šest stvari manje<br><em>Jedna aplikacija</em></div>
+  </div>
+  <div class="kol" style="left:72px;color:#8A83A0">Do sada</div>
+  <div class="kol" style="left:502px;color:#C4A2FF">U aplikaciji</div>
+  ${parovi.map(([z, a, b], i) => `<div class="red" style="top:${486 + i * 112}px"><div class="levo">${z}<div class="staro">${a}</div></div><div class="novo"><i>${R.stiklir}</i>${b}</div></div>`).join('')}
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

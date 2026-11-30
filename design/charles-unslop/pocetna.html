@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FitLink - Vidiš ko trenira, dok trenira</title>
+<!-- Mockup po skill-u charles-unslop (Charles Liu, prema unslop od Damir Sokolovsky @heydamir, CC BY 4.0). Samo prikaz. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dno:#0B0A10; --pozadina:#0F0D15; --kartica:#15121C; --podignuto:#1F1B28; --vise:#2A2535;
+    --linija:rgba(236,228,255,.08);
+    --t1:#F6F3FB; --t2:#B9B2C9; --t3:#8A83A0;
+    --ljub:#7C3AED; --ljub-t:#C4A2FF;
+    --z1:#5B8DEF; --z2:#4CC38A; --z3:#E8C547; --z4:#EE8A3C; --z5:#E5484D;
+    --kriva:cubic-bezier(.22,1,.36,1);
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--pozadina);color:var(--t1);font:400 16px/1.55 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--ljub-t);outline-offset:3px;border-radius:6px}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  .omot{max-width:1240px;margin:0 auto;padding:0 32px}
+
+  /* Navigacija */
+  .nav{display:flex;align-items:center;gap:32px;height:64px}
+  .znak{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+  .znak svg{width:28px;height:18px;fill:var(--t1)}
+  .nav ul{display:flex;gap:28px;list-style:none;margin-left:16px}
+  .nav ul a{font-size:15px;color:var(--t2);transition:color .15s var(--kriva)}
+  .nav ul a:hover{color:var(--t1)}
+  .nav .desno{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:15px}
+  .nav .desno a:first-child{color:var(--t2)}
+  .dugme{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 20px;border-radius:6px;background:var(--ljub);color:#fff;font-weight:500;font-size:15px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14);transition:background .15s var(--kriva),transform .12s var(--kriva)}
+  .dugme:hover{background:#6D2FDB}
+  .dugme:active{transform:scale(.98)}
+  .dugme.malo{height:36px;padding:0 16px}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding:88px 0 112px}
+  h1{font-weight:500;font-size:64px;line-height:1.04;letter-spacing:-.03em}
+  .uvod p{margin-top:24px;max-width:30rem;font-size:19px;line-height:1.55;color:var(--t2)}
+  .akcija{display:flex;align-items:center;gap:16px;margin-top:36px}
+  .akcija span{font-size:14px;color:var(--t3)}
+
+  /* Moment: spisak uzivo */
+  .uzivo{background:var(--kartica);border:1px solid var(--linija);border-radius:16px;padding:8px}
+  .uzivo-vrh{display:flex;align-items:baseline;justify-content:space-between;padding:16px 16px 12px}
+  .uzivo-vrh h2{font-size:15px;font-weight:500}
+  .uzivo-vrh h2 i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--z2);margin-right:10px;vertical-align:1px;animation:ziv 2s var(--kriva) infinite}
+  @keyframes ziv{50%{opacity:.35}}
+  .uzivo-vrh span{font-size:13px;color:var(--t3)}
+  .kolone,.red{display:grid;grid-template-columns:minmax(0,1fr) 132px 72px 56px;align-items:center;gap:16px;padding:0 16px}
+  .kolone{height:28px;font-size:12px;color:var(--t3)}
+  .kolone span:nth-child(n+2){text-align:right}
+  .red{height:72px;border-radius:8px;transition:background .3s var(--kriva),opacity .4s var(--kriva)}
+  .red:hover{background:var(--podignuto)}
+  .ko b{display:block;font-weight:500;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ko small{display:block;font-size:13px;color:var(--t3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .puls{display:flex;align-items:center;justify-content:flex-end;gap:12px}
+  .puls .bpm{font-size:24px;font-weight:500;width:3ch;text-align:right}
+  .traka{display:grid;grid-template-columns:repeat(5,5px);gap:3px;height:22px;align-items:end}
+  .traka i{display:block;width:5px;border-radius:1px;background:var(--vise);transition:background .25s var(--kriva)}
+  .traka i:nth-child(1){height:8px}.traka i:nth-child(2){height:11px}.traka i:nth-child(3){height:14px}.traka i:nth-child(4){height:18px}.traka i:nth-child(5){height:22px}
+  .kcal{text-align:right;font-size:24px;font-weight:500}
+  .min{text-align:right;font-size:17px;color:var(--t2)}
+  .red.gotov .bpm,.red.gotov .kcal{color:var(--t3)}
+  .red.gotov .traka{opacity:.35}
+  .uzivo-dno{padding:12px 16px 14px;font-size:13px;color:var(--t3)}
+
+  /* Sekcije */
+  section{padding:104px 0;border-top:1px solid var(--linija)}
+  .sek{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px}
+  h2.nas{font-weight:500;font-size:40px;line-height:1.1;letter-spacing:-.02em}
+  .tekst{font-size:17px;color:var(--t2);max-width:36rem}
+  .tekst + .tekst{margin-top:16px}
+  .tekst b{color:var(--t1);font-weight:500}
+
+  /* Termini: nedelja */
+  .nedelja{margin-top:40px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+  .dan{background:var(--kartica);border-radius:12px;padding:12px;min-height:220px}
+  .dan h3{font-size:13px;font-weight:500;color:var(--t2);margin-bottom:12px}
+  .termin{background:var(--podignuto);border-radius:6px;padding:8px 10px;margin-bottom:6px}
+  .termin b{display:block;font-size:13px;font-weight:500}
+  .termin span{font-size:12px;color:var(--t3)}
+  .termin.pun span{color:var(--ljub-t)}
+
+  /* Clanarine: spisak uplata */
+  .uplate{margin-top:40px;background:var(--kartica);border-radius:16px;padding:8px}
+  .uplata{display:grid;grid-template-columns:minmax(0,1fr) 140px 96px 120px;gap:16px;align-items:center;height:56px;padding:0 16px;border-radius:8px}
+  .uplata:hover{background:var(--podignuto)}
+  .uplata b{font-weight:500;font-size:15px}
+  .uplata span{font-size:14px;color:var(--t2)}
+  .uplata .iznos{text-align:right;font-size:15px}
+  .uplata .stanje{text-align:right;font-size:13px}
+  .stanje.ne{color:var(--z4)}
+  .stanje.da{color:var(--z2)}
+  .stanje.ceka{color:var(--t3)}
+  .prihod{display:flex;gap:48px;margin-top:32px}
+  .prihod div span{display:block;font-size:13px;color:var(--t3)}
+  .prihod div b{display:block;font-size:32px;font-weight:500;margin-top:4px}
+  .prihod div small{font-size:13px;color:var(--t2)}
+
+  /* Spisak tacaka bez kartica */
+  .tacke{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;list-style:none}
+  .tacke b{display:block;font-weight:500;font-size:16px}
+  .tacke span{display:block;margin-top:4px;font-size:15px;color:var(--t2)}
+
+  .broj{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:96px;line-height:1;letter-spacing:-.04em;font-weight:500;margin-top:40px}
+  .broj + p{margin-top:12px}
+
+  /* Cena */
+  .cene{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:40px}
+  .cena{background:var(--kartica);border-radius:16px;padding:28px}
+  .cena.god{background:var(--podignuto)}
+  .cena h3{font-size:15px;font-weight:500;color:var(--t2)}
+  .cena .iznos{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:48px;font-weight:500;margin-top:12px;letter-spacing:-.02em}
+  .cena .iznos small{font-size:16px;color:var(--t3);letter-spacing:0;margin-left:6px}
+  .cena p{font-size:15px;color:var(--t2);margin-top:12px;max-width:26rem}
+  .cena .dugme{margin-top:28px}
+
+  footer{border-top:1px solid var(--linija);padding:40px 0 56px;font-size:14px;color:var(--t3)}
+  footer .omot{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+  footer a:hover{color:var(--t1)}
+  footer .levo{margin-right:auto}
+
+  @media (max-width: 1000px){
+    .hero,.sek,.cene{grid-template-columns:1fr}
+    .hero{padding:48px 0 80px;gap:40px}
+    h1{font-size:44px}
+    .nav ul{display:none}
+    .nedelja{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .nedelja .dan:nth-child(n+4){display:none}
+  }
+  @media (max-width: 640px){
+    .omot{padding:0 16px}
+    h1{font-size:38px}
+    h2.nas{font-size:30px}
+    section{padding:72px 0}
+    .kolone,.red{grid-template-columns:minmax(0,1fr) 104px 52px;gap:10px;padding:0 10px}
+    .kolone span:nth-child(4),.red .min{display:none}
+    .puls .bpm,.kcal{font-size:20px}
+    .uplata{grid-template-columns:minmax(0,1fr) 84px;height:60px}
+    .uplata span,.uplata .iznos{display:none}
+    .tacke{grid-template-columns:1fr}
+    .nedelja{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .nedelja .dan:nth-child(n+3){display:none}
+    .broj{font-size:72px}
+    .prihod{gap:28px;flex-wrap:wrap}
+    .nav .desno a:first-child{display:none}
+  }
+  @media (prefers-reduced-motion: reduce){ .uzivo-vrh h2 i{animation:none} *{transition:none!important} }
+</style>
+</head>
+<body>
+
+<header class="omot nav">
+  <a class="znak" href="#" aria-label="FitLink, početak">
+    <svg viewBox="0 0 828 518" aria-hidden="true"><path d="M662.2.44l-142.2,81.41v76.48l117.57-67.31,99.98,174.63-255.11,146.05c-10.34,5.92-19.44,1.930-22.88-.06-3.43-1.99-11.42-7.91-11.42-19.82v-36.17s198.53-113.66,198.53-113.66l-32.97-57.6-165.59,94.8-.02-79.69.05-.03v-76.48l-.09.05c-.61-31.48-17.15-59.58-44.49-75.43-27.86-16.15-61.18-16.24-89.13-.24L0,227.37l165.92,289.83,150.04-85.9v-76.48l-125.42,71.8-99.98-174.63L347.39,104.97c10.34-5.92,19.44-1.93,22.87.06,3.43,1.99,11.42,7.91,11.42,19.82v36.17s-189.19,108.31-189.19,108.31l32.97,57.6,156.25-89.45.02,79.69-.23.13v76.48l.27-.15c.61,31.480,17.15,59.58,44.49,75.43,27.86,16.15,61.18,16.24,89.13.24l312.71-179.02L662.2.44Z"/></svg>
+    FitLink
+  </a>
+  <ul>
+    <li><a href="#uzivo">Uživo</a></li>
+    <li><a href="#termini">Termini</a></li>
+    <li><a href="#clanarine">Članarine</a></li>
+    <li><a href="#vezbaci">Za vežbače</a></li>
+    <li><a href="#cena">Cena</a></li>
+  </ul>
+  <div class="desno">
+    <a href="/login">Prijavi se</a>
+    <a class="dugme malo" href="#cena">Počni besplatno</a>
+  </div>
+</header>
+
+<main>
+  <div class="omot hero">
+    <div class="uvod">
+      <h1>Vidiš ko trenira, dok trenira</h1>
+      <p>Aplikacija za personalne trenere i njihove vežbače: puls i kalorije uživo, termini, članarine, programi i ishrana, na telefonu, satu i računaru.</p>
+      <div class="akcija">
+        <a class="dugme" href="#cena">Počni besplatno</a>
+        <span>30 dana, bez kartice</span>
+      </div>
+    </div>
+
+    <div class="uzivo" id="uzivo" aria-label="Primer: ekran Uživo kod trenera">
+      <div class="uzivo-vrh">
+        <h2><i aria-hidden="true"></i>Uživo</h2>
+        <span class="num" id="sat">18:42</span>
+      </div>
+      <div class="kolone" aria-hidden="true"><span>Vežbač</span><span>Puls i zona</span><span>kcal</span><span>min</span></div>
+      <div id="spisak"></div>
+      <p class="uzivo-dno" id="dno">4 vežbača trenira sada</p>
+    </div>
+  </div>
+
+  <section id="termini">
+    <div class="omot sek">
+      <h2 class="nas">Termini se popune sami</h2>
+      <div>
+        <p class="tekst">Individualni, mala grupa ili grupni, svaki sa svojim kapacitetom. Klijenti rezervišu sami, a kad neko otkaže, <b>lista čekanja popuni mesto</b>.</p>
+        <p class="tekst">Otkazni rok određuješ ti, a kasno otkazivanje se računa kao trening. Klijente bez aplikacije i goste upisuješ sam.</p>
+        <div class="nedelja" aria-label="Primer nedelje sa terminima">
+          <div class="dan"><h3>Pon 10.</h3>
+            <div class="termin"><b class="num">07:00</b><span>Individualni, Marko</span></div>
+            <div class="termin pun"><b class="num">18:00</b><span>Mala grupa 4 od 4</span></div>
+            <div class="termin"><b class="num">19:30</b><span>Individualni, Ana</span></div>
+          </div>
+          <div class="dan"><h3>Uto 11.</h3>
+            <div class="termin"><b class="num">08:00</b><span>Mala grupa 2 od 4</span></div>
+            <div class="termin pun"><b class="num">18:00</b><span>Grupni 10 od 10, 2 čekaju</span></div>
+          </div>
+          <div class="dan"><h3>Sre 12.</h3>
+            <div class="termin"><b class="num">07:00</b><span>Individualni, Marko</span></div>
+            <div class="termin"><b class="num">17:00</b><span>Gost, upisan ručno</span></div>
+            <div class="termin pun"><b class="num">18:00</b><span>Mala grupa 4 od 4</span></div>
+          </div>
+          <div class="dan"><h3>Čet 13.</h3>
+            <div class="termin"><b class="num">08:00</b><span>Mala grupa 3 od 4</span></div>
+            <div class="termin"><b class="num">19:30</b><span>Individualni, Ana</span></div>
+          </div>
+          <div class="dan"><h3>Pet 14.</h3>
+            <div class="termin pun"><b class="num">18:00</b><span>Grupni 10 od 10</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clanarine">
+    <div class="omot sek">
+      <h2 class="nas">Članarina u dva klika</h2>
+      <div>
+        <p class="tekst">Paketi na mesec ili na broj treninga. Klijent pošalje zahtev, ti potvrdiš kešom ili na račun, ili ga vodiš kao neplaćenog dok novac ne stigne.</p>
+        <p class="tekst">Klijent ima uplatnicu sa IPS QR kodom i podsetnik 3 dana pre isteka, na dan isteka i kad potroši paket.</p>
+        <div class="uplate" aria-label="Primer spiska članarina">
+          <div class="uplata"><b>Ana Đorđević</b><span>12 treninga</span><span class="iznos num">8.000 RSD</span><span class="stanje ne">Nije plaćeno</span></div>
+          <div class="uplata"><b>Marko Pavlović</b><span>Mesečni, keš</span><span class="iznos num">6.500 RSD</span><span class="stanje da">Plaćeno 3. nov</span></div>
+          <div class="uplata"><b>Teodora Ristić</b><span>8 treninga, račun</span><span class="iznos num">5.600 RSD</span><span class="stanje ceka">Čeka potvrdu</span></div>
+          <div class="uplata"><b>Luka Simić</b><span>Mesečni, račun</span><span class="iznos num">6.500 RSD</span><span class="stanje da">Plaćeno 1. nov</span></div>
+        </div>
+        <div class="prihod">
+          <div><span>Prihod u oktobru</span><b class="num">142.300 RSD</b><small class="num">+9% u odnosu na septembar</small></div>
+          <div><span>Nije platilo</span><b class="num">3</b><small>klijenta</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="klijenti">
+    <div class="omot sek">
+      <h2 class="nas">Svi klijenti, jedan spisak</h2>
+      <div>
+        <p class="tekst">Ko je aktivan, kome uskoro ističe članarina i ko je istekao. Novi klijent ulazi sa tvojim kodom i odmah je na spisku.</p>
+        <ul class="tacke">
+          <li><b>Ko redovno trenira</b><span>Redovni, oni koji su usporili i oni koji su nestali.</span></li>
+          <li><b>Javi se posle 14 dana</b><span>Podsetnik za one koji nisu trenirali dve nedelje, sa porukom na dodir.</span></li>
+          <li><b>Povrede i beleške</b><span>Ono što moraš da znaš pre prve serije.</span></li>
+          <li><b>Program, ishrana, članarina</b><span>Šta mu je dodeljeno, uz izmenu jednim dodirom.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="programi">
+    <div class="omot sek">
+      <h2 class="nas">Program sastaviš jednom</h2>
+      <div>
+        <p class="tekst">Po danima, sa vežbama, serijama, ponavljanjima i ciljnom kilažom. Sačuvaš ga kao šablon i dodeliš bilo kom klijentu jednim dodirom. Zagrevanje i drop set, a za bučice kilaža po ruci.</p>
+        <p class="broj">4.699</p>
+        <p class="tekst">vežbi u biblioteci, svaka sa animacijom pokreta i označenom mišićnom grupom.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="ishrana">
+    <div class="omot sek">
+      <h2 class="nas">Plan ishrane do grama</h2>
+      <div>
+        <p class="tekst">Obroci po satnici, poseban plan za dan treninga i dan odmora. Kalorije i makroi se računaju sami dok kucaš.</p>
+        <p class="tekst">Više od 1.000 namirnica, u gramima ili na komad. Klijent upisuje obroke i vidi koliko mu je ostalo kalorija, proteina, ugljenih hidrata i masti.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sat">
+    <div class="omot sek">
+      <h2 class="nas">FitLink i na Apple Watch-u</h2>
+      <div>
+        <p class="tekst">Trener na satu vidi ko trenira, sa pulsom i kalorijama, i šalje poruku usred serije. Vežbač na satu vodi serije, pauzu i zone, a trening se čuva u Apple Health.</p>
+        <p class="tekst">Puls stiže i sa Bluetooth trake ili sata koji šalje puls: Polar, Garmin, Huawei. Trening radi i bez uređaja.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="vezbaci">
+    <div class="omot sek">
+      <h2 class="nas">Za vežbače, uvek besplatno</h2>
+      <div>
+        <p class="tekst">Vežbač ulazi kodom svog trenera i ne plaća ništa. Na prvom ekranu ima sve za danas: trening, ishranu, termin i članarinu.</p>
+        <p class="tekst">Kilaža i ponavljanja idu na brojčaniku, pauza odbrojava sama, a posle treninga stiže pregled: volumen, prosečan i maksimalan puls i vreme po zonama.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cena">
+    <div class="omot sek">
+      <h2 class="nas">Jedna cena, svi tvoji vežbači</h2>
+      <div>
+        <p class="tekst">Neograničen broj vežbača. Prvih 30 dana besplatno, bez kartice.</p>
+        <div class="cene">
+          <div class="cena">
+            <h3>Mesečno</h3>
+            <p class="iznos">49 EUR<small>mesečno</small></p>
+            <p>Otkazuješ kad hoćeš.</p>
+            <a class="dugme" href="https://apps.apple.com/rs/app/fitlink-trener-i-ve%C5%BEba%C4%8Di/id6766111046">Počni besplatno</a>
+          </div>
+          <div class="cena god">
+            <h3>Godišnje</h3>
+            <p class="iznos">349 EUR<small>godišnje</small></p>
+            <p>Oko 29 EUR mesečno, 239 EUR manje nego mesečno. Uz fakturu za firmu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="omot">
+    <span class="levo">© 2026 FitLink</span>
+    <a href="mailto:info@fitlink.rs">info@fitlink.rs</a>
+    <a href="/privatnost">Privatnost</a>
+    <a href="/uslovi">Uslovi</a>
+  </div>
+</footer>
+
+<script>
+  // Primer ekrana Uživo: puls kuca, crtice zone se pale, jedan vežbač završi trening.
+  const MAX = 190;
+  const vezbaci = [
+    { ime:'Milica Stanković', sta:'Čučanj, serija 3 od 4', uredjaj:'Apple Watch 64%', bpm:156, kcal:312, min:34 },
+    { ime:'Nemanja Ilić', sta:'Odmor 0:48', uredjaj:'Polar H10', bpm:118, kcal:276, min:29 },
+    { ime:'Jovana Petrović', sta:'Mrtvo dizanje, serija 2 od 3', uredjaj:'Apple Watch 81%', bpm:171, kcal:198, min:22 },
+    { ime:'Stefan Marković', sta:'Istezanje', uredjaj:'Garmin', bpm:104, kcal:386, min:47 }
+  ];
+  const zona = b => { const p=b/MAX; return p<.6?1:p<.7?2:p<.8?3:p<.9?4:5; };
+  const boje = ['--z1','--z2','--z3','--z4','--z5'];
+  const spisak = document.getElementById('spisak');
+  const redovi = vezbaci.map(v => {
+    const r = document.createElement('div'); r.className='red';
+    r.innerHTML = `<div class="ko"><b>${v.ime}</b><small>${v.sta}</small></div>
+      <div class="puls"><span class="traka" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="bpm num"></span></div>
+      <span class="kcal num"></span><span class="min num"></span>`;
+    spisak.appendChild(r); return r;
+  });
+  function crtaj(i){
+    const v=vezbaci[i], r=redovi[i], z=zona(v.bpm);
+    r.querySelector('.bpm').textContent = v.gotov ? '' : v.bpm;
+    r.querySelector('.kcal').textContent = v.kcal;
+    r.querySelector('.min').textContent = v.min;
+    r.querySelectorAll('.traka i').forEach((c,k)=>{ c.style.background = (!v.gotov && k<z) ? `var(${boje[z-1]})` : ''; });
+    r.querySelector('.bpm').setAttribute('aria-label', v.gotov ? '' : `${v.bpm} otkucaja, zona ${z}`);
+  }
+  vezbaci.forEach((_,i)=>crtaj(i));
+
+  const tiho = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let korak = 0;
+  if(!tiho) setInterval(()=>{
+    korak++;
+    vezbaci.forEach((v,i)=>{
+      if(v.gotov) return;
+      const cilj = [158,122,172,100][i];
+      v.bpm = Math.round(Math.max(88, Math.min(186, v.bpm + (cilj - v.bpm)*0.15 + (Math.random()*6-3))));
+      if(korak % 4 === i % 4) v.kcal += 1;
+      crtaj(i);
+    });
+    if(korak === 9){
+      const v = vezbaci[3]; v.gotov = true;
+      redovi[3].classList.add('gotov');
+      redovi[3].querySelector('small').textContent = 'Završio, pregled je poslat';
+      crtaj(3);
+      document.getElementById('dno').textContent = '3 vežbača trenira sada, Stefan je završio';
+    }
+  }, 1000);
+</script>
+</body>
+</html>

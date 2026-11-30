@@ -1,0 +1,25 @@
+{
+ "napomena": "Opcije koje vlasnik NE želi na slajdovima. Ključ je 'odeljak naziv' iz sve-opcije.md. Dodavati samo po izričitom pravilu.",
+ "opcije": {
+  "2.1 Imam trenerov kod": "Lični kod trenera se ne vidi ni na jednom ekranu, koristi se pozivnica mejlom",
+  "2.1 Poveži se sa trenerom": "Deo toka sa ličnim kodom trenera",
+  "2.8 Ishrana je zaključana": "Brana pretplate se ne prikazuje",
+  "2.10 Zaključan pristup": "Brana pretplate se ne prikazuje",
+  "7.5 Nemaš aktivnu pretplatu": "Brana pretplate se ne prikazuje",
+  "7.5 Zaključane radnje": "Brana pretplate se ne prikazuje",
+  "7.5 Trener je neaktivan": "Brana pretplate se ne prikazuje"
+ },
+ "slike": {
+  "05-t-vezbaci.webp": "Isti spisak kao 05-t-redovnost, ali sa drugim brojevima redovnosti, pa bi se dva ekrana na istom slajdu razlikovala",
+  "09-t-zdravlje.webp": "Ekran je dole prazan, koristi se isečak sa četiri brojke (obrada/09-t-zdravlje-kartice.webp)",
+  "09-a-fotografije.webp": "Demo koristi ilustracije vežbi umesto fotografija tela",
+  "32-t-pre-posle.webp": "Pre i posle koristi istu demo fotografiju dva puta",
+  "32-t-izgled.webp": "Pregled kartice je ista demo fotografija, koristi se samo isečak sa izborom stila (obrada/32-t-izgled-polja.webp)",
+  "32-t-potpis.webp": "Pregled kartice je ista demo fotografija, koristi se samo isečak sa poljima potpisa (obrada/32-t-potpis-polja.webp)",
+  "50-a-fotografije.webp": "Demo koristi ilustracije vežbi umesto fotografija tela, koristi se samo isečak bez slike (obrada/50-i-podeli.webp)",
+  "50-a-fotka.webp": "Demo koristi ilustraciju vežbe umesto fotografije tela, koristi se samo isečak sa prekidačem (obrada/50-i-privatno.webp)",
+  "94-s-istekla.webp": "Na ekranu je katanac i poruka da je sve zaključano, a brana pretplate se ne prikazuje. Stanje je navedeno rečima na slajdu 94",
+  "94-s-proba-istekla.webp": "Na ekranu je katanac i poruka da je sve zaključano, a brana pretplate se ne prikazuje. Stanje je navedeno rečima na slajdu 94",
+  "97-s-zaboravljena.webp": "Ista zaboravljena lozinka kao na telefonu, a na slajdu 97 je telefon"
+ }
+}

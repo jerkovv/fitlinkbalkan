@@ -1,0 +1,30 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* brojka nosi oglas: italik 700 kao brojke u aplikaciji, preko cele sirine */
+.b11{font-size:352px;letter-spacing:-.045em;white-space:nowrap}
+/* snimak: Chrome crta u prozoru visokom 1263 px, a slika je 1350; plocice ispod y=1280 nekad ostanu prazne.
+   Sloj pomeren 30 px navise drzi poslednji red plocica u vidnom polju, pa se dno uvek iscrta. Izgled je isti. */
+body{position:absolute;left:0;top:-30px;width:1080px;height:1380px;will-change:transform}
+#r{top:30px}
+</style>
+</head><body><script>
+// 11: brojka 4.699 preko cele sirine, ostatak naslova u jednom redu iste sirine ispod nje, telefon sa bibliotekom nagnut dole desno
+const r = R.platno({ sjaj: [[1010, 1330, 1000], [-260, 360, 760, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:66px;top:176px">
+    <div class="broj b11">4.699</div>
+  </div>
+  <div class="aps nas" style="left:72px;top:512px;font-size:106px;line-height:1.02;white-space:nowrap">vežbi sa snimkom</div>
+  <div class="aps pod" style="left:72px;top:676px;width:480px;font-size:44px;line-height:1.34;white-space:nowrap">Klijent vidi kako<br>se vežba radi i kad<br>nisi pored njega</div>
+  <div class="aps" style="left:575px;top:696px;transform:rotate(-5deg);transform-origin:50% 0">${R.telefon('t-biblioteka', 670)}</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

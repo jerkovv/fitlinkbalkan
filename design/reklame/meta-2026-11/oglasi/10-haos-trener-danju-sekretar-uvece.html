@@ -1,0 +1,37 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 10: pre i posle. Gore nabacana gomila (sveska, tabela, poruke): krupna, zatamnjena, zarotirana, tabela izlazi iz kadra gore desno.
+   Preko nje JEDNA kartica iz aplikacije u punoj boji (zbir na cekanju) sa jedinim izvorom svetla. Naslov je ispod, cist. */
+.gomila{position:absolute;left:0;top:0;width:1080px;height:800px}
+.gomila>div{position:absolute;filter:brightness(.5) saturate(.62)}
+/* poruke su vec tamne: manje zatamnjenje, da se plocica ne stopi sa pozadinom */
+.gomila>.por{filter:brightness(.82) saturate(.7)}
+/* sjaj zbira je na omotacu bez zoom-a (senka unutar zoom-a se u snimku sece na kvadrate) */
+#zb{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)!important}
+.zbir-sjaj{box-shadow:0 30px 60px rgba(5,4,8,.75),0 18px 60px rgba(139,61,235,.5),0 6px 22px rgba(139,61,235,.3)}
+</style>
+</head><body><script>
+const Z = 1.8;
+const r = R.platno({ sjaj: [[-40, 520, 860]] });
+r.insertAdjacentHTML('beforeend', `
+  <div class="gomila">
+    <div style="left:104px;top:148px;transform:rotate(-8deg)">${HAOS.sveska(400)}</div>
+    <div style="left:452px;top:84px;transform:rotate(6deg)">${HAOS.tabela(620)}</div>
+    <div class="por" style="left:712px;top:462px;transform:rotate(-4deg)">${HAOS.poruke(356)}</div>
+  </div>
+  ${R.zaglavlje('')}
+  ${R.kartica(FK.zbir('zb'), { x: 72, y: 448, z: Z, stil: `border-radius:${30 * Z}px` }).replace('class="kar"', 'class="kar zbir-sjaj"')}
+  <div class="aps" style="left:72px;top:800px;width:936px">
+    <div class="nas" style="font-size:112px">Trener danju,<br><em>sekretar uveče</em></div>
+    <div class="pod" style="margin-top:26px;white-space:nowrap">Sveska, poruke i tabela staju u jednu aplikaciju</div>
+  </div>
+  ${R.dno()}
+`);
+R.gotovo(() => FK.zbirAnim('zb', 1));
+</script></body></html>

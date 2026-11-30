@@ -1,0 +1,505 @@
+{
+ "naziv": "Sat",
+ "uloga": "Apple Watch",
+ "uloga_klasa": "n",
+ "podela": {
+  "nadnaslov": "Treći deo",
+  "naslov": "Trening\n*sa ruke*",
+  "uvod": "Na Apple Watch-u radi cela aplikacija, i za vežbača i za trenera. Sat radi uz iPhone.",
+  "teme": [
+   "Sat vežbača: serija i odmor",
+   "Četiri prikaza napora",
+   "Poruka trenera na ruci",
+   "Sat trenera: ko trenira",
+   "Dan u sali na satu"
+  ],
+  "ekrani": [
+   {
+    "vrsta": "sat",
+    "slika": "59-s-t-uzivo.webp",
+    "w": 300,
+    "poz": "left:0;top:300px;z-index:1;"
+   },
+   {
+    "vrsta": "sat",
+    "slika": "57-s-prsten.webp",
+    "w": 300,
+    "poz": "left:520px;top:300px;z-index:1;"
+   },
+   {
+    "vrsta": "sat",
+    "slika": "56-s-set.webp",
+    "w": 400,
+    "poz": "left:210px;top:236px;z-index:2;"
+   }
+  ],
+  "beleske": "Treći deo je sat. Klijent ne mora da vadi telefon, a trener vidi ko trenira i sa svoje ruke."
+ },
+ "slajdovi": [
+  {
+   "broj": 55,
+   "id": "s-pocetak",
+   "raspored": "satovi",
+   "oznaka": "Sat vežbača",
+   "naslov": "Sat sam preuzme nalog *i trening kreće*",
+   "uvod": "Klijent se prijavi samo na iPhone-u. Sat i telefon zatim vode isti trening, pa može da pređe s jednog na drugi.",
+   "ekrani": [
+    {
+     "slika": "55-s-nalog.webp",
+     "natpis": "Prijava sa telefona",
+     "opis": "Sat sam preuzme nalog.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "55-s-pocetni.webp",
+     "natpis": "Sledeći trening",
+     "opis": "I da li je sat povezan.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "55-s-izbor.webp",
+     "natpis": "Izbor treninga",
+     "opis": "Dan programa ili slobodan.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "55-s-pokretanje.webp",
+     "natpis": "Pokrećem",
+     "opis": "Kratak ekran, pa trening teče.",
+     "vrsta": "sat",
+     "w": 420
+    }
+   ],
+   "pokriva": {
+    "3.1": {
+     "Početni ekran na satu": "Sledeći trening",
+     "Uloguj se na iPhone-u": "Prijava sa telefona",
+     "Izbor treninga": "Izbor treninga",
+     "Pokrećem": "Pokrećem",
+     "Jedan trening, dva uređaja": "isti trening"
+    }
+   },
+   "beleske": "Na satu nema kucanja lozinke. Klijent se prijavi na iPhone-u, a Apple Watch sam preuzme nalog. Na satu vidi sledeći trening, izabere ga i krene. Sat i telefon vode isti trening, pa može slobodno da pređe s jednog na drugi."
+  },
+  {
+   "broj": 56,
+   "id": "s-serija",
+   "raspored": "scena",
+   "oznaka": "Sat vežbača",
+   "naslov": "Cela serija *sa ruke*",
+   "tacke": [
+    {
+     "naslov": "Vežba, serija, kilaža",
+     "tekst": "Sve što treba za sledeću seriju, bez vađenja telefona."
+    },
+    {
+     "naslov": "Brojčanik na satu",
+     "tekst": "Kilaža i ponavljanja se unose velikim tasterima. Kod bučica se upisuje težina po ruci."
+    },
+    {
+     "naslov": "Superset i kardio",
+     "tekst": "Sat vodi kroz spojene vežbe, a minuti se podešavaju krunom."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Broj ukucan na telefonu odmah se vidi na satu"
+    ]
+   },
+   "ekrani": [
+    {
+     "slika": "v-56-s-set.webp",
+     "natpis": "Serija",
+     "vrsta": "sat",
+     "w": 480,
+     "poz": "left:0;top:176px;"
+    },
+    {
+     "slika": "56-s-brojcanik.webp",
+     "natpis": "Brojčanik",
+     "vrsta": "sat",
+     "w": 290,
+     "poz": "left:530px;top:18px;"
+    },
+    {
+     "slika": "56-s-superset.webp",
+     "natpis": "Superset",
+     "vrsta": "sat",
+     "w": 290,
+     "poz": "left:830px;top:18px;"
+    },
+    {
+     "slika": "v-56-s-kardio.webp",
+     "natpis": "Kardio",
+     "vrsta": "sat",
+     "w": 290,
+     "poz": "left:680px;top:462px;"
+    }
+   ],
+   "pokriva": {
+    "3.1": {
+     "Serija na satu": "Vežba, serija, kilaža",
+     "Brojčanik na satu": "Brojčanik na satu",
+     "2× kg na satu": "težina po ruci",
+     "Superset na satu": "spojene vežbe",
+     "Kardio na satu": "krunom",
+     "Nacrt serije sa telefona": "ukucan na telefonu"
+    }
+   },
+   "beleske": "Telefon može da ostane u torbi. Na satu klijent vidi vežbu, seriju, kilažu i ponavljanja, a brojke menja velikim tasterima. Za kardio minute podešava krunom sata. Ako nešto ukuca na telefonu, to se odmah pojavi i na satu."
+  },
+  {
+   "broj": 57,
+   "id": "s-napor",
+   "raspored": "satovi",
+   "oznaka": "Sat vežbača",
+   "naslov": "Napor u boji, *u četiri prikaza*",
+   "uvod": "Pet zona napora: zona 1 je lagano, zona 5 je najjače. Isti podaci, četiri načina da se pročitaju u pokretu.",
+   "ekrani": [
+    {
+     "slika": "57-s-lestvica.webp",
+     "natpis": "Lestvica",
+     "opis": "Svih pet stepena napora.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "57-s-traka.webp",
+     "natpis": "Traka",
+     "opis": "Vodoravno, uz kalorije.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "v-57-s-prsten.webp",
+     "natpis": "Prsten",
+     "opis": "Krug oko pulsa.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "57-s-tabla.webp",
+     "natpis": "Tabla",
+     "opis": "Puls, kalorije, vreme, prosek.",
+     "vrsta": "sat",
+     "w": 420
+    }
+   ],
+   "pokriva": {
+    "3.1": {
+     "Zone: lestvica": "Lestvica",
+     "Zone: traka": "Traka",
+     "Zone: prsten": "Prsten",
+     "Zone: tabla": "Tabla"
+    }
+   },
+   "beleske": "Puls sam po sebi malo znači većini ljudi. Zato ga aplikacija prevodi u pet stepena napora, svaki sa svojom bojom, od laganog do najjačeg. Na satu to može da se vidi na četiri načina, a klijent jednim pogledom zna da li treba jače ili slabije."
+  },
+  {
+   "broj": 58,
+   "id": "s-pauza",
+   "raspored": "fokus",
+   "oznaka": "Sat vežbača",
+   "naslov": "Pauza, poruka *i kraj na ruci*",
+   "levo": [
+    {
+     "naslov": "Pauza",
+     "tekst": "Odbrojavanje, sledeća serija i puls. Doda 30 sekundi ili ide dalje."
+    },
+    {
+     "naslov": "Poruka od trenera",
+     "tekst": "Stigne na ruku, usred serije."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Slobodan trening",
+     "tekst": "Štoperica, puls i kalorije, bez plana."
+    },
+    {
+     "naslov": "Rad bez veze",
+     "tekst": "Serije čekaju i šalju se čim se veza vrati."
+    },
+    {
+     "naslov": "Bravo, trening završen",
+     "tekst": "Sve je sačuvano, a trening se upisuje i u Apple Health."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "kolona",
+     "stavke": [
+      {
+       "slika": "58-s-pauza.webp",
+       "natpis": "Pauza",
+       "vrsta": "sat",
+       "w": 306
+      },
+      {
+       "slika": "58-s-poruka.webp",
+       "natpis": "Poruka trenera",
+       "vrsta": "sat",
+       "w": 306
+      }
+     ]
+    },
+    {
+     "vrsta": "kolona",
+     "stavke": [
+      {
+       "slika": "58-s-slobodan.webp",
+       "natpis": "Slobodan trening",
+       "vrsta": "sat",
+       "w": 306
+      },
+      {
+       "slika": "58-s-kraj.webp",
+       "natpis": "Kraj treninga",
+       "vrsta": "sat",
+       "w": 306
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "3.1": {
+     "Pauza na satu": "Odbrojavanje",
+     "Dodaj 30 s i Dalje": "Doda 30 sekundi",
+     "Slobodan trening na satu": "Slobodan trening",
+     "Poruka od trenera na satu": "Poruka od trenera",
+     "Rad bez veze": "Rad bez veze",
+     "Bravo! Trening završen": "Bravo",
+     "Čuvanje u Apple Health": "Apple Health"
+    }
+   },
+   "beleske": "Između serija sat odbrojava odmor i pokazuje šta je sledeće. Trenerova poruka stiže pravo na ruku. Ako se veza sa telefonom izgubi, serije ostaju sačuvane i pošalju se čim se veza vrati. Na kraju se trening upisuje i u zdravstvene podatke na telefonu."
+  },
+  {
+   "broj": 59,
+   "id": "s-trener-uzivo",
+   "raspored": "satovi",
+   "oznaka": "Sat trenera",
+   "uloga": "Za trenera",
+   "uloga_klasa": "",
+   "naslov": "Trener vidi salu *sa svoje ruke*",
+   "uvod": "Ko trenira, koliki mu je puls i šta radi, bez vađenja telefona iz džepa.",
+   "ekrani": [
+    {
+     "slika": "v-59-s-t-uzivo.webp",
+     "natpis": "Ko trenira",
+     "opis": "Puls i kalorije svih.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "59-s-t-vezbac.webp",
+     "natpis": "Jedan klijent",
+     "opis": "Serija, puls i napor.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "59-s-t-poruka.webp",
+     "natpis": "Brza poruka",
+     "opis": "Stiže na sat vežbača.",
+     "vrsta": "sat",
+     "w": 420
+    },
+    {
+     "slika": "59-s-t-puls.webp",
+     "natpis": "Upozorenje",
+     "opis": "Sat zavibrira na najjačem naporu.",
+     "vrsta": "sat",
+     "w": 420
+    }
+   ],
+   "pokriva": {
+    "3.2": {
+     "Uživo na satu": "Ko trenira",
+     "Vežbač na satu": "Jedan klijent",
+     "Brza poruka sa sata": "Brza poruka",
+     "Upozorenje: Zona 5": "najjačem naporu"
+    }
+   },
+   "beleske": "I trener ima svoj sat. Dok šeta po sali, na ruci vidi ko trenira i koliki mu je puls. Može da otvori jednog klijenta i da mu pošalje brzu poruku, a ona stiže na klijentov sat. Kad je neko na najjačem naporu, trenerov sat zavibrira."
+  },
+  {
+   "broj": 60,
+   "id": "s-trener-dan",
+   "raspored": "poredjenje",
+   "oznaka": "Sat trenera",
+   "uloga": "Za trenera",
+   "uloga_klasa": "",
+   "naslov": "Ceo dan u sali, *na satu*",
+   "uvod": "Termini, uplate i zaboravljeni treninzi stižu treneru na ruku.",
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Za sve oko naloga, sat upućuje na telefon"
+    ]
+   },
+   "paneli": [
+    {
+     "naslov": "Šta je danas",
+     "tekst": "Današnji termini i ko dolazi, pojedinačno ili u grupi.",
+     "ekrani": [
+      {
+       "vrsta": "kolona",
+       "stavke": [
+        {
+         "slika": "60-s-t-danas.webp",
+         "natpis": "Danas",
+         "vrsta": "sat",
+         "w": 244
+        },
+        {
+         "slika": "60-s-t-termin.webp",
+         "natpis": "Termin",
+         "vrsta": "sat",
+         "w": 244
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "naslov": "Šta čeka njegovu odluku",
+     "tekst": "Potvrdi ili odbij uplatu sa ruke. Zaustavi trening koji je neko zaboravio da ugasi.",
+     "ekrani": [
+      {
+       "vrsta": "kolona",
+       "stavke": [
+        {
+         "slika": "60-s-t-zahtev.webp",
+         "natpis": "Zahtev za članarinu",
+         "vrsta": "sat",
+         "w": 244
+        },
+        {
+         "slika": "v-60-s-t-zaborav.webp",
+         "natpis": "Trening još traje",
+         "vrsta": "sat",
+         "w": 244
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "pokriva": {
+    "3.2": {
+     "Danas na satu": "Šta je danas",
+     "Termin na satu": "ko dolazi",
+     "Zahtev za članarinu na satu": "Potvrdi ili odbij uplatu",
+     "Trening još traje": "Trening još traje",
+     "Pretplata je istekla": "sat upućuje na telefon"
+    }
+   },
+   "beleske": "Na satu trener ima pregled celog dana: koje termine ima i ko mu dolazi. Kad klijent pošalje zahtev za članarinu, trener ga potvrdi ili odbije sa ruke. Ako neko ode iz sale, a trening ostane upaljen, sat ga upozori i trener ga zaustavi."
+  },
+  {
+   "broj": 61,
+   "id": "s-telefon-vezbac",
+   "raspored": "fokus",
+   "oznaka": "Telefon u džepu",
+   "uloga": "Za vežbača",
+   "uloga_klasa": "v",
+   "naslov": "Trening se vidi *i kad je telefon zaključan*",
+   "uvod": "Vežba, puls i odmor vide se i na zaključanom ekranu.",
+   "levo": [
+    {
+     "naslov": "Serija",
+     "tekst": "Vežba, serija, puls i kalorije, bez otključavanja."
+    },
+    {
+     "naslov": "Odmor",
+     "tekst": "Odbrojavanje i sledeća serija."
+    }
+   ],
+   "desno": [
+    {
+     "naslov": "Kardio i slobodan trening",
+     "tekst": "Vreme, puls i kalorije."
+    },
+    {
+     "naslov": "Dynamic Island",
+     "tekst": "Na novijim iPhone-ima isti podaci stoje u ostrvu na vrhu ekrana."
+    },
+    {
+     "naslov": "Na Androidu",
+     "tekst": "Isti podaci stižu kao stalno obaveštenje."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "37-v-ekran-treninga.webp",
+     "natpis": "U aplikaciji: serija",
+     "w": 372
+    },
+    {
+     "slika": "39-v-odmor.webp",
+     "natpis": "U aplikaciji: odmor",
+     "w": 372
+    }
+   ],
+   "pokriva": {
+    "3.3": {
+     "Kartica treninga na zaključanom ekranu": "bez otključavanja",
+     "Odmor na zaključanom ekranu": "Odbrojavanje i sledeća serija",
+     "Kardio i slobodan trening na zaključanom ekranu": "Kardio i slobodan trening",
+     "Dynamic Island": "Dynamic Island"
+    }
+   },
+   "beleske": "Klijent ne mora da drži aplikaciju otvorenu. Kad zaključa telefon, na ekranu mu ostaju vežba, serija, puls, kalorije i odbrojavanje odmora. Na novijim iPhone-ima to se vidi i u ostrvu na vrhu ekrana, a na Androidu kao stalno obaveštenje. Na slajdu su ekrani iz aplikacije sa istim podacima."
+  },
+  {
+   "broj": 62,
+   "id": "s-telefon-trener",
+   "raspored": "dva",
+   "tris": true,
+   "oznaka": "Telefon u džepu",
+   "uloga": "Za trenera",
+   "uloga_klasa": "",
+   "naslov": "I trener vidi salu *bez otključavanja*",
+   "tacke": [
+    {
+     "naslov": "Do tri klijenta",
+     "tekst": "Na zaključanom ekranu vidi njihov puls i odmor, a ostale kao zbirni broj."
+    },
+    {
+     "naslov": "Na iPhone-u i Androidu",
+     "tekst": "Na iPhone-u je to kartica, a na Androidu stalno obaveštenje."
+    },
+    {
+     "naslov": "Uključuje se po želji",
+     "tekst": "Prekidač je u profilu trenera."
+    }
+   ],
+   "ekrani": [
+    {
+     "slika": "10-t-uzivo.webp",
+     "natpis": "U aplikaciji: ko trenira"
+    },
+    {
+     "slika": "10-t-detalj.webp",
+     "natpis": "Jedan klijent"
+    },
+    {
+     "slika": "v-59-s-t-uzivo.webp",
+     "natpis": "Isto i na satu",
+     "vrsta": "sat"
+    }
+   ],
+   "pokriva": {
+    "3.3": {
+     "Kartica trenera na zaključanom ekranu": "Do tri klijenta"
+    }
+   },
+   "beleske": "Trener često drži telefon u ruci, ali ne želi stalno da ga otključava. Kad uključi ovu opciju, na zaključanom ekranu vidi do tri klijenta sa pulsom i odmorom, a za ostale koliko ih još ima. Na slajdu su ekrani iz aplikacije sa istim podacima."
+  }
+ ]
+}

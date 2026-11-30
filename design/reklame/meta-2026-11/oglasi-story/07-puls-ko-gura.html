@@ -1,0 +1,28 @@
+<!doctype html><html lang="sr" class="story"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 07 story: spisak sa pulsom je glavna slika, preko cele sirine. Telefon sa istim ekranom izlazi ispod njega
+   i nastavlja se u donji pojas (tamo je samo nebitan nastavak ekrana). Senka je na omotacu, ne na uvecanoj kartici. */
+#us{box-shadow:inset 0 0 0 1px rgba(236,228,255,.12)!important}
+.kar.us{filter:drop-shadow(0 26px 34px rgba(0,0,0,.6))}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[900, 1560, 1200], [-180, 300, 640, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje('')}
+  <div class="aps" style="left:72px;top:356px;width:936px">
+    <div class="nad">Mala grupa</div>
+    <div class="nas" style="margin-top:16px;font-size:124px">Vidiš<br><em>ko gura</em>,<br>a ko se štedi</div>
+  </div>
+  <div class="aps" style="left:604px;top:1286px">${R.telefon('t-uzivo-spisak', 452)}</div>
+  ${R.kartica(FK.uzivoSpisak('us'), { x: 72, y: 814, z: 2.615 }).replace('class="kar"', 'class="kar us"')}
+  <div class="aps pod" style="left:72px;top:1306px;width:440px;font-size:30px;line-height:1.36">Puls i zona svakog vežbača, uživo na tvom telefonu</div>
+  ${R.dno()}
+`);
+R.gotovo(() => FK.uzivoSpisakAnim('us', 2, -0.25));
+</script></body></html>

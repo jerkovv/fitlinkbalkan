@@ -1,0 +1,48 @@
+{
+ "naziv": "Uvod",
+ "slajdovi": [
+  {
+   "broj": 1, "id": "naslovna", "raspored": "naslovna",
+   "naslov": "Vidiš ko trenira,\n*dok trenira*",
+   "uvod": "Aplikacija u kojoj personalni trener vodi klijente, termine, članarine, programe i ishranu, i uživo vidi puls svakog vežbača.",
+   "uredjaji": ["iPhone", "Android", "Apple Watch", "Računar"],
+   "ekrani": [
+    {"slika": "04-t-pocetna.webp", "w": 356, "poz": "left:0;top:34px;z-index:1;"},
+    {"slika": "10-t-detalj.webp", "w": 392, "poz": "left:252px;top:96px;z-index:2;"},
+    {"vrsta": "sat", "slika": "56-s-set.webp", "w": 214, "poz": "left:-112px;top:640px;z-index:3;"}
+   ],
+   "beleske": "FitLink je aplikacija za personalne trenere i ljude koje oni treniraju. Glavna ideja staje u jednu rečenicu: trener vidi ko trenira, dok trenira. U narednih nekoliko minuta prolazimo kroz sve što aplikacija radi, na pravim ekranima. Imena i brojke na ekranima su primeri."
+  },
+  {
+   "broj": 2, "id": "sta-je", "raspored": "povezano",
+   "oznaka": "Šta je FitLink",
+   "naslov": "Trener vodi, vežbač trenira, *sve je povezano*",
+   "uvod": "Jedna aplikacija za dve strane: personalnog trenera i ljude koje on trenira. Vežbačima je besplatna, plaća samo trener.",
+   "uz": {"naslov": "Spremno od prvog dana", "stavke": ["4.699 vežbi, sve sa snimkom", "1.032 namirnice", "30 dana probe bez kartice"]},
+   "uloge": [
+    {"slika": "04-t-pocetna.webp", "w": 296, "natpis": "Trener", "opis": "Vodi klijente, termine, programe, ishranu i naplatu sa jednog mesta."},
+    {"slika": "36-v-pocetna.webp", "w": 296, "natpis": "Vežbač", "opis": "Na telefonu dobija trening i ishranu, i upisuje šta je uradio."},
+    {"vrsta": "sat", "slika": "56-s-set.webp", "w": 244, "natpis": "Sat na ruci", "opis": "Serija, kilaža i puls dok vežba, bez vađenja telefona."}
+   ],
+   "beleske": "FitLink povezuje dve strane. Trener na svom telefonu vodi ceo posao. Vežbač na svom telefonu dobija trening i ishranu koje mu je trener dao i upisuje šta je uradio. Ako ima sat, sve to radi i sa ruke. Vežbačima je aplikacija besplatna, plaća samo trener. U aplikaciji je već 4.699 vežbi, sve sa snimkom, i 1.032 namirnice, a trener ima 30 dana probe bez kartice."
+  },
+  {
+   "broj": 3, "id": "gde-radi", "raspored": "scena",
+   "oznaka": "Gde radi",
+   "naslov": "Telefon, sat i računar, *isti podaci*",
+   "tacke": [
+    {"naslov": "iPhone i Android", "tekst": "Ista aplikacija na oba, pa klijent može da ima bilo koji telefon."},
+    {"naslov": "Računar", "tekst": "Trener otvori fitlink.rs/dashboard i prijavi se istim nalogom."},
+    {"naslov": "Apple Watch", "tekst": "Radi uz iPhone, i za vežbača i za trenera."},
+    {"naslov": "Traka za puls i sportski satovi", "tekst": "Povezuju se i na iPhone i na Android."}
+   ],
+   "ekrani": [
+    {"vrsta": "web", "slika": "03-w-pocetna.webp", "w": 1010, "natpis": "Računar", "poz": "left:0;top:112px;z-index:1;", "alt": "Početna trenera na računaru"},
+    {"slika": "04-t-pocetna.webp", "w": 250, "natpis": "iPhone", "poz": "left:616px;top:352px;z-index:2;", "alt": "Početna trenera na iPhone-u"},
+    {"slika": "20-a-dodaj-namirnicu.webp", "w": 250, "natpis": "Android", "poz": "left:874px;top:352px;z-index:3;", "alt": "Aplikacija na Android telefonu"},
+    {"vrsta": "sat", "slika": "59-s-t-uzivo.webp", "w": 186, "natpis": "Apple Watch", "poz": "left:408px;top:640px;z-index:4;", "alt": "Trenerov Apple Watch: ko trenira uživo"}
+   ],
+   "beleske": "FitLink radi na iPhone-u i na Androidu podjednako, pa nije bitno koji telefon imaju trener i klijenti. Trener može da radi i sa računara: otvori fitlink.rs/dashboard i prijavi se istim nalogom, a podaci su isti. Apple Watch radi uz iPhone. Traka za puls i sportski satovi se povezuju na oba telefona."
+  }
+ ]
+}

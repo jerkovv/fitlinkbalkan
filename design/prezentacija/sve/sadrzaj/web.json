@@ -1,0 +1,635 @@
+{
+ "naziv": "Računar",
+ "uloga": "Na računaru",
+ "uloga_klasa": "n",
+ "podela": {
+  "nadnaslov": "Peti deo",
+  "naslov": "Ceo posao\n*na velikom ekranu*",
+  "uvod": "Trener otvori fitlink.rs/dashboard i radi sa istim nalogom i istim podacima kao na telefonu.",
+  "teme": [
+   "Početna i uživo",
+   "Klijenti i profil",
+   "Kalendar i termini",
+   "Programi i ishrana",
+   "Finansije i uplate",
+   "Poruke i objave"
+  ],
+  "ekrani": [
+   {
+    "vrsta": "web",
+    "slika": "73-w-kalendar.webp",
+    "w": 760,
+    "poz": "left:60px;top:40px;z-index:1;"
+   },
+   {
+    "vrsta": "web",
+    "slika": "78-w-finansije.webp",
+    "w": 760,
+    "poz": "left:0;top:330px;z-index:2;"
+   }
+  ],
+  "beleske": "Peti deo je računar. Sve što trener radi na telefonu može i na velikom ekranu."
+ },
+ "slajdovi": [
+  {
+   "broj": 69,
+   "id": "w-pocetna",
+   "raspored": "racunar-dva",
+   "oznaka": "Početna",
+   "naslov": "Ceo studio *pred očima*",
+   "uvod": "Trener otvori fitlink.rs/dashboard, prijavi se istim nalogom kao na telefonu i vidi iste podatke.",
+   "tacke": [
+    {
+     "naslov": "Meni sa strane",
+     "tekst": "Šest celina: Pregled, Raspored, Sadržaj, Poslovanje, Komunikacija i Nalog."
+    },
+    {
+     "naslov": "Broj pored stavke",
+     "tekst": "Uz Uživo, Uplate i Poruke odmah piše koliko toga čeka."
+    },
+    {
+     "naslov": "Složi početnu po svom",
+     "tekst": "Delove prevlačiš mišem ili sakriješ, a raspored ostaje zapamćen."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "69-w-pocetna.webp",
+     "w": 1000
+    },
+    {
+     "vrsta": "web",
+     "slika": "69-w-uredi-pocetnu.webp",
+     "w": 1000
+    }
+   ],
+   "pokriva": {
+    "5.1": {
+     "Prijava na fitlink.rs/dashboard": "fitlink.rs/dashboard",
+     "Bočni meni": "Meni sa strane",
+     "Brojevi u meniju": "Broj pored stavke"
+    },
+    "5.2": {
+     "Početna na računaru": "Ceo studio",
+     "Uredi početnu na računaru": "Složi početnu po svom"
+    }
+   },
+   "beleske": "Sve što trener radi na telefonu može i na računaru. Otvori fitlink.rs/dashboard, prijavi se istim nalogom i vidi iste podatke. Levo je meni sa šest celina, a pored Uživo, Uplata i Poruka stoji broj onoga što čeka. Početnu složi po svom, prevlačenjem mišem."
+  },
+  {
+   "broj": 70,
+   "id": "w-uzivo",
+   "raspored": "red",
+   "stil": "--ekr-top:286px;",
+   "oznaka": "Uživo",
+   "naslov": "Kontrolna tabla *cele sale*",
+   "uvod": "Na jednom ekranu su svi koji upravo vežbaju, a jednim klikom ulaziš u trening svakog od njih.",
+   "uz": {
+    "naslov": "Na tabli",
+    "stavke": [
+     "Filter: Svi, Vežba, Odmor",
+     "Ko je na kom stepenu napora",
+     "Prosečan puls u sali",
+     "Kriva pulsa pored imena",
+     "Detalj pored spiska",
+     "Obaveštenje svima"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "70-w-uzivo.webp",
+     "w": 860,
+     "natpis": "Ko trenira sada"
+    },
+    {
+     "vrsta": "web",
+     "slika": "70-w-ceo-trening.webp",
+     "w": 860,
+     "natpis": "Ceo trening jednog klijenta"
+    }
+   ],
+   "pokriva": {
+    "5.2": {
+     "Uživo na računaru": "Kontrolna tabla",
+     "Filter: Svi, Vežba, Odmor": "Filter: Svi, Vežba, Odmor",
+     "Vežbači po zonama pulsa": "Ko je na kom stepenu napora",
+     "Prosečan puls u sali": "Prosečan puls u sali",
+     "Kriva pulsa u spisku": "Kriva pulsa",
+     "Detalj pored spiska": "Detalj pored spiska",
+     "Obaveštenje svima sa Uživo": "Obaveštenje svima",
+     "Ceo trening uživo": "Ceo trening jednog klijenta"
+    }
+   },
+   "beleske": "Ovo je kontrolna tabla za salu. Trener vidi ko vežba, ko odmara, kako se ko napreže i prosečan puls cele grupe. Klikom na klijenta detalj se otvara pored spiska. Odavde može da uđe u ceo trening: da ispravi seriju, promeni redosled, spoji ili zameni vežbu i pošalje poruku."
+  },
+  {
+   "broj": 71,
+   "id": "w-vezbaci",
+   "raspored": "racunar",
+   "obrnuto": true,
+   "oznaka": "Klijenti",
+   "naslov": "Svi klijenti, *pregledni kao tabela*",
+   "tacke": [
+    {
+     "naslov": "Ko redovno dolazi",
+     "tekst": "Krug pokazuje ko trenira redovno, ko je usporio, a ko je nestao."
+    },
+    {
+     "naslov": "Javi se na vreme",
+     "tekst": "Odmah vidiš kome treba da se javiš pre nego što ode."
+    },
+    {
+     "naslov": "Pozivnice",
+     "tekst": "Pozoveš novog klijenta i pratiš ko još nije prihvatio poziv."
+    },
+    {
+     "naslov": "Pretraga i filteri",
+     "tekst": "Aktivni, oni kojima članarina uskoro ističe i istekli."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "71-w-vezbaci.webp",
+     "w": 1226
+    }
+   ],
+   "pokriva": {
+    "5.2": {
+     "Vežbači na računaru": "Svi klijenti"
+    }
+   },
+   "beleske": "Spisak klijenata na računaru je tabela u kojoj se sve vidi odjednom: članarina, aktivnost i status. Gore je redovnost, pa trener zna kome da se javi, i pozivnice koje još čekaju."
+  },
+  {
+   "broj": 72,
+   "id": "w-profil-klijenta",
+   "raspored": "racunar-dva",
+   "oznaka": "Profil klijenta",
+   "naslov": "Sve o klijentu, *u više kolona*",
+   "tacke": [
+    {
+     "naslov": "Stanje na prvi pogled",
+     "tekst": "Treninzi, rekordi, ukupno podignuta težina, kalorije i beleška o povredi."
+    },
+    {
+     "naslov": "Grafici klijenta",
+     "tekst": "Težina po treningu, prosečan puls i trajanje za 30 dana."
+    },
+    {
+     "naslov": "Poslednji rekordi i treninzi",
+     "tekst": "Spremni da jednim klikom postanu slika za Instagram."
+    },
+    {
+     "naslov": "Merenja i članarina",
+     "tekst": "Poređenje dva datuma i stanje paketa, na istoj stranici."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "72-w-profil.webp",
+     "w": 1000
+    },
+    {
+     "vrsta": "web",
+     "slika": "72-w-merenja.webp",
+     "w": 1000
+    }
+   ],
+   "pokriva": {
+    "5.2": {
+     "Profil vežbača na računaru": "Sve o klijentu",
+     "Poslednji rekordi i treninzi": "Poslednji rekordi i treninzi",
+     "Grafici klijenta": "Grafici klijenta"
+    }
+   },
+   "beleske": "Profil klijenta na velikom ekranu staje u više kolona. Trener bez listanja vidi statistiku, belešku o povredi, program, ishranu, kontakt, merenja i članarinu. Poslednji rekordi su odmah spremni za deljenje."
+  },
+  {
+   "broj": 73,
+   "id": "w-kalendar",
+   "raspored": "scena",
+   "oznaka": "Kalendar",
+   "naslov": "Mesec i dan, *na istom ekranu*",
+   "tacke": [
+    {
+     "naslov": "Kalendar",
+     "tekst": "Levo biraš datum, desno vidiš termine tog dana, i listaš napred ili nazad."
+    },
+    {
+     "naslov": "Ko dolazi",
+     "tekst": "Klik na termin otvara spisak ljudi i listu čekanja."
+    },
+    {
+     "naslov": "Upis u termin",
+     "tekst": "Iz detalja termina upišeš klijenta ili gosta koji nema nalog."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "73-w-kalendar.webp",
+     "w": 980,
+     "poz": "left:0;top:72px;z-index:1;"
+    },
+    {
+     "vrsta": "isecak",
+     "slika": "73-w-termin.webp",
+     "w": 370,
+     "poz": "left:754px;top:40px;z-index:2;"
+    }
+   ],
+   "pokriva": {
+    "5.3": {
+     "Kalendar na računaru": "Mesec i dan",
+     "Upis u termin na računaru": "Upis u termin"
+    }
+   },
+   "beleske": "Kalendar drži mesec i dan zajedno. Klik na termin pokazuje ko dolazi i ko čeka. Iz tog prozora trener upisuje klijenta ili gosta, a može i da otkaže termin samo za taj dan."
+  },
+  {
+   "broj": 74,
+   "id": "w-termini",
+   "raspored": "racunar-sirok",
+   "oznaka": "Radna nedelja",
+   "naslov": "Cela radna nedelja, *klik po klik*",
+   "uvod": "Klikneš polje i dodaš ili skloniš trening. Cela nedelja se vidi odjednom.",
+   "uz": {
+    "naslov": "U mreži",
+    "stavke": [
+     "Dani i sati",
+     "Vrste treninga u boji",
+     "Broj mesta u terminu"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "74-w-termini.webp",
+     "w": 1520
+    }
+   ],
+   "pokriva": {
+    "5.3": {
+     "Termini na računaru": "Radna nedelja"
+    }
+   },
+   "beleske": "Radnu nedelju je najlakše složiti na velikom ekranu. Svaki red je jedan sat, svaka kolona jedan dan. Klik na polje dodaje ili sklanja vrstu treninga."
+  },
+  {
+   "broj": 75,
+   "id": "w-biblioteka",
+   "raspored": "racunar",
+   "oznaka": "Biblioteka vežbi",
+   "naslov": "Biblioteka vežbi, *krupno i pregledno*",
+   "tacke": [
+    {
+     "naslov": "Pretraga i filteri",
+     "tekst": "Nađeš vežbu po imenu, mišiću ili opremi."
+    },
+    {
+     "naslov": "Veliki prikaz",
+     "tekst": "Svaka vežba ima svoju sliku i snimak kako se radi."
+    },
+    {
+     "naslov": "Nova vežba sa video linkom",
+     "tekst": "Dodaš svoju i nalepiš link sa YouTube-a, Vimea ili direktan .mp4 snimak."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "75-w-biblioteka.webp",
+     "w": 1226
+    }
+   ],
+   "pokriva": {
+    "5.4": {
+     "Biblioteka vežbi na računaru": "Biblioteka vežbi",
+     "Nova vežba sa video linkom": "Nova vežba sa video linkom"
+    }
+   },
+   "beleske": "Biblioteka na računaru je ista kao na telefonu, samo sa većim prikazom. Trener može da doda i svoju vežbu, sa linkom na snimak."
+  },
+  {
+   "broj": 76,
+   "id": "w-program",
+   "raspored": "scena",
+   "obrnuto": true,
+   "oznaka": "Programi",
+   "naslov": "Program se slaže *mišem i tastaturom*",
+   "tacke": [
+    {
+     "naslov": "Spisak programa",
+     "tekst": "Svaki program sa prikazom koje mišiće najviše radi."
+    },
+    {
+     "naslov": "Dani i vežbe",
+     "tekst": "Levo su dani, desno vežbe sa kilažom i ponavljanjima za svaku seriju."
+    },
+    {
+     "naslov": "Vrsta serije",
+     "tekst": "Jedan klik otvara svih jedanaest vrsta."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "76-w-program.webp",
+     "w": 960,
+     "poz": "left:0;top:56px;z-index:1;"
+    },
+    {
+     "vrsta": "isecak",
+     "slika": "76-w-tip-serije.webp",
+     "w": 440,
+     "poz": "left:690px;top:230px;z-index:2;"
+    }
+   ],
+   "pokriva": {
+    "5.4": {
+     "Programi treninga na računaru": "Spisak programa",
+     "Uređivač programa na računaru": "Program se slaže"
+    }
+   },
+   "beleske": "Duže programe trener najradije slaže za računarom. Dani su levo, vežbe i serije desno, a kilaža i ponavljanja se kucaju tastaturom. Vrsta serije se bira iz jednog prozora."
+  },
+  {
+   "broj": 77,
+   "id": "w-ishrana",
+   "raspored": "racunar-sirok",
+   "oznaka": "Ishrana",
+   "naslov": "Plan ishrane, *obrok po obrok*",
+   "uvod": "Kalorije, proteini, ugljeni hidrati i masti računaju se sami dok slažeš obroke.",
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Lista planova sa kalorijama",
+     "Grami ili komadi",
+     "Redosled namirnica",
+     "Nedeljni raspored"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "77-w-ishrana.webp",
+     "w": 1520
+    }
+   ],
+   "pokriva": {
+    "5.4": {
+     "Planovi ishrane na računaru": "Lista planova sa kalorijama",
+     "Uređivač ishrane na računaru": "Plan ishrane"
+    }
+   },
+   "beleske": "Isti plan ishrane kao na telefonu, ali se ovde vidi ceo dan odjednom. Namirnice se dodaju i premeštaju, a kalorije se računaju same. Nedeljni raspored određuje koji jelovnik važi kog dana."
+  },
+  {
+   "broj": 78,
+   "id": "w-finansije",
+   "raspored": "red",
+   "oznaka": "Finansije",
+   "naslov": "Koliko zarađuješ, *na prvi pogled*",
+   "uvod": "Prihod po mesecima, raspodela po paketima, najbolji klijenti i članarine pred istekom.",
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "78-w-finansije.webp",
+     "w": 860,
+     "natpis": "Prihod i paketi"
+    },
+    {
+     "vrsta": "web",
+     "slika": "78-w-finansije-klijenti.webp",
+     "w": 860,
+     "natpis": "Najbolji klijenti i poslednje uplate"
+    }
+   ],
+   "pokriva": {
+    "5.5": {
+     "Finansije na računaru": "Prihod po mesecima"
+    }
+   },
+   "beleske": "Na računaru se finansije vide u jednom pogledu: koliko je stiglo ovog meseca, koji paketi donose najviše, ko je najbolji klijent i kome članarina uskoro ističe. Iznosi na ekranu su primer."
+  },
+  {
+   "broj": 79,
+   "id": "w-uplate",
+   "raspored": "racunar-dva",
+   "oznaka": "Uplate",
+   "naslov": "Uplate potvrdiš *jednim klikom*",
+   "tacke": [
+    {
+     "naslov": "Zahtevi na čekanju",
+     "tekst": "Ko je izabrao koji paket, keš ili račun, uz dugmad Potvrdi i Odbij."
+    },
+    {
+     "naslov": "Tabela članarina",
+     "tekst": "Filteri, datum isteka, potrošeni treninzi i aktivnost za poslednjih 30 dana."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "79-w-uplate.webp",
+     "w": 1000
+    },
+    {
+     "vrsta": "web",
+     "slika": "79-w-clanarine.webp",
+     "w": 1000
+    }
+   ],
+   "pokriva": {
+    "5.5": {
+     "Uplate na računaru": "Uplate potvrdiš"
+    }
+   },
+   "beleske": "Kad klijent izabere paket, zahtev stiže ovde. Trener ga potvrdi ili odbije jednim klikom. Ispod je tabela svih članarina, sa filterima i aktivnošću svakog klijenta za 30 dana."
+  },
+  {
+   "broj": 80,
+   "id": "w-paketi",
+   "raspored": "scena",
+   "oznaka": "Paketi",
+   "naslov": "Cenovnik koji se *sam računa*",
+   "tacke": [
+    {
+     "naslov": "Cena po treningu",
+     "tekst": "Za svaki paket aplikacija izračuna koliko košta jedan trening i jedan dan."
+    },
+    {
+     "naslov": "Najbolja cena",
+     "tekst": "Najpovoljniji paket je sam istaknut."
+    },
+    {
+     "naslov": "Novi paket",
+     "tekst": "Upišeš naziv, broj treninga, trajanje i cenu."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "80-w-paketi.webp",
+     "w": 980,
+     "poz": "left:0;top:72px;z-index:1;"
+    },
+    {
+     "vrsta": "isecak",
+     "slika": "80-w-novi-paket.webp",
+     "w": 470,
+     "poz": "left:640px;top:380px;z-index:2;"
+    }
+   ],
+   "pokriva": {
+    "5.5": {
+     "Paketi članarina na računaru": "Cena po treningu"
+    }
+   },
+   "beleske": "Trener ovde drži svoj cenovnik. Aplikacija sama računa cenu po treningu, pa odmah vidi koji je paket najpovoljniji. Novi paket pravi u malom prozoru. Cene na ekranu su primer."
+  },
+  {
+   "broj": 81,
+   "id": "w-poruke",
+   "raspored": "racunar-sirok",
+   "oznaka": "Poruke",
+   "naslov": "Razgovori i obaveštenja *u istom meniju*",
+   "uvod": "Spisak razgovora je levo, otvoren čet desno, a brzi odgovori su na jedan klik.",
+   "uz": {
+    "naslov": "U meniju Komunikacija",
+    "stavke": [
+     "Obaveštenja o svemu kod klijenata",
+     "Biraš šta ti stiže",
+     "Javi se vežbačima koji ne dolaze",
+     "Čet sa FitLink podrškom"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "81-w-poruke.webp",
+     "w": 1520
+    }
+   ],
+   "pokriva": {
+    "5.6": {
+     "Poruke na računaru": "Spisak razgovora",
+     "Obaveštenja na računaru": "Obaveštenja o svemu",
+     "Podešavanja obaveštenja na računaru": "Biraš šta ti stiže",
+     "Javi se vežbačima na računaru": "Javi se vežbačima",
+     "Podrška na računaru": "FitLink podrškom"
+    }
+   },
+   "beleske": "Za računarom je najlakše odgovoriti na poruke, jer se kuca na pravoj tastaturi. U istom meniju su obaveštenja, izbor šta treneru stiže, spisak klijenata koji su prestali da dolaze i čet sa FitLink podrškom."
+  },
+  {
+   "broj": 82,
+   "id": "w-objave",
+   "raspored": "red",
+   "oznaka": "Objave",
+   "naslov": "Slike za Instagram, *na velikom ekranu*",
+   "uvod": "Izabereš karticu, vidiš je krupno i doteraš format, boju i raspored. Fotografiju biraš iz fajlova na računaru.",
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "82-w-objave.webp",
+     "w": 860,
+     "natpis": "Gotove kartice"
+    },
+    {
+     "vrsta": "web",
+     "slika": "82-w-objave-kartica.webp",
+     "w": 860,
+     "natpis": "Veliki pregled pre deljenja"
+    }
+   ],
+   "pokriva": {
+    "5.6": {
+     "Objave na računaru": "Slike za Instagram",
+     "Slika sa računara": "iz fajlova na računaru"
+    }
+   },
+   "beleske": "Iste gotove slike kao na telefonu, ali sa velikim pregledom. Trener izabere karticu, doteruje izgled i sačuva je ili podeli. Fotografiju za karticu može da izabere sa računara."
+  },
+  {
+   "broj": 83,
+   "id": "w-podsetnici",
+   "raspored": "racunar",
+   "obrnuto": true,
+   "oznaka": "Podsetnici",
+   "naslov": "Podsetnici se podese *jednom*",
+   "tacke": [
+    {
+     "naslov": "Za trenera",
+     "tekst": "Kada te aplikacija podseća na termine i na pregled dana."
+    },
+    {
+     "naslov": "Za klijente",
+     "tekst": "Šta im stiže pre treninga, kada i sa kojom tvojom porukom."
+    },
+    {
+     "naslov": "Živ primer",
+     "tekst": "Desno odmah vidiš kako će podsetnik izgledati klijentu."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "83-w-podsetnici.webp",
+     "w": 1226
+    }
+   ],
+   "pokriva": {
+    "5.6": {
+     "Podsetnici na računaru": "Za trenera",
+     "Podsetnici za klijente na računaru": "Za klijente"
+    }
+   },
+   "beleske": "Podsetnici se podese jednom i dalje rade sami, i za trenera i za klijente. Dok menja podešavanja, trener desno vidi tačno kako će poruka stići klijentu."
+  },
+  {
+   "broj": 84,
+   "id": "w-profil-trenera",
+   "raspored": "racunar-dva",
+   "oznaka": "Profil",
+   "naslov": "Podaci o studiju, *uvek pri ruci*",
+   "tacke": [
+    {
+     "naslov": "Studio i kontakt",
+     "tekst": "Ime, grad, telefon, specijalnosti i račun za uplate."
+    },
+    {
+     "naslov": "Pravila otkazivanja",
+     "tekst": "Do kada klijent može da otkaže bez gubitka treninga."
+    },
+    {
+     "naslov": "Javna stranica",
+     "tekst": "Tvoj link sa paketima i dugmetom za prijavu, koji može da otvori bilo ko."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "84-w-profil.webp",
+     "w": 1000
+    },
+    {
+     "vrsta": "web",
+     "slika": "84-w-profil-studio.webp",
+     "w": 1000
+    }
+   ],
+   "pokriva": {
+    "5.7": {
+     "Profil na računaru": "Podaci o studiju",
+     "Javna stranica trenera": "Javna stranica"
+    }
+   },
+   "beleske": "Na jednoj stranici trener uređuje podatke o studiju, kontakt, specijalnosti, račun za uplate i pravila otkazivanja. Tu je i link njegove javne stranice, koji može da stavi na Instagram."
+  }
+ ]
+}

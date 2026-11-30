@@ -1,0 +1,27 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 06: samo tipografija. Poruka klijenta je slika; otvoreni navodnik visi levo od stupca da redovi ostanu poravnati.
+   Izgovor je u boji, obecanje "javljam se sutra" je sivo jer od njega trener nema nista. */
+.citat{font-weight:600;font-size:172px;line-height:1.05;letter-spacing:-.04em;color:#F6F3FB;white-space:nowrap}
+.citat .nav{position:absolute;right:100%;top:0;color:#C4A2FF;padding-right:.04em}
+.citat .hl{background:linear-gradient(120deg,#D9C2FF 0%,#B57BFF 45%,#8C7DFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  padding:.12em .06em .24em .04em;margin:-.12em -.06em -.24em -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.citat .tiho{color:#8A83A0}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[1180, 1180, 1000, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps nad" style="left:72px;top:176px">Sat pred trening</div>
+  <div class="aps citat" style="left:150px;top:226px"><span class="nav">“</span><span class="hl">Ne mogu<br>večeras,</span><br><span class="tiho">javljam se<br>sutra”</span></div>
+  <div class="aps pod" style="left:72px;top:1000px;width:936px;font-size:42px;line-height:1.36">Kasno otkazivanje <b>se računa kao trening</b>,<br>a rok određuješ ti</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

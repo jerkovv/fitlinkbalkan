@@ -1,0 +1,44 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* prozor pregledaca: nacrtan okvir (traka + adresa), unutra je prava stranica FK.dashboard u kodu */
+.preg{position:absolute;border-radius:20px;overflow:hidden;background:#15121C;
+  box-shadow:0 0 0 1px rgba(236,228,255,.14),0 50px 100px rgba(0,0,0,.65),0 0 90px rgba(124,58,237,.18)}
+.preg .traka{height:58px;display:flex;align-items:center;gap:22px;padding:0 22px;background:#1F1B28;border-bottom:1px solid rgba(236,228,255,.08)}
+.preg .tac{display:flex;gap:9px}
+.preg .tac i{display:block;width:13px;height:13px;border-radius:50%;background:#3A3546}
+.preg .url{height:36px;width:470px;border-radius:18px;background:#0B0A10;box-shadow:inset 0 0 0 1px rgba(236,228,255,.08);display:flex;align-items:center;gap:10px;padding:0 16px;
+  font-size:20px;font-weight:500;color:#B9B2C9;letter-spacing:.1px}
+.preg .url b{font-weight:500;color:#F6F3FB}
+.preg .str{zoom:.86}
+.preg .str .web{border-radius:0!important;box-shadow:none!important}
+/* snimak: Chrome crta u prozoru visokom 1263 px, a slika je 1350; plocice ispod y=1280 nekad ostanu prazne.
+   Sloj pomeren 30 px navise drzi poslednji red plocica u vidnom polju, pa se dno uvek iscrta. Izgled je isti. */
+body{position:absolute;left:0;top:-30px;width:1080px;height:1380px;will-change:transform}
+#r{top:30px}
+</style>
+</head><body><script>
+// 19: naslov nosi oglas, ispod njega prozor pregledaca sa pravim dashboard-om izlazi desno iz kadra
+const r = R.platno({ sjaj: [[1210, 900, 1050], [-140, 1440, 620, 'slabo']] });
+const katanac = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A83A0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>';
+// ispravke u tekstu stranice: 8.11.2026. je nedelja, a uz broj 2 ide "zahteva"
+const dash = FK.dashboard('d').replaceAll('Subota, 8. novembar', 'Nedelja, 8. novembar').replaceAll('Subota, 8. Novembar', 'Nedelja, 8. novembar').replace('zahtevi za članarinu', 'zahteva za članarinu');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:172px;width:960px">
+    <div class="nas" style="font-size:122px;line-height:1.02">Ceo program<br>kucaš <em>palcem?</em></div>
+    <div class="pod" style="margin-top:30px;width:640px">Na <b style="white-space:nowrap">fitlink.rs/dashboard</b> ga praviš na velikom ekranu, istim nalogom</div>
+  </div>
+  <div class="preg" style="left:72px;top:604px;width:1240px;height:556px">
+    <div class="traka"><div class="tac"><i></i><i></i><i></i></div><div class="url">${katanac}<span><b>fitlink.rs</b>/dashboard</span></div></div>
+    <div class="str">${dash}</div>
+  </div>
+  ${R.dno()}
+`);
+R.gotovo(() => FK.dashboardAnim('d', 0, 6.033));
+</script></body></html>

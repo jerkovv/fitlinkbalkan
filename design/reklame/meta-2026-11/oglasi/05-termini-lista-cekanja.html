@@ -1,0 +1,46 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 05: tekst gore (problem pa resenje), ispod krupan kadar detalja termina preko cele sirine.
+   Vidi se deo koji nosi pricu: otkazan red (crveno) i prvi sa liste cekanja (ljubicast prsten).
+   Vrh kartice se topi mekom maskom, pa je ovo krupan plan, a ne odsecena kartica. */
+.o05 .nas{font-size:88px}
+.o05 .sd{-webkit-mask-image:linear-gradient(to top,#000 0,#000 var(--puno),transparent var(--nista));mask-image:linear-gradient(to top,#000 0,#000 var(--puno),transparent var(--nista))}
+/* senka kartice bi se na ovom uvecanju sekla na kvadrate; ostaje samo tanka ivica */
+#sd{box-shadow:inset 0 0 0 1px rgba(236,228,255,.12)!important}
+.o05 .prsten{position:absolute;border:4px solid #C4A2FF;box-shadow:0 0 0 7px rgba(196,162,255,.14),0 0 46px rgba(168,85,247,.5)}
+</style>
+</head><body><script>
+// Termin je pun (4 od 4), jedan red je upravo otkazan, prvi sa liste cekanja je u prstenu.
+FK.DOLAZE = FK.DOLAZE.slice(0, 4);
+const Z = 2.4, KX = 72, DNO = 1158;            // 390 pt x 2.4 = 936 px: kartica od margine do margine
+const POCETAK = 520, PUNO = 558;               // maska: od POCETAK nista, od PUNO sve
+const r = R.platno({ sjaj: [[1240, 300, 900, 'slabo']] });
+r.classList.add('o05');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  ${R.kartica(FK.slotDetalj('sd'), { x: KX, y: 0, z: Z, stil: `top:auto;bottom:${1350 - DNO}px;--puno:${DNO - PUNO}px;--nista:${DNO - POCETAK}px` }).replace('class="kar"', 'class="kar sd"')}
+  <div class="aps" style="left:72px;top:160px;width:936px">
+    <div class="nad">Neko je otkazao</div>
+    <div class="nas" style="margin-top:14px"><em>Prazno mesto</em> popuni<br>lista čekanja</div>
+    <div class="pod" style="margin-top:20px;white-space:nowrap">Mesto ide sledećem sa liste, ti ne zoveš nikoga</div>
+  </div>
+  ${R.dno()}
+`);
+R.gotovo(() => {
+  // stanje: red 3 (Jovana) je upravo otkazan, lista cekanja jos nije pomerena
+  FK.slotDetaljAnim('sd', .36, 0, 3);
+  const otk = document.getElementById('sd-r3'); otk.style.transform = 'none'; otk.style.opacity = .94; otk.style.background = 'rgba(255,107,97,.3)';
+  document.getElementById('sd-mesta').parentNode.innerHTML = '<span id="sd-mesta">4 od 4 mesta</span> · 0 slobodno · 45 min';
+  const o = r.getBoundingClientRect();
+  const kut = e => { const b = e.getBoundingClientRect(); return { x: b.left - o.left, y: b.top - o.top, w: b.width, h: b.height }; };
+  const cek = kut(document.getElementById('sd-c0').parentNode);
+  // prsten oko prvog sa liste cekanja
+  r.insertAdjacentHTML('beforeend', `<div class="prsten" style="left:${cek.x - 9}px;top:${cek.y - 9}px;width:${cek.w + 18}px;height:${cek.h + 18}px;border-radius:${20 * Z + 9}px"></div>`);
+});
+</script></body></html>

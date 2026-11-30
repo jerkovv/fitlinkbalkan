@@ -1,0 +1,36 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* tri cinjenice ponude kao spisak sa tankim linijama, bez kutija */
+.sp{position:absolute;left:72px;width:600px}
+.sp .stavka{padding:22px 0;align-items:center}
+.sp .stavka+.stavka{border-top:1px solid rgba(236,228,255,.1)}
+/* snimak: Chrome crta u prozoru visokom 1263 px, a slika je 1350; plocice ispod y=1280 nekad ostanu prazne.
+   Sloj pomeren 30 px navise drzi poslednji red plocica u vidnom polju, pa se dno uvek iscrta. Izgled je isti. */
+body{position:absolute;left:0;top:-30px;width:1080px;height:1380px;will-change:transform}
+#r{top:30px}
+</style>
+</head><body><script>
+// 15: tekst je u levoj koloni spusten ka sredini, telefon sa pocetnom (24 clanova) izlazi desno iz kadra (vidi se leva polovina)
+const r = R.platno({ sjaj: [[1150, 640, 1100], [-200, 1450, 640, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:742px;top:206px">${R.telefon('t-pocetna', 610)}</div>
+  <div class="aps" style="left:72px;top:372px;width:660px">
+    <div class="nad">Jedna cena</div>
+    <div class="nas" style="margin-top:22px;font-size:96px;white-space:nowrap">Više klijenata,<br><em>ista cena</em></div>
+  </div>
+  <div class="sp" style="top:740px">
+    <div class="stavka"><i>${R.stiklir}</i><span>Neograničen broj vežbača</span></div>
+    <div class="stavka"><i>${R.stiklir}</i><span>Vežbači ne plaćaju ništa</span></div>
+    <div class="stavka"><i>${R.stiklir}</i><span>Prvih 30 dana besplatno</span></div>
+  </div>
+  ${R.dno('Počni besplatno')}
+`);
+R.gotovo();
+</script></body></html>

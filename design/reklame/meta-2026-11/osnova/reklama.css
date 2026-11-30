@@ -1,0 +1,51 @@
+/* FitLink reklame (Meta, 1080x1350). Tokeni i fontovi dolaze iz motion/ava-fitlink/zajednicko/ava.css (Ponoc, Poppins kao "Pop"). */
+html,body{width:1080px;height:1350px;background:#0B0A10;overflow:hidden}
+#r{position:absolute;left:0;top:0;width:1080px;height:1350px;overflow:hidden;background:#0B0A10;color:#F6F3FB;font-family:Pop,sans-serif}
+#r .sl{position:absolute;inset:0;pointer-events:none}
+/* sjaj: mek ljubicast izvor svetla, uvek van ivice kadra, nikad preko teksta */
+#r .sj{position:absolute;border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(196,162,255,.62) 0%,rgba(168,85,247,.42) 28%,rgba(124,58,237,.2) 58%,rgba(124,58,237,0) 100%)}
+#r .sj.slabo{opacity:.55}
+#r .zrno{opacity:.055}
+/* raspored: sve se postavlja apsolutno u px platna; margina 72 */
+.aps{position:absolute}
+.zag{position:absolute;left:72px;right:72px;top:64px;display:flex;align-items:center;justify-content:space-between}
+.zag .logo svg{height:36px;width:auto;display:block}
+.zag .oznaka{font-size:25px;font-weight:500;letter-spacing:.1px;color:#B9B2C9}
+.nad{font-size:22px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:#C4A2FF;line-height:1.2}
+.nas{font-weight:600;letter-spacing:-.035em;line-height:1.04;color:#F6F3FB;font-size:96px}
+.nas em{font-style:normal;background:linear-gradient(120deg,#D9C2FF 0%,#B57BFF 45%,#8C7DFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  padding:.12em .06em .22em .04em;margin:-.12em -.06em -.22em -.04em}
+.nas .sivo{color:#8A83A0}
+.pod{font-size:32px;font-weight:400;line-height:1.42;color:#B9B2C9;letter-spacing:-.005em}
+.pod b{font-weight:600;color:#F6F3FB}
+.dno{position:absolute;left:72px;right:72px;bottom:68px;display:flex;align-items:center;gap:28px}
+.dug{display:inline-flex;align-items:center;height:78px;padding:0 38px;border-radius:39px;background:linear-gradient(120deg,#7C3AED 0%,#8B3DEB 40%,#A855F7 100%);
+  color:#fff;font-size:30px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;box-shadow:0 18px 44px rgba(124,58,237,.38),inset 0 0 0 1px rgba(255,255,255,.14)}
+.adr{font-size:28px;font-weight:500;color:#F6F3FB;letter-spacing:.2px}
+.adr.tiho{color:#8A83A0}
+/* telefon: uokviren pravi ekran (slika sa providnom pozadinom) */
+.tel{display:block;height:auto;filter:drop-shadow(0 50px 70px rgba(0,0,0,.55)) drop-shadow(0 0 60px rgba(124,58,237,.16))}
+/* sat: pravi ekran sata u telu nacrtanom u kodu */
+.sat{position:relative;background:#050408;border-radius:26%;padding:5.2%;box-shadow:0 0 0 2px #2A2535,0 0 0 5px #0B0A10,0 0 0 6px rgba(236,228,255,.14),0 40px 60px rgba(0,0,0,.55)}
+.sat img{display:block;width:100%;height:auto;border-radius:21%}
+.sat::after{content:"";position:absolute;right:-3.6%;top:30%;width:3.6%;height:16%;border-radius:0 6px 6px 0;background:linear-gradient(90deg,#2A2535,#15121C)}
+/* kartica iz aplikacije: FK vraca HTML u px aplikacije (1px = 1pt), zoom je uvecava bez gubitka ostrine */
+.kar{position:absolute}
+.kar>.app{zoom:var(--z,2.4)}
+/* linija i sitni znaci */
+.crta{height:1px;background:rgba(236,228,255,.1)}
+.stavka{display:flex;align-items:flex-start;gap:22px;font-size:34px;font-weight:500;line-height:1.3;color:#F6F3FB;letter-spacing:-.01em}
+.stavka i{flex:none;width:44px;height:44px;border-radius:22px;background:rgba(61,220,151,.14);display:grid;place-items:center;margin-top:1px}
+.stavka i svg{width:24px;height:24px}
+.stavka small{display:block;font-size:26px;font-weight:400;color:#B9B2C9;margin-top:4px;letter-spacing:0}
+.broj{font-family:Pop;font-style:italic;font-weight:700;letter-spacing:-.04em;line-height:.9;
+  background:linear-gradient(135deg,#D9C2FF 0%,#B57BFF 40%,#8C7DFF 70%,#FF7CC6 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:.06em .1em .14em .02em;margin:-.06em -.1em -.14em -.02em}
+
+/* ---- Story i Reels (1080x1920): <html class="story"> ----
+   Meta preko slike crta svoje elemente: gore oko 250 px (profil, traka), dole oko 340 px (dugme, odgovor).
+   U tim pojasevima sme samo pozadina, sjaj i delovi slike koji nisu bitni; logo, tekst i dugme su izmedju. */
+html.story,html.story body{height:1920px}
+html.story #r{height:1920px}
+html.story .zag{top:270px}
+html.story .dno{bottom:380px}

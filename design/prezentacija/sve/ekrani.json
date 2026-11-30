@@ -1,0 +1,1089 @@
+{
+ "napomena": "Telefon i sat, pravi ekrani iz demo režima, bez naloga i pravih podataka. iPhone 18 Pro Max (okvir 760x1543), Apple Watch 46 mm (416x496), Android emulator u neutralnom okviru (fajlovi sa -a-). Web, mejl i sajt su u ekrani-web.json.",
+ "broj_slika": 186,
+ "slajdovi": {
+  "2": [
+   {
+    "fajl": "04-t-pocetna.webp",
+    "opis": "Početna trenera: uplate na čekanju, ko trenira uživo i današnji termini",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   },
+   {
+    "fajl": "36-v-pocetna.webp",
+    "opis": "Početna vežbača: KRENI, nedelja i Tvoj plan",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   },
+   {
+    "fajl": "56-s-set.webp",
+    "opis": "Sat: serija, kilaža i ponavljanja",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   }
+  ],
+  "4": [
+   {
+    "fajl": "04-t-pocetna.webp",
+    "opis": "Početna trenera: uplate na čekanju, ko trenira uživo i današnji termini"
+   },
+   {
+    "fajl": "04-t-studio.webp",
+    "opis": "Početna, Tvoj studio: programi, ishrana, paketi, termini i objave"
+   },
+   {
+    "fajl": "04-t-uredi-pocetnu.webp",
+    "opis": "Uredi početnu: redosled prevlačenjem i sakrivanje delova"
+   }
+  ],
+  "5": [
+   {
+    "fajl": "05-t-javi-se.webp",
+    "opis": "Javi se vežbačima: grupe Usporili i Nestali, izbor i poruka sa imenom"
+   },
+   {
+    "fajl": "05-t-redovnost.webp",
+    "opis": "Vežbači sa onima koji su usporili ili nestali i ulazom u Javi se"
+   },
+   {
+    "fajl": "05-t-vezbaci.webp",
+    "opis": "Spisak vežbača sa redovnošću, pretragom, filterima i statusom članarine"
+   }
+  ],
+  "6": [
+   {
+    "fajl": "06-t-poslate-meni.webp",
+    "opis": "Poslate pozivnice, meni Pošalji ponovo i Obriši pozivnicu"
+   },
+   {
+    "fajl": "06-t-pozovi.webp",
+    "opis": "Pozovi novog vežbača, sa primerom mejla koji vežbač dobija"
+   }
+  ],
+  "7": [
+   {
+    "fajl": "07-t-beleska.webp",
+    "opis": "Podaci o vežbaču sa ciljem i beleškom o povredi"
+   },
+   {
+    "fajl": "07-t-kontakt.webp",
+    "opis": "Profil klijenta: članarina, napredak, deljenje i kontakt"
+   },
+   {
+    "fajl": "07-t-profil-vrh.webp",
+    "opis": "Profil klijenta: trenira sada, paket, ishrana, beleška i plan"
+   },
+   {
+    "fajl": "07-t-statistika.webp",
+    "opis": "Treninzi klijenta: volumen i devet brojki statistike"
+   }
+  ],
+  "8": [
+   {
+    "fajl": "08-t-clanarina-meni.webp",
+    "opis": "Meni članarine: izmena, plaćanje, bonus treninzi, nova članarina"
+   },
+   {
+    "fajl": "08-t-dodeli-ishranu.webp",
+    "opis": "Plan ishrane: Iz šablona, Napravi od nule, Ukloni plan"
+   },
+   {
+    "fajl": "08-t-dodeli-program.webp",
+    "opis": "Promena programa: Iz šablona ili Napravi od nule"
+   },
+   {
+    "fajl": "08-t-iz-sablona.webp",
+    "opis": "Dodeli program iz gotovih šablona"
+   }
+  ],
+  "9": [
+   {
+    "fajl": "09-a-fotografije.webp",
+    "opis": "Android: fotografije napretka klijenta i dugme Pre i posle"
+   },
+   {
+    "fajl": "09-t-merenja.webp",
+    "opis": "Merenja klijenta: tabela promena između dva datuma"
+   },
+   {
+    "fajl": "09-t-upisi-trening.webp",
+    "opis": "Ručni upis treninga sa dve vežbe"
+   },
+   {
+    "fajl": "09-t-zdravlje.webp",
+    "opis": "Zdravlje klijenta: puls u mirovanju, koraci, san i kalorije"
+   }
+  ],
+  "10": [
+   {
+    "fajl": "10-t-detalj.webp",
+    "opis": "Detalj uživo: puls, zona, grafik 10 minuta i serije"
+   },
+   {
+    "fajl": "10-t-odmor-puls.webp",
+    "opis": "Detalj uživo: vežbač na odmoru, sa pulsom u zoni 3"
+   },
+   {
+    "fajl": "10-t-uzivo.webp",
+    "opis": "Trenira uživo: dva vežbača, serija, odmor, puls i kalorije"
+   }
+  ],
+  "11": [
+   {
+    "fajl": "11-t-2x-kg.webp",
+    "opis": "Uključen 2× po ruci, važi samo za današnji trening"
+   },
+   {
+    "fajl": "11-t-ispravka.webp",
+    "opis": "Trener upisuje kilažu serije na brojčaniku"
+   },
+   {
+    "fajl": "11-t-pauza.webp",
+    "opis": "Izmena pauze uživo, otvorena numerička tastatura"
+   },
+   {
+    "fajl": "11-t-tip-serije.webp",
+    "opis": "Tip serije uživo, izabran Drop set"
+   }
+  ],
+  "12": [
+   {
+    "fajl": "12-t-dodaj-vezbe.webp",
+    "opis": "Dodaj vežbe u trening koji traje"
+   },
+   {
+    "fajl": "12-t-gde-ide.webp",
+    "opis": "Gde ide nova vežba: prvo mesto, sledeća ili na kraj"
+   },
+   {
+    "fajl": "12-t-redosled.webp",
+    "opis": "Redosled vežbi prevlačenjem, superset se pomera ceo"
+   },
+   {
+    "fajl": "12-t-superset.webp",
+    "opis": "Spoji u superset, izabrane dve vežbe"
+   }
+  ],
+  "13": [
+   {
+    "fajl": "13-t-brze-poruke.webp",
+    "opis": "Brze poruke na ekran treninga i poslate poruke"
+   },
+   {
+    "fajl": "13-t-zaustavi.webp",
+    "opis": "Potvrda Zaustavi trening"
+   }
+  ],
+  "14": [
+   {
+    "fajl": "14-t-dani.webp",
+    "opis": "Program po danima, sa serijama, trajanjem i volumenom"
+   },
+   {
+    "fajl": "14-t-novi-program.webp",
+    "opis": "Novi program: naziv, cilj, nivo i opis"
+   },
+   {
+    "fajl": "14-t-programi.webp",
+    "opis": "Biblioteka programa sa udelom mišića"
+   }
+  ],
+  "15": [
+   {
+    "fajl": "15-t-pauze.webp",
+    "opis": "Uređivač sa kolonom pauze po seriji"
+   },
+   {
+    "fajl": "15-t-serije.webp",
+    "opis": "Uređivač: serije, kilaža, tipovi serija, 2× po ruci i superset"
+   }
+  ],
+  "16": [
+   {
+    "fajl": "16-t-tipovi-serija.webp",
+    "opis": "Svih 11 tipova serije"
+   }
+  ],
+  "17": [
+   {
+    "fajl": "17-t-dodeli-vezbacu.webp",
+    "opis": "Dodela programa, izabran vežbač Luka"
+   },
+   {
+    "fajl": "17-t-posalji-vezbacu.webp",
+    "opis": "Program samo za Anu, vidi ga tek kad ga trener pošalje"
+   }
+  ],
+  "18": [
+   {
+    "fajl": "18-t-biblioteka.webp",
+    "opis": "Biblioteka vežbi sa pretragom i filterima"
+   },
+   {
+    "fajl": "18-t-detalj-vezbe.webp",
+    "opis": "Detalj vežbe sa ilustracijom i omiljenima"
+   },
+   {
+    "fajl": "18-t-filteri.webp",
+    "opis": "Filteri po mišićima, prevučeni na Triceps, Core i Kvadriceps"
+   }
+  ],
+  "19": [
+   {
+    "fajl": "19-t-dani.webp",
+    "opis": "Plan po danima, nedeljni raspored i doručak"
+   },
+   {
+    "fajl": "19-t-novi-plan.webp",
+    "opis": "Novi plan: cilj, kalorije, makroi i beleške"
+   },
+   {
+    "fajl": "19-t-obroci.webp",
+    "opis": "Obroci sa namirnicama i gramima"
+   },
+   {
+    "fajl": "19-t-planovi.webp",
+    "opis": "Planovi ishrane sa kalorijama i makroima"
+   }
+  ],
+  "20": [
+   {
+    "fajl": "20-a-dodaj-namirnicu.webp",
+    "opis": "Android: Dodaj namirnicu sa filterima i kategorijama"
+   },
+   {
+    "fajl": "20-a-nova-namirnica.webp",
+    "opis": "Android: Nova namirnica, grami, mililitri ili na komad"
+   }
+  ],
+  "21": [
+   {
+    "fajl": "21-t-dodeli-plan.webp",
+    "opis": "Dodela plana ishrane vežbaču"
+   },
+   {
+    "fajl": "21-t-nedeljni.webp",
+    "opis": "Nedeljni raspored: izbor jelovnika za dan"
+   }
+  ],
+  "22": [
+   {
+    "fajl": "22-t-kalendar.webp",
+    "opis": "Kalendar dana sa terminima i popunjenošću"
+   },
+   {
+    "fajl": "22-t-termin.webp",
+    "opis": "Detalj termina: ko dolazi, upis i otkazivanje"
+   }
+  ],
+  "23": [
+   {
+    "fajl": "23-t-upisi-gosta.webp",
+    "opis": "Upis gosta bez naloga"
+   },
+   {
+    "fajl": "23-t-upisi-klijenta.webp",
+    "opis": "Upis klijenta u termin, sa skidanjem treninga sa članarine"
+   }
+  ],
+  "24": [
+   {
+    "fajl": "24-t-novi-termin.webp",
+    "opis": "Novi termin za tri dana u nedelji"
+   },
+   {
+    "fajl": "24-t-raspored.webp",
+    "opis": "Nedeljna mreža termina"
+   },
+   {
+    "fajl": "24-t-vrste.webp",
+    "opis": "Vrste sesija i Nova vrsta"
+   }
+  ],
+  "25": [
+   {
+    "fajl": "25-t-finansije.webp",
+    "opis": "Finansije: ovaj mesec, uplatilo, prosek i trend"
+   },
+   {
+    "fajl": "25-t-poslednje-uplate.webp",
+    "opis": "Nije plaćeno i poslednje uplate"
+   }
+  ],
+  "26": [
+   {
+    "fajl": "26-t-po-paketima.webp",
+    "opis": "Prihod po paketima i najbolji klijenti"
+   },
+   {
+    "fajl": "26-t-trend.webp",
+    "opis": "Analitika za 12 meseci"
+   }
+  ],
+  "27": [
+   {
+    "fajl": "27-t-odbij.webp",
+    "opis": "Odbij zahtev"
+   },
+   {
+    "fajl": "27-t-potvrdi.webp",
+    "opis": "Potvrda: Plaćeno ili Platiće kasnije"
+   },
+   {
+    "fajl": "27-t-zahtevi.webp",
+    "opis": "Zahtevi za članarinu, keš i račun"
+   }
+  ],
+  "28": [
+   {
+    "fajl": "28-t-clanarine.webp",
+    "opis": "Članarine vežbača sa filterima"
+   },
+   {
+    "fajl": "28-t-izmeni.webp",
+    "opis": "Izmeni članarinu: plaćanje, status i datumi"
+   },
+   {
+    "fajl": "28-t-poredak.webp",
+    "opis": "Poredak: po isteku, imenu ili aktivnosti"
+   }
+  ],
+  "29": [
+   {
+    "fajl": "29-t-novi-paket.webp",
+    "opis": "Novi paket sa računanjem cene po treningu"
+   },
+   {
+    "fajl": "29-t-paketi.webp",
+    "opis": "Paketi sa cenom po treningu i Najbolja cena"
+   }
+  ],
+  "30": [
+   {
+    "fajl": "30-t-cet.webp",
+    "opis": "Čet sa vežbačem, termin i članarina u zaglavlju"
+   },
+   {
+    "fajl": "30-t-obavestenje-svima.webp",
+    "opis": "Novo obaveštenje svim vežbačima"
+   },
+   {
+    "fajl": "30-t-razgovori.webp",
+    "opis": "Razgovori sa nepročitanom porukom i brzim odgovorom"
+   }
+  ],
+  "31": [
+   {
+    "fajl": "31-t-mesec.webp",
+    "opis": "Kartica Moj mesec u uređivaču"
+   },
+   {
+    "fajl": "31-t-rekord.webp",
+    "opis": "Kartica Rekord u uređivaču"
+   },
+   {
+    "fajl": "31-t-termini.webp",
+    "opis": "Kartica Slobodni termini u uređivaču"
+   },
+   {
+    "fajl": "31-t-zavrsen.webp",
+    "opis": "Kartica Završen trening u uređivaču"
+   }
+  ],
+  "32": [
+   {
+    "fajl": "32-t-izgled.webp",
+    "opis": "Izgled kartice: stil Svetla i druga boja"
+   },
+   {
+    "fajl": "32-t-mesec-klijenta.webp",
+    "opis": "Mesec klijenta, niz od pet slika"
+   },
+   {
+    "fajl": "32-t-potpis.webp",
+    "opis": "Potpis: ime, Instagram, studio i Zapamti kao moj stil"
+   },
+   {
+    "fajl": "32-t-pre-posle.webp",
+    "opis": "Kartica Pre i posle"
+   }
+  ],
+  "33": [
+   {
+    "fajl": "33-t-profil.webp",
+    "opis": "Profil trenera sa brojkama, pretplatom i javnom stranicom"
+   },
+   {
+    "fajl": "33-t-rezervacije-uplata.webp",
+    "opis": "Pravila rezervacije i podaci za uplatu na račun"
+   },
+   {
+    "fajl": "33-t-uredi-profil.webp",
+    "opis": "Uredi profil: studio, specijalnosti i javna stranica"
+   }
+  ],
+  "35": [
+   {
+    "fajl": "35-v-dovrsi-profil.webp",
+    "opis": "Dovrši profil vežbača"
+   },
+   {
+    "fajl": "35-v-kod-poziva.webp",
+    "opis": "Unesi kod poziva"
+   },
+   {
+    "fajl": "35-v-uvod.webp",
+    "opis": "Uvodni ekran: Ja sam Trener ili Ja sam Vežbač"
+   },
+   {
+    "fajl": "35-v-vodic.webp",
+    "opis": "Vodič kroz aplikaciju, korak 1 od 4"
+   }
+  ],
+  "36": [
+   {
+    "fajl": "36-v-ceo-program.webp",
+    "opis": "Rasklopljen ceo program i Nedavno"
+   },
+   {
+    "fajl": "36-v-pocetna.webp",
+    "opis": "Početna vežbača: KRENI, nedelja i Tvoj plan"
+   },
+   {
+    "fajl": "36-v-tvoj-plan.webp",
+    "opis": "Tvoj plan: termini, članarina, napredak, treninzi i program"
+   }
+  ],
+  "37": [
+   {
+    "fajl": "37-v-ekran-treninga.webp",
+    "opis": "Ekran treninga: vežba, puls, kalorije i serije"
+   },
+   {
+    "fajl": "37-v-povezi-uredjaj.webp",
+    "opis": "Poveži uređaj pre treninga"
+   },
+   {
+    "fajl": "37-v-pregled.webp",
+    "opis": "Pregled treninga pre početka"
+   }
+  ],
+  "38": [
+   {
+    "fajl": "38-v-2x-kg.webp",
+    "opis": "Vežba sa bučicama, kilaža 2× po ruci"
+   },
+   {
+    "fajl": "38-v-brojcanik.webp",
+    "opis": "Brojčanik za kilažu i ponavljanja"
+   },
+   {
+    "fajl": "38-v-rpe.webp",
+    "opis": "Ocena težine RPE i Prošli put"
+   }
+  ],
+  "39": [
+   {
+    "fajl": "39-v-ceo-trening.webp",
+    "opis": "Ceo trening: urađeno po vežbama"
+   },
+   {
+    "fajl": "39-v-ispravi.webp",
+    "opis": "Ispravi upisane serije"
+   },
+   {
+    "fajl": "39-v-odmor.webp",
+    "opis": "Odmor: odbrojavanje, puls i sledeća serija"
+   }
+  ],
+  "40": [
+   {
+    "fajl": "56-s-superset.webp",
+    "opis": "Sat: superset",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   },
+   {
+    "fajl": "56-s-kardio.webp",
+    "opis": "Sat: vežba na vreme",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   },
+   {
+    "fajl": "58-s-poruka.webp",
+    "opis": "Sat: poruka trenera usred treninga",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   }
+  ],
+  "41": [
+   {
+    "fajl": "41-v-slobodan.webp",
+    "opis": "Slobodan trening: puls, zone i kalorije"
+   },
+   {
+    "fajl": "41-v-trener-dodao.webp",
+    "opis": "Slobodan trening sa vežbama koje je dodao trener"
+   }
+  ],
+  "42": [
+   {
+    "fajl": "42-v-komentar.webp",
+    "opis": "Komentar treneru posle treninga"
+   },
+   {
+    "fajl": "42-v-po-vezbi.webp",
+    "opis": "Zone pulsa, rezime po vežbi i Podeli trening"
+   },
+   {
+    "fajl": "42-v-zavrsen.webp",
+    "opis": "Trening završen sa novim ličnim rekordom"
+   }
+  ],
+  "43": [
+   {
+    "fajl": "43-v-treninzi.webp",
+    "opis": "Tvoji treninzi: sledeći trening i dani u rotaciji"
+   }
+  ],
+  "44": [
+   {
+    "fajl": "44-v-detalj.webp",
+    "opis": "Detalj treninga sa zonama i serijama"
+   },
+   {
+    "fajl": "44-v-istorija.webp",
+    "opis": "Istorija: 12 nedelja i završeni treninzi"
+   },
+   {
+    "fajl": "44-v-sa-sata.webp",
+    "opis": "Istorija, jezičak Sa sata"
+   }
+  ],
+  "45": [
+   {
+    "fajl": "45-v-lista-cekanja.webp",
+    "opis": "Potvrda: Dodat si na listu čekanja"
+   },
+   {
+    "fajl": "45-v-otkazivanje.webp",
+    "opis": "Potvrda otkazivanja rezervacije"
+   },
+   {
+    "fajl": "45-v-rezervisi.webp",
+    "opis": "Rezerviši trening: raspored dana i stanja termina"
+   }
+  ],
+  "46": [
+   {
+    "fajl": "46-v-ishrana.webp",
+    "opis": "Ishrana za danas i Upisano danas"
+   },
+   {
+    "fajl": "46-v-plan-obroka.webp",
+    "opis": "Plan obroka za danas"
+   }
+  ],
+  "47": [
+   {
+    "fajl": "47-v-na-komad.webp",
+    "opis": "Upis namirnice na komad, uz izbor obroka"
+   },
+   {
+    "fajl": "47-v-trazi.webp",
+    "opis": "Dnevnik ishrane: traži namirnicu"
+   }
+  ],
+  "48": [
+   {
+    "fajl": "48-v-napredak.webp",
+    "opis": "Tvoj napredak: treninzi, niz i aktivnost"
+   },
+   {
+    "fajl": "48-v-rekordi.webp",
+    "opis": "Aktivnost, mesec u brojkama i lični rekordi"
+   }
+  ],
+  "49": [
+   {
+    "fajl": "49-v-novo-merenje.webp",
+    "opis": "Novo merenje: težina, sastav tela i obimi"
+   },
+   {
+    "fajl": "49-v-svi-unosi.webp",
+    "opis": "Svi unosi merenja"
+   },
+   {
+    "fajl": "49-v-tabela.webp",
+    "opis": "Tabela poređenja merenja"
+   }
+  ],
+  "50": [
+   {
+    "fajl": "50-a-fotka.webp",
+    "opis": "Android: jedna fotografija, podeljena sa trenerom"
+   },
+   {
+    "fajl": "50-a-fotografije.webp",
+    "opis": "Android: Telo, poređenje Pre i Posle (demo koristi ilustracije)"
+   }
+  ],
+  "51": [
+   {
+    "fajl": "51-v-clanarina.webp",
+    "opis": "Članska kartica sa preostalim treninzima"
+   },
+   {
+    "fajl": "51-v-istekla.webp",
+    "opis": "Članarina je istekla, sa paketima za produženje"
+   },
+   {
+    "fajl": "51-v-paketi.webp",
+    "opis": "Izaberi paket"
+   }
+  ],
+  "52": [
+   {
+    "fajl": "52-v-ips-qr.webp",
+    "opis": "IPS QR uplatnica i podaci za kopiranje"
+   },
+   {
+    "fajl": "52-v-kes-ili-racun.webp",
+    "opis": "Način plaćanja Na račun, sa IPS QR kodom"
+   },
+   {
+    "fajl": "52-v-tvoji-zahtevi.webp",
+    "opis": "Tvoji zahtevi: čeka potvrdu trenera"
+   }
+  ],
+  "53": [
+   {
+    "fajl": "53-v-podrska.webp",
+    "opis": "Čet sa FitLink podrškom"
+   },
+   {
+    "fajl": "53-v-poruke.webp",
+    "opis": "Poruke sa trenerom i brzi odgovori"
+   },
+   {
+    "fajl": "53-v-profil.webp",
+    "opis": "Tvoj profil"
+   },
+   {
+    "fajl": "53-v-uredi-podatke.webp",
+    "opis": "Uredi podatke i beleške za trenera"
+   }
+  ],
+  "54": [
+   {
+    "fajl": "54-a-zdravstveni.webp",
+    "opis": "Android: Zdravstveni podaci iz Health Connect-a"
+   },
+   {
+    "fajl": "54-v-trening-sa-sata.webp",
+    "opis": "Trening sa sata: puls i minuti po zonama"
+   }
+  ],
+  "55": [
+   {
+    "fajl": "55-s-izbor.webp",
+    "opis": "Sat: izbor treninga"
+   },
+   {
+    "fajl": "55-s-nalog.webp",
+    "opis": "Sat: Uloguj se na iPhone-u"
+   },
+   {
+    "fajl": "55-s-pocetni.webp",
+    "opis": "Sat: sledeći trening i stanje veze"
+   },
+   {
+    "fajl": "55-s-pokretanje.webp",
+    "opis": "Sat: Pokrećem"
+   }
+  ],
+  "56": [
+   {
+    "fajl": "56-s-brojcanik.webp",
+    "opis": "Sat: brojčanik"
+   },
+   {
+    "fajl": "56-s-kardio.webp",
+    "opis": "Sat: vežba na vreme"
+   },
+   {
+    "fajl": "56-s-set.webp",
+    "opis": "Sat: serija, kilaža i ponavljanja"
+   },
+   {
+    "fajl": "56-s-superset.webp",
+    "opis": "Sat: superset"
+   }
+  ],
+  "57": [
+   {
+    "fajl": "57-s-lestvica.webp",
+    "opis": "Sat: zone kao lestvica"
+   },
+   {
+    "fajl": "57-s-prsten.webp",
+    "opis": "Sat: zone kao prsten"
+   },
+   {
+    "fajl": "57-s-tabla.webp",
+    "opis": "Sat: zone kao tabla"
+   },
+   {
+    "fajl": "57-s-traka.webp",
+    "opis": "Sat: zone kao traka"
+   }
+  ],
+  "58": [
+   {
+    "fajl": "58-s-kraj.webp",
+    "opis": "Sat: Bravo, trening završen"
+   },
+   {
+    "fajl": "58-s-pauza.webp",
+    "opis": "Sat: pauza i sledeća serija"
+   },
+   {
+    "fajl": "58-s-poruka.webp",
+    "opis": "Sat: poruka trenera usred treninga"
+   },
+   {
+    "fajl": "58-s-slobodan.webp",
+    "opis": "Sat: slobodan trening"
+   }
+  ],
+  "59": [
+   {
+    "fajl": "59-s-t-poruka.webp",
+    "opis": "Sat trenera: brza poruka"
+   },
+   {
+    "fajl": "59-s-t-puls.webp",
+    "opis": "Sat trenera: upozorenje Zona 5"
+   },
+   {
+    "fajl": "59-s-t-uzivo.webp",
+    "opis": "Sat trenera: ko trenira uživo"
+   },
+   {
+    "fajl": "59-s-t-vezbac.webp",
+    "opis": "Sat trenera: jedan vežbač"
+   }
+  ],
+  "60": [
+   {
+    "fajl": "60-s-t-danas.webp",
+    "opis": "Sat trenera: danas"
+   },
+   {
+    "fajl": "60-s-t-termin.webp",
+    "opis": "Sat trenera: termin"
+   },
+   {
+    "fajl": "60-s-t-zaborav.webp",
+    "opis": "Sat trenera: trening još traje"
+   },
+   {
+    "fajl": "60-s-t-zahtev.webp",
+    "opis": "Sat trenera: zahtev za članarinu"
+   }
+  ],
+  "63": [
+   {
+    "fajl": "63-a-povezani.webp",
+    "opis": "Android: Povezani uređaji, Health Connect i Rad u pozadini"
+   },
+   {
+    "fajl": "63-v-povezani-iphone.webp",
+    "opis": "iPhone: Povezani uređaji"
+   }
+  ],
+  "64": [
+   {
+    "fajl": "64-a-senzor.webp",
+    "opis": "Android: zapamćena traka šalje puls"
+   },
+   {
+    "fajl": "64-a-trazi.webp",
+    "opis": "Android: traženje uređaja, spisak sa signalom"
+   },
+   {
+    "fajl": "64-v-kartica-uredjaja.webp",
+    "opis": "Ekran treninga sa trakom Polar H10 i baterijom"
+   },
+   {
+    "fajl": "64-v-senzor.webp",
+    "opis": "iPhone: Senzor pulsa, koraci pre traženja"
+   }
+  ],
+  "65": [
+   {
+    "fajl": "65-v-huawei.webp",
+    "opis": "Uputstvo za Huawei sat"
+   }
+  ],
+  "66": [
+   {
+    "fajl": "66-v-garmin.webp",
+    "opis": "Uputstvo za Garmin i putevi po modelu"
+   }
+  ],
+  "67": [
+   {
+    "fajl": "63-v-povezani-iphone.webp",
+    "opis": "iPhone: Povezani uređaji",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   },
+   {
+    "fajl": "54-a-zdravstveni.webp",
+    "opis": "Android: Zdravstveni podaci iz Health Connect-a",
+    "isti_fajl_kao_na_drugom_slajdu": true
+   }
+  ],
+  "68": [
+   {
+    "fajl": "68-a-izvestaj.webp",
+    "opis": "Android: izveštaj dijagnostike"
+   },
+   {
+    "fajl": "68-a-rad-u-pozadini.webp",
+    "opis": "Android: Rad u pozadini"
+   },
+   {
+    "fajl": "68-v-dijagnostika.webp",
+    "opis": "Dijagnostika: Šta uređaj šalje"
+   }
+  ],
+  "85": [
+   {
+    "fajl": "85-t-detalj.webp",
+    "opis": "Detalj obaveštenja o rekordu"
+   },
+   {
+    "fajl": "85-t-notifikacije.webp",
+    "opis": "Notifikacije trenera"
+   },
+   {
+    "fajl": "85-t-sta-ti-stize.webp",
+    "opis": "Šta ti stiže: prekidači po vrsti"
+   }
+  ],
+  "86": [
+   {
+    "fajl": "86-t-kako-stize.webp",
+    "opis": "Podsetnik Po terminu, sa živim primerom"
+   },
+   {
+    "fajl": "86-t-pred-termin.webp",
+    "opis": "Podsetnik pred termin, primer Jedna za sve"
+   },
+   {
+    "fajl": "86-t-pregled-dana.webp",
+    "opis": "Jutarnji i večernji pregled"
+   }
+  ],
+  "87": [
+   {
+    "fajl": "87-t-kada-stize.webp",
+    "opis": "Podsetnici za klijente: kada stižu"
+   },
+   {
+    "fajl": "87-t-poruka-klijentima.webp",
+    "opis": "Primer podsetnika sa porukom trenera"
+   },
+   {
+    "fajl": "87-t-rok-poruka.webp",
+    "opis": "Rok za otkazivanje, poruka i vrste treninga"
+   }
+  ],
+  "88": [
+   {
+    "fajl": "88-v-detalj.webp",
+    "opis": "Detalj obaveštenja o članarini"
+   },
+   {
+    "fajl": "88-v-notifikacije.webp",
+    "opis": "Notifikacije vežbača i sledeći trening"
+   }
+  ],
+  "97": [
+   {
+    "fajl": "97-obrisi-nalog.webp",
+    "opis": "Brisanje naloga uz potvrdu mejlom"
+   },
+   {
+    "fajl": "97-prijava.webp",
+    "opis": "Prijava"
+   },
+   {
+    "fajl": "97-registracija.webp",
+    "opis": "Registracija trenera"
+   },
+   {
+    "fajl": "97-zaboravljena.webp",
+    "opis": "Zaboravljena lozinka"
+   }
+  ]
+ },
+ "nedostaje": [
+  {
+   "slajd": 13,
+   "ekran": "Kartica trenera na zaključanom ekranu",
+   "razlog": "Demo je namerno ne pali (AktivnostTrenera.swift), jer Live Activity zamrzava simulator. Treba pravi iPhone."
+  },
+  {
+   "slajd": 20,
+   "ekran": "iPhone: Dodaj namirnicu",
+   "razlog": "Sheet na iPhone-u ima grešku u širini: tekst je odsečen uz levu ivicu (UŽINA se vidi kao JŽINA). Na slajdu je Android."
+  },
+  {
+   "slajd": 23,
+   "ekran": "Lista čekanja kod trenera",
+   "razlog": "U demou niko ne čeka."
+  },
+  {
+   "slajd": 23,
+   "ekran": "Kasno otkazali",
+   "razlog": "Demo ih prikazuje samo kad je današnji dan ponedeljak, sreda ili petak. Snimano u subotu i nedelju."
+  },
+  {
+   "slajd": 38,
+   "ekran": "Uputstvo vežbe",
+   "razlog": "Demo nema tekst uputstva: iPhone ne prikazuje dugme, a Android otvara prazan list."
+  },
+  {
+   "slajd": 40,
+   "ekran": "Superset, vežba na vreme i poruka trenera na telefonu",
+   "razlog": "Demo na telefonu ih ne daje čisto, pa slajd koristi tri ekrana sa sata."
+  },
+  {
+   "slajd": 54,
+   "ekran": "iPhone: Zdravstveni podaci",
+   "razlog": "U demou ekran pokazuje grešku. Na slajdu je isti ekran sa Androida."
+  },
+  {
+   "slajd": 61,
+   "ekran": "Zaključan ekran vežbača i Dynamic Island",
+   "razlog": "Demo ih ne pali. Treba pravi iPhone sa treningom u toku."
+  },
+  {
+   "slajd": 62,
+   "ekran": "Kartica trenera i Android stalno obaveštenje",
+   "razlog": "Demo ih ne pali ni na iPhone-u ni na emulatoru. Treba pravi uređaj."
+  },
+  {
+   "slajd": 67,
+   "ekran": "Sistemski prozor Apple Health dozvola",
+   "razlog": "Nije otvaran, da se ne menjaju dozvole na simulatoru. Slajd koristi red Zdravlje iz Povezanih uređaja."
+  },
+  {
+   "slajd": 96,
+   "ekran": "Kad pretplata nije aktivna",
+   "razlog": "Zahteva -zakljucano, a prezentacija po dogovoru pokazuje otključanu aplikaciju."
+  }
+ ],
+ "za_proveru": [
+  {
+   "tema": "Mejlovi koji liče na prave",
+   "fajlovi": [
+    "07-t-kontakt",
+    "08-t-clanarina-meni",
+    "17-t-dodeli-vezbacu",
+    "21-t-dodeli-plan"
+   ],
+   "napomena": "Demo koristi ime.prezime@gmail.com. Izmišljeno je, ali takve adrese mogu pripadati stvarnim ljudima. Pre slanja partnerima zameniti u demou ili zamutiti."
+  },
+  {
+   "tema": "Pad prihoda",
+   "fajlovi": [
+    "25-t-finansije",
+    "26-t-trend"
+   ],
+   "napomena": "Demo pokazuje -30% i oznaku pad, što je loša poruka na slajdu za partnere."
+  },
+  {
+   "tema": "Greške u tekstu",
+   "fajlovi": [
+    "09-t-upisi-trening",
+    "36-v-tvoj-plan",
+    "36-v-ceo-program"
+   ],
+   "napomena": "Piše \"Ana odradio\" i \"Termin u sreda\". Dani programa pišu \"1 vežba\", a dan ima 5 vežbi."
+  },
+  {
+   "tema": "Uskoro",
+   "fajlovi": [
+    "63-v-povezani-iphone",
+    "63-a-povezani"
+   ],
+   "napomena": "Vide se Fitbit, Polar Flow, WHOOP, Strava i Wear OS, a popis kaže da te veze ne postoje."
+  },
+  {
+   "tema": "Fotografije u demou",
+   "fajlovi": [
+    "32-t-pre-posle",
+    "32-t-izgled",
+    "09-a-fotografije",
+    "50-a-fotografije",
+    "50-a-fotka"
+   ],
+   "napomena": "Pre i posle koristi istu demo fotografiju, a Android ilustracije vežbi umesto fotografija tela."
+  },
+  {
+   "tema": "Vreme na ekranima",
+   "fajlovi": [
+    "13-t-brze-poruke",
+    "30-t-cet",
+    "42-v-zavrsen"
+   ],
+   "napomena": "iPhone statusna traka je 9:41, a vremena u sadržaju su stvarna, kasno uveče. Sat i Android ne podržavaju izmenu pa pokazuju stvarno vreme."
+  },
+  {
+   "tema": "Uključi obaveštenja",
+   "fajlovi": [
+    "88-v-notifikacije",
+    "88-v-detalj"
+   ],
+   "napomena": "Vidi se poziv da se uključe obaveštenja, jer su na simulatoru isključena."
+  },
+  {
+   "tema": "Rok za otkazivanje",
+   "fajlovi": [
+    "33-t-rezervacije-uplata",
+    "87-t-rok-poruka"
+   ],
+   "napomena": "Demo na jednom ekranu ima rok 12 h, a na drugom 4 h."
+  },
+  {
+   "tema": "IPS QR",
+   "fajlovi": [
+    "52-v-ips-qr"
+   ],
+   "napomena": "Račun je izmišljen (160-0000000123456-78), ali QR može da se skenira."
+  },
+  {
+   "tema": "Broj vežbi",
+   "fajlovi": [
+    "18-t-biblioteka",
+    "18-t-filteri"
+   ],
+   "napomena": "Prikazuje 4.699, a popis traži da se taj broj proveri pre objave."
+  },
+  {
+   "tema": "Nazivi vežbi",
+   "fajlovi": [
+    "14-t-dani",
+    "15-t-serije",
+    "15-t-pauze",
+    "18-t-biblioteka"
+   ],
+   "napomena": "Uređivač i biblioteka ističu engleske nazive, a ostatak aplikacije srpske."
+  },
+  {
+   "tema": "Greška u aplikaciji: Huawei i Garmin",
+   "fajlovi": [
+    "65-v-huawei",
+    "66-v-garmin"
+   ],
+   "napomena": "Prvi dodir posle pokretanja otvorio je opšti ekran Senzor pulsa umesto uputstva za izabrani sat. Drugo otvaranje radi. Snimci su sa ispravnog ekrana."
+  }
+ ]
+}

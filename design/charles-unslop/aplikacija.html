@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FitLink ekrani</title>
+<!-- Mockup po skill-u charles-unslop (Charles Liu, prema unslop od Damir Sokolovsky @heydamir, CC BY 4.0). Sadržaj i podaci iz demo režima iOS aplikacije. Samo prikaz. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<style>
+  :root{
+    --dno:#0B0A10; --pozadina:#0F0D15; --kartica:#15121C; --podignuto:#1F1B28; --vise:#2A2535;
+    --linija:rgba(236,228,255,.08);
+    --t1:#F6F3FB; --t2:#B9B2C9; --t3:#8A83A0;
+    --ljub:#7C3AED; --ljub-t:#C4A2FF;
+    --z1:#5B8DEF; --z2:#4CC38A; --z3:#E8C547; --z4:#EE8A3C; --z5:#E5484D;
+    --ok:#4CC38A; --upoz:#E8A33C; --lose:#E5484D;
+    --p:#A98BFF; --uh:#E8C547; --m:#4CC9F0;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#09080D;color:var(--t1);font:400 15px/1.45 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding:56px 40px 80px}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  .strana{max-width:1340px;margin:0 auto}
+  .strana > h1{font-size:28px;font-weight:500;letter-spacing:-.01em}
+  .strana > p{color:var(--t2);margin-top:8px;max-width:44rem}
+  .grupa{margin-top:56px}
+  .grupa > h2{font-size:17px;font-weight:500;color:var(--t2);margin-bottom:20px}
+  .red-tel{display:flex;gap:40px;flex-wrap:wrap}
+  figure{width:390px}
+  figcaption{margin-top:14px;font-size:14px;color:var(--t2);max-width:360px}
+  figcaption b{color:var(--t1);font-weight:500}
+
+  /* Telefon */
+  .tel{position:relative;width:390px;height:844px;border-radius:52px;background:var(--pozadina);overflow:hidden;border:1px solid var(--linija);display:flex;flex-direction:column}
+  .status{height:54px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 32px 0 36px;font-size:15px;font-weight:600}
+  .status .ikone{display:flex;gap:6px;align-items:center}
+  .status svg{width:17px;height:17px}
+  .sadrzaj{flex:1;overflow:hidden;padding:4px 20px 0}
+  .traka-tab{flex:none;height:84px;background:var(--dno);border-top:1px solid var(--linija);display:grid;grid-template-columns:repeat(5,1fr);align-items:start;padding-top:10px}
+  .tab{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--t3)}
+  .tab svg{width:22px;height:22px}
+  .tab.akt{color:var(--t1)}
+  .tab.akt svg{color:var(--ljub-t)}
+  .tab.centar{margin-top:-2px}
+  .tab.centar span{width:48px;height:48px;border-radius:50%;background:var(--ljub);display:grid;place-items:center;color:#fff;position:relative}
+  .tab.centar span svg{color:#fff}
+  .tab.centar em{position:absolute;top:-2px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--t1);color:var(--dno);font:500 11px/18px var(--mono);font-style:normal;text-align:center;padding:0 5px}
+
+  /* Zajednicko */
+  .glava{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:8px 0 20px}
+  .glava h3{font-size:28px;font-weight:500;line-height:1.15;letter-spacing:-.02em}
+  .glava small{display:block;font-size:14px;color:var(--t2);margin-top:4px}
+  .ikd{display:flex;gap:8px}
+  .ikd a{position:relative;width:40px;height:40px;border-radius:10px;background:var(--kartica);display:grid;place-items:center;color:var(--t2)}
+  .ikd a svg{width:18px;height:18px}
+  .ikd a em{position:absolute;top:-4px;right:-4px;min-width:18px;height:18px;border-radius:9px;background:var(--ljub);color:#fff;font:500 11px/18px var(--mono);font-style:normal;text-align:center;padding:0 5px}
+  .k{background:var(--kartica);border-radius:16px;padding:16px}
+  .nas{display:flex;justify-content:space-between;align-items:baseline;margin:24px 0 10px}
+  .nas h4{font-size:16px;font-weight:500}
+  .nas a{font-size:14px;color:var(--ljub-t)}
+  .meta{font-size:13px;color:var(--t3)}
+  .zt{display:inline-grid;grid-template-columns:repeat(5,4px);gap:2px;height:16px;align-items:end}
+  .zt i{display:block;width:4px;border-radius:1px;background:var(--vise)}
+  .zt i:nth-child(1){height:6px}.zt i:nth-child(2){height:8px}.zt i:nth-child(3){height:11px}.zt i:nth-child(4){height:13px}.zt i:nth-child(5){height:16px}
+  .dugme{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:12px;background:var(--ljub);color:#fff;font-weight:500;font-size:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+  .dugme svg{width:18px;height:18px}
+  .dugme.sek{background:var(--podignuto);color:var(--t1);box-shadow:none}
+
+  /* T1 pocetna trenera */
+  .uzivo-k{padding:16px 16px 8px}
+  .uzivo-k .vrh{display:flex;align-items:baseline;gap:10px}
+  .uzivo-k .vrh b{font-size:44px;font-weight:500;line-height:1}
+  .uzivo-k .vrh span{color:var(--t2)}
+  .uzivo-k .vrh i{width:7px;height:7px;border-radius:50%;background:var(--z2);margin-left:auto;align-self:center}
+  .ur{display:grid;grid-template-columns:minmax(0,1fr) auto 52px 52px;align-items:center;gap:10px;padding:12px 0}
+  .ur + .ur{border-top:1px solid var(--linija)}
+  .ur b{display:block;font-weight:500;font-size:15px}
+  .ur small{display:block;font-size:13px;color:var(--t3)}
+  .ur .v{text-align:right;font-size:20px;font-weight:500}
+  .kol{display:grid;grid-template-columns:minmax(0,1fr) auto 52px 52px;gap:10px;font-size:12px;color:var(--t3);margin-top:14px}
+  .kol span:nth-child(n+3){text-align:right}
+  .uplata-red{display:flex;align-items:center;gap:12px;margin-top:8px}
+  .uplata-red .t{flex:1}
+  .uplata-red b{display:block;font-weight:500}
+  .uplata-red small{color:var(--t2);font-size:13px}
+  .uplata-red .ide{font-size:14px;color:var(--ljub-t)}
+  .studio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .pl{background:var(--kartica);border-radius:16px;padding:14px 16px;min-height:104px}
+  .pl.siroka{grid-column:1 / -1}
+  .pl h5{font-size:13px;font-weight:500;color:var(--t2)}
+  .pl .b{color:var(--t1);font-size:28px;font-weight:500;margin-top:6px;line-height:1.1}
+  .pl .b small{font:400 14px "IBM Plex Sans";color:var(--t2);margin-left:6px}
+  .pl p{font-size:13px;color:var(--t3);margin-top:2px}
+  .pl.upoz .b{color:var(--upoz)}
+  .ned{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px}
+  .ned div{text-align:center;font-size:11px;color:var(--t3)}
+  .ned div b{display:block;margin-top:4px;height:22px;border-radius:5px;background:var(--podignuto);font:500 12px/22px var(--mono);color:var(--t2)}
+  .ned div b.puno{background:#2C2147;color:var(--ljub-t)}
+
+  /* T2 detalj uzivo */
+  .det-glava{display:flex;align-items:center;gap:12px;margin:6px 0 4px}
+  .nazad{width:40px;height:40px;border-radius:10px;background:var(--kartica);display:grid;place-items:center;color:var(--t2)}
+  .nazad svg{width:18px;height:18px}
+  .det-glava div b{display:block;font-weight:500;font-size:17px}
+  .det-glava div small{font-size:13px;color:var(--t2)}
+  .det-glava .vreme{margin-left:auto;font-size:15px;color:var(--t2)}
+  .merac{position:relative;height:208px;margin-top:4px}
+  .merac svg{position:absolute;left:50%;top:0;transform:translateX(-50%)}
+  .merac .sr{position:absolute;left:0;right:0;top:70px;text-align:center}
+  .merac .sr b{display:block;font-size:62px;font-weight:500;line-height:1;color:var(--z4)}
+  .merac .sr span{font-size:14px;color:var(--t2)}
+  .blizanci{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .blizanci .k{padding:12px 16px}
+  .blizanci span{font-size:13px;color:var(--t3)}
+  .blizanci b{display:block;font-size:24px;font-weight:500;margin-top:2px}
+  .odmor{display:flex;align-items:center;justify-content:space-between;margin-top:8px;background:#141B2B;border-radius:16px;padding:14px 16px}
+  .odmor b{font-weight:500;display:block}
+  .odmor small{font-size:13px;color:var(--t2)}
+  .odmor .num{font-size:28px;font-weight:500;color:var(--z1)}
+  .graf{margin-top:8px}
+  .graf .r{display:flex;justify-content:space-between;font-size:13px;color:var(--t3)}
+  .graf svg{display:block;margin-top:8px}
+  .poruke{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .poruke a{height:36px;padding:0 14px;border-radius:8px;background:var(--podignuto);display:inline-flex;align-items:center;font-size:14px}
+
+  /* T3 vezbaci */
+  .krug{display:flex;align-items:center;gap:20px;margin-bottom:8px}
+  .krug .leg{display:grid;gap:10px}
+  .krug .leg div{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--t2)}
+  .krug .leg i{width:10px;height:10px;border-radius:3px}
+  .krug .leg b{font-family:var(--mono);color:var(--t1);font-weight:500;min-width:1ch}
+  .javi{display:flex;align-items:center;gap:12px;margin-top:12px}
+  .javi .t{flex:1}
+  .javi b{font-weight:500;display:block}
+  .javi small{font-size:13px;color:var(--t2)}
+  .javi a{height:36px;padding:0 14px;border-radius:8px;background:var(--ljub);color:#fff;display:inline-flex;align-items:center;font-size:14px;font-weight:500}
+  .trazi{display:flex;align-items:center;gap:10px;height:44px;border-radius:10px;background:var(--kartica);padding:0 14px;color:var(--t3);margin-top:16px}
+  .trazi svg{width:18px;height:18px}
+  .filteri{display:flex;gap:6px;margin-top:10px}
+  .filteri a{height:34px;padding:0 12px;border-radius:8px;background:var(--kartica);display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--t2)}
+  .filteri a.akt{background:var(--t1);color:var(--dno)}
+  .filteri a span{font-family:var(--mono);font-size:13px;opacity:.8}
+  .lista{margin-top:12px}
+  .osoba{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0}
+  .osoba + .osoba{border-top:1px solid var(--linija)}
+  .av{width:40px;height:40px;border-radius:50%;background:var(--vise);display:grid;place-items:center;font-size:14px;font-weight:500;color:var(--t2)}
+  .osoba b{display:block;font-weight:500}
+  .osoba small{display:block;font-size:13px;color:var(--t3)}
+  .osoba .st{font-size:13px}
+  .st.ok{color:var(--ok)} .st.upoz{color:var(--upoz)} .st.lose{color:var(--lose)}
+
+  /* V1 pocetna vezbaca */
+  .danas{background:var(--kartica);border-radius:20px;padding:20px}
+  .danas small{font-size:13px;color:var(--t3)}
+  .danas h5{font-size:24px;font-weight:500;line-height:1.15;margin-top:4px}
+  .danas p{font-size:14px;color:var(--t2);margin-top:4px}
+  .vezbe{font-size:14px;color:var(--t2);margin:14px 0 18px}
+  .slicice{display:none}
+  .slicice i{width:44px;height:44px;border-radius:8px;background:var(--podignuto);display:grid;place-items:center;color:var(--t3)}
+  .slicice i svg{width:20px;height:20px}
+  .slicice i.vise{font:500 13px var(--mono);font-style:normal}
+  .sedmica{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:16px}
+  .sedmica div{text-align:center;font-size:12px;color:var(--t3)}
+  .sedmica b{display:block;margin:6px auto 0;width:36px;height:36px;border-radius:50%;font:500 14px/36px var(--mono);color:var(--t2)}
+  .sedmica b.ura{background:var(--podignuto);color:var(--t1)}
+  .sedmica b.dan{background:var(--ljub);color:#fff}
+  .sedmica u{display:block;width:4px;height:4px;border-radius:50%;background:var(--ljub-t);margin:4px auto 0;text-decoration:none}
+  .traka-kc{height:6px;border-radius:3px;background:var(--podignuto);margin-top:10px;overflow:hidden}
+  .traka-kc i{display:block;height:100%;border-radius:3px;background:var(--t2)}
+
+  /* V2 trening */
+  .tr-vrh{display:flex;align-items:center;justify-content:space-between;margin:6px 0 16px}
+  .tr-vrh .sr{font-size:14px;color:var(--t2)}
+  .tr-vrh .sr b{color:var(--t1);font-weight:500}
+  .anim{position:relative;border-radius:20px;background:var(--kartica);display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:18px 20px}
+  .anim .bl span{display:block;font-size:13px;color:var(--t3)}
+  .anim .bl b{display:block;font-size:56px;font-weight:500;line-height:1.05}
+  .dno-anim{grid-column:1 / -1;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--t2);margin-top:8px}
+  .pokret{position:absolute;bottom:12px;right:16px;height:34px;padding:0 12px;border-radius:8px;background:var(--podignuto);display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--t1)}
+  .pokret svg{width:14px;height:14px}
+  .anim svg.figura{position:absolute;right:18px;top:18px;width:150px;height:140px}
+  .hr{display:flex;align-items:center;gap:16px;background:var(--dno);border-radius:12px;padding:10px 14px}
+  .hr div span{display:block;font-size:12px;color:var(--t3)}
+  .hr div b{display:block;font-size:24px;font-weight:500;line-height:1.1}
+  .hr .bpm b{color:var(--z2)}
+  .vezba{margin-top:18px}
+  .vezba small{font-size:13px;color:var(--t3)}
+  .vezba h5{font-size:21px;font-weight:500;line-height:1.2;margin-top:2px}
+  .proslo{margin-top:12px;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--t3)}
+  .proslo b{font-family:var(--mono);font-weight:400;color:var(--t2);background:var(--kartica);border-radius:6px;padding:3px 7px}
+  .serije{margin-top:14px}
+  .sr-kol,.sr-red{display:grid;grid-template-columns:36px 1fr 1fr 40px;gap:8px;align-items:center}
+  .sr-kol{font-size:12px;color:var(--t3);padding:0 0 6px}
+  .sr-kol span:nth-child(2),.sr-kol span:nth-child(3){padding-left:14px}
+  .sr-red{height:48px;margin-top:6px}
+  .sr-red .br{font:500 14px var(--mono);color:var(--t3);text-align:center}
+  .sr-red .p{height:44px;border-radius:10px;background:var(--kartica);display:flex;align-items:center;padding:0 14px;font:500 18px var(--mono)}
+  .sr-red .ck{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;margin:0 auto;background:var(--podignuto);color:var(--t3)}
+  .sr-red .ck svg{width:16px;height:16px}
+  .sr-red.uradjeno .ck{background:rgba(76,195,138,.16);color:var(--ok)}
+  .sr-red.sad .p{background:#22183A;border:1.5px solid var(--ljub);height:48px;font-size:22px}
+  .sr-red.sad .br{color:var(--ljub-t)}
+  .sr-red .tip{font-family:"IBM Plex Sans";font-size:11px;font-weight:500;color:#7FB0FF;margin-left:8px}
+
+  /* V3 ishrana */
+  .kc-vrh{display:flex;align-items:baseline;gap:8px}
+  .kc-vrh b{font-size:56px;font-weight:500;line-height:1}
+  .kc-vrh span{color:var(--t2);font-size:15px}
+  .makro{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+  .makro div span{display:block;font-size:13px;color:var(--t3)}
+  .makro div b{display:block;font:500 17px var(--mono);margin-top:2px}
+  .makro div b small{font-size:13px;color:var(--t3);font-weight:400}
+  .makro .tr{height:4px;border-radius:2px;background:var(--podignuto);margin-top:8px;overflow:hidden}
+  .makro .tr i{display:block;height:100%}
+  .obrok{margin-top:8px}
+  .obrok .zag{display:flex;justify-content:space-between;align-items:baseline}
+  .obrok .zag b{font-weight:500}
+  .obrok .zag span{font-size:13px;color:var(--t3)}
+  .obrok .zag .ok{color:var(--ok)}
+  .nam{display:grid;grid-template-columns:28px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 0;font-size:14px}
+  .nam + .nam{border-top:1px solid var(--linija)}
+  .nam i{width:28px;height:28px;border-radius:7px;background:var(--podignuto);display:grid;place-items:center;color:var(--t3)}
+  .nam i svg{width:15px;height:15px}
+  .nam .g{font-family:var(--mono);font-size:13px;color:var(--t3)}
+  .nam .kcl{font-family:var(--mono);font-size:14px;min-width:3ch;text-align:right}
+  .obrok .zag + .nam{margin-top:6px}
+</style>
+</head>
+<body>
+<div class="strana">
+  <h1>FitLink, ključni ekrani</h1>
+  <p>Šest ekrana iz iOS aplikacije sa podacima iz demo režima. Površine su tamne i mirne, ljubičasta ide samo na glavnu radnju i izbor, a boje zona pulsa su jedine jake boje.</p>
+
+  <section class="grupa">
+    <h2>Trener</h2>
+    <div class="red-tel">
+
+      <!-- T1 Pocetna trenera -->
+      <figure>
+        <div class="tel">
+          <div class="status"><span class="num">9:41</span><span class="ikone"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div>
+          <div class="sadrzaj">
+            <div class="glava">
+              <div><h3>Studio Forma</h3><small>Subota, 8. novembar</small></div>
+              <div class="ikd"><a><i data-lucide="message-circle"></i><em>2</em></a><a><i data-lucide="bell"></i><em>5</em></a></div>
+            </div>
+            <div class="k uzivo-k">
+              <div class="vrh"><b class="num">2</b><span>vežbača trenira sada</span><i></i></div>
+              <div class="kol"><span>Vežbač</span><span>Zona</span><span>bpm</span><span>kcal</span></div>
+              <div class="ur"><div><b>Luka Petrović</b><small>Veslanje u pretklonu, serija 3</small></div><span class="zt" data-z="2"><i></i><i></i><i></i><i></i><i></i></span><span class="v num" style="color:var(--z2)">132</span><span class="v num">386</span></div>
+              <div class="ur"><div><b>Ana Marković</b><small>Odmor 0:45, serija 2</small></div><span class="zt" data-z="4"><i></i><i></i><i></i><i></i><i></i></span><span class="v num" style="color:var(--z4)">151</span><span class="v num">512</span></div>
+            </div>
+            <div class="k uplata-red">
+              <div class="t"><b>2 uplate čekaju potvrdu</b><small class="num">36.000 RSD</small></div>
+              <a class="ide">Otvori</a>
+            </div>
+            <div class="nas"><h4>Tvoj studio</h4></div>
+            <div class="studio">
+              <div class="pl"><h5>Programi</h5><p class="b num">6</p><p>Snaga 8 nedelja</p></div>
+              <div class="pl"><h5>Ishrana</h5><p class="b num">4<small>plana</small></p><p>Cut 2.200 kcal</p></div>
+              <div class="pl siroka"><h5>Termini</h5><p class="b num">15<small>nedeljno, 60 mesta</small></p>
+                <div class="ned"><div>P<b class="puno">3</b></div><div>U<b>2</b></div><div>S<b class="puno">3</b></div><div>Č<b>2</b></div><div>P<b class="puno">3</b></div><div>S<b>2</b></div><div>N<b>0</b></div></div>
+              </div>
+              <div class="pl"><h5>Vežbači</h5><p class="b num">24</p><p>2 pozivnice čekaju</p></div>
+              <div class="pl upoz"><h5>Ističe za 14 dana</h5><p class="b num">3</p><p>članarine</p></div>
+            </div>
+          </div>
+          <nav class="traka-tab"><a class="tab akt"><i data-lucide="house"></i>Početna</a><a class="tab"><i data-lucide="users"></i>Vežbači</a><a class="tab centar"><span><i data-lucide="activity"></i><em>2</em></span></a><a class="tab"><i data-lucide="calendar"></i>Kalendar</a><a class="tab"><i data-lucide="wallet"></i>Finansije</a></nav>
+        </div>
+        <figcaption><b>Početna.</b> Ko trenira sada je na vrhu, sa pulsom i kalorijama iste veličine. Ispod je jedna radnja (uplate) i Tvoj studio.</figcaption>
+      </figure>
+
+      <!-- T2 Uzivo detalj -->
+      <figure>
+        <div class="tel">
+          <div class="status"><span class="num">9:41</span><span class="ikone"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div>
+          <div class="sadrzaj">
+            <div class="det-glava">
+              <a class="nazad"><i data-lucide="chevron-left"></i></a>
+              <div><b>Ana Marković</b><small>Na odmoru, Apple Watch 64%</small></div>
+              <span class="vreme num">1:05:12</span>
+            </div>
+            <div class="merac">
+              <svg id="luk" width="300" height="190" viewBox="0 0 300 190" aria-hidden="true"></svg>
+              <div class="sr"><b class="num">151</b><span>bpm, zona 4 naporno</span></div>
+            </div>
+            <div class="blizanci">
+              <div class="k"><span>Kalorije</span><b class="num">512</b></div>
+              <div class="k"><span>Serija</span><b class="num">2 od 4</b></div>
+            </div>
+            <div class="odmor">
+              <div><b>Odmor</b><small>Rumunsko mrtvo dizanje</small></div>
+              <span class="num">0:45</span>
+            </div>
+            <div class="k graf">
+              <div class="r"><span>Puls, poslednjih 10 min</span><span class="num">min 118, max 164</span></div>
+              <svg width="318" height="64" viewBox="0 0 318 64" aria-hidden="true"><polyline fill="none" stroke="#B9B2C9" stroke-width="1.5" stroke-linejoin="round" points="0,44 18,40 36,30 54,22 72,26 90,40 108,48 126,46 144,34 162,20 180,14 198,22 216,38 234,46 252,42 270,28 288,16 306,18 318,24"/></svg>
+            </div>
+            <div class="nas"><h4>Brza poruka</h4><span class="meta">stiže na telefon i sat</span></div>
+            <div class="poruke"><a>Bravo, samo tako</a><a>Smanji tempo</a><a>Spusti težinu</a><a>Diši dublje</a></div>
+          </div>
+          <nav class="traka-tab"><a class="tab"><i data-lucide="house"></i>Početna</a><a class="tab"><i data-lucide="users"></i>Vežbači</a><a class="tab centar"><span><i data-lucide="activity"></i><em>2</em></span></a><a class="tab"><i data-lucide="calendar"></i>Kalendar</a><a class="tab"><i data-lucide="wallet"></i>Finansije</a></nav>
+        </div>
+        <figcaption><b>Vežbač uživo.</b> Merač zona je ceo vrh ekrana: pet lukova, upaljen onaj u kom je puls. Poruka stiže usred serije.</figcaption>
+      </figure>
+
+      <!-- T3 Vezbaci -->
+      <figure>
+        <div class="tel">
+          <div class="status"><span class="num">9:41</span><span class="ikone"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div>
+          <div class="sadrzaj">
+            <div class="glava">
+              <div><h3>Vežbači</h3><small>4 ukupno</small></div>
+              <div class="ikd"><a><i data-lucide="user-plus"></i></a></div>
+            </div>
+            <div class="k">
+              <div class="krug">
+                <svg width="128" height="128" viewBox="0 0 128 128" aria-hidden="true">
+                  <circle cx="64" cy="64" r="52" fill="none" stroke="#2A2535" stroke-width="16"/>
+                  <circle cx="64" cy="64" r="52" fill="none" stroke="var(--ok)" stroke-width="16" stroke-dasharray="161 327" transform="rotate(-90 64 64)"/>
+                  <circle cx="64" cy="64" r="52" fill="none" stroke="var(--upoz)" stroke-width="16" stroke-dasharray="78 327" stroke-dashoffset="-163" transform="rotate(-90 64 64)"/>
+                  <circle cx="64" cy="64" r="52" fill="none" stroke="var(--lose)" stroke-width="16" stroke-dasharray="78 327" stroke-dashoffset="-245" transform="rotate(-90 64 64)"/>
+                  <text x="64" y="72" text-anchor="middle" fill="#F6F3FB" font-family="IBM Plex Mono" font-size="28" font-weight="500">4</text>
+                </svg>
+                <div class="leg">
+                  <div><i style="background:var(--ok)"></i><b>2</b>redovno, do 14 dana</div>
+                  <div><i style="background:var(--upoz)"></i><b>1</b>usporio, 15 do 45</div>
+                  <div><i style="background:var(--lose)"></i><b>1</b>nestao, preko 45</div>
+                </div>
+              </div>
+              <div class="javi">
+                <div class="t"><b>Javi se Stefanu i Nikoli</b><small>Nisu trenirali više od 14 dana</small></div>
+                <a>Poruka</a>
+              </div>
+            </div>
+            <div class="trazi"><i data-lucide="search"></i>Pretraži</div>
+            <div class="filteri"><a class="akt">Svi <span>4</span></a><a>Aktivni <span>2</span></a><a>Uskoro <span>1</span></a><a>Istekli <span>1</span></a></div>
+            <div class="lista">
+              <div class="osoba"><span class="av">AM</span><div><b>Ana Marković</b><small>Trenirala danas, do 3. dec</small></div><span class="st ok">Aktivna</span></div>
+              <div class="osoba"><span class="av">LP</span><div><b>Luka Petrović</b><small>Trenirao juče, do 17. nov</small></div><span class="st upoz">Uskoro</span></div>
+              <div class="osoba"><span class="av">SI</span><div><b>Stefan Ilić</b><small>Pre 18 dana, do 18. dec</small></div><span class="st ok">Aktivan</span></div>
+              <div class="osoba"><span class="av">NS</span><div><b>Nikola Savić</b><small>Pre 22 dana, istekla 5. nov</small></div><span class="st lose">Istekla</span></div>
+            </div>
+          </div>
+          <nav class="traka-tab"><a class="tab"><i data-lucide="house"></i>Početna</a><a class="tab akt"><i data-lucide="users"></i>Vežbači</a><a class="tab centar"><span><i data-lucide="activity"></i><em>2</em></span></a><a class="tab"><i data-lucide="calendar"></i>Kalendar</a><a class="tab"><i data-lucide="wallet"></i>Finansije</a></nav>
+        </div>
+        <figcaption><b>Vežbači.</b> Krug pokazuje ko redovno trenira, a ispod je jedna radnja: javi se onima koji su nestali.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="grupa">
+    <h2>Vežbač</h2>
+    <div class="red-tel">
+
+      <!-- V1 Pocetna vezbaca -->
+      <figure>
+        <div class="tel">
+          <div class="status"><span class="num">9:41</span><span class="ikone"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div>
+          <div class="sadrzaj">
+            <div class="glava">
+              <div><h3>Danas</h3><small>Trening u 18:00 kod trenera Marka</small></div>
+              <div class="ikd"><a><i data-lucide="message-circle"></i><em>1</em></a><a><i data-lucide="bell"></i><em>3</em></a></div>
+            </div>
+            <div class="danas">
+              <small>Dan 3 od 3, Masa</small>
+              <h5>Celo telo</h5>
+              <p>6 vežbi, oko 60 min</p>
+              <p class="vezbe">Čučanj sa šipkom, potisak sa klupe, veslanje sa bučicom i još 3</p>
+              <a class="dugme"><i data-lucide="play"></i>Kreni</a>
+            </div>
+            <div class="sedmica">
+              <div>Pon<b class="ura num">3</b></div><div>Uto<b class="num">4</b></div><div>Sre<b class="ura num">5</b></div><div>Čet<b class="num">6</b></div><div>Pet<b class="ura num">7</b></div><div>Sub<b class="dan num">8</b><u></u></div><div>Ned<b class="num">9</b></div>
+            </div>
+            <div class="nas"><h4>Tvoj plan</h4></div>
+            <div class="studio">
+              <div class="pl siroka"><h5>Ishrana</h5><p class="b num">810<small>kcal ostalo od 2.230</small></p><div class="traka-kc"><i style="width:64%"></i></div></div>
+              <div class="pl"><h5>Članarina</h5><p class="b num">7<small>treninga</small></p><p>Važi do 3. dec</p></div>
+              <div class="pl"><h5>Napredak</h5><p class="b num">78,5<small>kg</small></p><p class="num">-1,6 kg za mesec</p></div>
+            </div>
+          </div>
+          <nav class="traka-tab"><a class="tab akt"><i data-lucide="house"></i>Početna</a><a class="tab"><i data-lucide="calendar-plus"></i>Rezerviši</a><a class="tab centar"><span><i data-lucide="dumbbell"></i></span></a><a class="tab"><i data-lucide="chart-line"></i>Napredak</a><a class="tab"><i data-lucide="credit-card"></i>Članarina</a></nav>
+        </div>
+        <figcaption><b>Početna.</b> Današnji trening je ceo vrh i ima jedno dugme. Ishrana pokazuje koliko je ostalo, ne koliko je pojedeno.</figcaption>
+      </figure>
+
+      <!-- V2 Trening -->
+      <figure>
+        <div class="tel">
+          <div class="status"><span class="num">9:41</span><span class="ikone"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div>
+          <div class="sadrzaj">
+            <div class="tr-vrh">
+              <a class="nazad"><i data-lucide="chevron-down"></i></a>
+              <span class="sr">Vežba <b class="num">2</b> od 6, <span class="num">24:10</span></span>
+              <a class="nazad"><i data-lucide="ellipsis"></i></a>
+            </div>
+            <div class="anim">
+              <div class="bl"><span>bpm</span><b class="num" style="color:var(--z2)">132</b></div>
+              <div class="bl"><span>kcal</span><b class="num">214</b></div>
+              <div class="dno-anim"><span class="zt" data-z="2"><i></i><i></i><i></i><i></i><i></i></span><span>Zona 2, Apple Watch 86%</span></div>
+              <a class="pokret"><i data-lucide="play"></i>Pokret</a>
+            </div>
+            <div class="vezba">
+              <small>Leđa, 4 serije, odmor 90 s</small>
+              <h5>Sa šipkom veslanje u pretklonu</h5>
+            </div>
+            <div class="proslo">Prošli put, uto 8. sep <b>60×10</b><b>60×10</b><b>62,5×8</b></div>
+            <div class="serije">
+              <div class="sr-kol"><span></span><span>kg</span><span>pon.</span><span></span></div>
+              <div class="sr-red uradjeno"><span class="br">Z</span><span class="p">40</span><span class="p">12</span><span class="ck"><i data-lucide="check"></i></span></div>
+              <div class="sr-red uradjeno"><span class="br">1</span><span class="p">65</span><span class="p">10</span><span class="ck"><i data-lucide="check"></i></span></div>
+              <div class="sr-red uradjeno"><span class="br">2</span><span class="p">67,5</span><span class="p">10</span><span class="ck"><i data-lucide="check"></i></span></div>
+              <div class="sr-red sad"><span class="br">4</span><span class="p">65<span class="tip">Drop set</span></span><span class="p">10</span><span class="ck"><i data-lucide="check"></i></span></div>
+            </div>
+            <a class="dugme" style="margin-top:18px">Završi set 4</a>
+          </div>
+        </div>
+        <figcaption><b>Trening.</b> Serija koja se radi je jedina istaknuta. Kilaža i ponavljanja idu na brojčaniku, a puls i kalorije su uvek na vrhu.</figcaption>
+      </figure>
+
+      <!-- V3 Ishrana -->
+      <figure>
+        <div class="tel">
+          <div class="status"><span class="num">9:41</span><span class="ikone"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span></div>
+          <div class="sadrzaj">
+            <div class="det-glava">
+              <a class="nazad"><i data-lucide="chevron-left"></i></a>
+              <div><b>Ishrana za danas</b><small>Plan od trenera Marka, rekompozicija</small></div>
+            </div>
+            <div class="k" style="margin-top:16px">
+              <div class="kc-vrh"><b class="num">810</b><span>kcal ostalo</span></div>
+              <p class="meta num" style="margin-top:6px">1.420 od 2.230 kcal</p>
+              <div class="makro">
+                <div><span>Proteini</span><b>112<small> / 160 g</small></b><div class="tr"><i style="width:70%;background:var(--p)"></i></div></div>
+                <div><span>UH</span><b>148<small> / 240 g</small></b><div class="tr"><i style="width:62%;background:var(--uh)"></i></div></div>
+                <div><span>Masti</span><b>42<small> / 70 g</small></b><div class="tr"><i style="width:60%;background:var(--m)"></i></div></div>
+              </div>
+            </div>
+            <div class="nas"><h4>Današnji obroci</h4><a>Upiši</a></div>
+            <div class="k obrok">
+              <div class="zag"><b>Doručak <span class="num">08:00</span></b><span class="ok">Upisano</span></div>
+              <div class="nam"><i><i data-lucide="wheat"></i></i><span>Ovsene pahuljice</span><span class="g">80 g</span><span class="kcl">304</span></div>
+              <div class="nam"><i><i data-lucide="milk"></i></i><span>Jogurt</span><span class="g">200 g</span><span class="kcl">122</span></div>
+            </div>
+            <div class="k obrok">
+              <div class="zag"><b>Ručak <span class="num">13:30</span></b><span class="ok">Upisano</span></div>
+              <div class="nam"><i><i data-lucide="drumstick"></i></i><span>Piletina, grudi</span><span class="g">150 g</span><span class="kcl">248</span></div>
+              <div class="nam"><i><i data-lucide="bean"></i></i><span>Kinoa</span><span class="g">80 g</span><span class="kcl">294</span></div>
+              <div class="nam"><i><i data-lucide="leaf"></i></i><span>Avokado</span><span class="g">50 g</span><span class="kcl">80</span></div>
+            </div>
+            <div class="k obrok">
+              <div class="zag"><b>Večera <span class="num">20:00</span></b><span>562 kcal</span></div>
+              <div class="nam"><i><i data-lucide="fish"></i></i><span>Losos</span><span class="g">180 g</span><span class="kcl">374</span></div>
+            </div>
+          </div>
+          <nav class="traka-tab"><a class="tab akt"><i data-lucide="house"></i>Početna</a><a class="tab"><i data-lucide="calendar-plus"></i>Rezerviši</a><a class="tab centar"><span><i data-lucide="dumbbell"></i></span></a><a class="tab"><i data-lucide="chart-line"></i>Napredak</a><a class="tab"><i data-lucide="credit-card"></i>Članarina</a></nav>
+        </div>
+        <figcaption><b>Ishrana.</b> Glavni broj je koliko je ostalo za danas. Obroci se čitaju kao spisak: namirnica, grami, kalorije u istoj koloni.</figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+
+<script>
+  lucide.createIcons({attrs:{'stroke-width':1.5}});
+  // Zonska traka: upali crtice do zone, u boji zone
+  const boje=['var(--z1)','var(--z2)','var(--z3)','var(--z4)','var(--z5)'];
+  document.querySelectorAll('.zt').forEach(t=>{const z=+t.dataset.z;t.querySelectorAll('i').forEach((c,k)=>{if(k<z)c.style.background=boje[z-1];});});
+  // Merac zona: pet lukova, upaljen onaj sa trenutnom zonom
+  (function(){
+    const svg=document.getElementById('luk'); const cx=150, cy=160, r=128, sw=16, zona=4;
+    const pol=(a)=>[cx+r*Math.cos(a), cy+r*Math.sin(a)];
+    const pocetak=Math.PI*1.0, kraj=Math.PI*2.0, n=5, razmak=0.035;
+    const ns='http://www.w3.org/2000/svg';
+    for(let i=0;i<n;i++){
+      const a0=pocetak+(kraj-pocetak)*i/n+razmak, a1=pocetak+(kraj-pocetak)*(i+1)/n-razmak;
+      const [x0,y0]=pol(a0),[x1,y1]=pol(a1);
+      const p=document.createElementNS(ns,'path');
+      p.setAttribute('d',`M${x0} ${y0} A${r} ${r} 0 0 1 ${x1} ${y1}`);
+      p.setAttribute('fill','none'); p.setAttribute('stroke-width',sw); p.setAttribute('stroke-linecap','butt');
+      p.setAttribute('stroke', i===zona-1 ? boje[i] : '#2A2535');
+      svg.appendChild(p);
+    }
+    const a=pocetak+(kraj-pocetak)*((zona-1)+0.55)/n, [tx,ty]=pol(a);
+    const c=document.createElementNS(ns,'circle'); c.setAttribute('cx',tx); c.setAttribute('cy',ty); c.setAttribute('r',5); c.setAttribute('fill','#F6F3FB'); svg.appendChild(c);
+  })();
+</script>
+</body>
+</html>

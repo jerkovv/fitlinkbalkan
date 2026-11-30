@@ -1,0 +1,350 @@
+{
+ "naziv": "Pretplata",
+ "uloga": "Pretplata",
+ "uloga_klasa": "n",
+ "podela": {
+  "nadnaslov": "Sedmi deo",
+  "naslov": "Jedna cena,\n*sve uključeno*",
+  "uvod": "Plaća samo trener. Proba traje 30 dana, bez kartice.",
+  "teme": [
+   "Cena",
+   "Pokretanje pretplate",
+   "Stanja pretplate",
+   "Kartice i fakture",
+   "Nalog i privatnost"
+  ],
+  "ekrani": [
+   {
+    "vrsta": "web",
+    "slika": "92-s-cena.webp",
+    "w": 780,
+    "adresa": "fitlink.rs",
+    "poz": "left:40px;top:220px;z-index:1;"
+   }
+  ],
+  "beleske": "Poslednji deo je cena i nalog."
+ },
+ "slajdovi": [
+  {
+   "broj": 92,
+   "id": "p-cena",
+   "raspored": "racunar-sirok",
+   "oznaka": "Cena",
+   "naslov": "Ista cena, *koliko god klijenata imaš*",
+   "uvod": "Plaća samo trener. Prvih 30 dana je besplatno i bez kartice.",
+   "uz": {
+    "naslov": "U obe pretplate",
+    "stavke": [
+     "Sve uključeno",
+     "Neograničen broj vežbača",
+     "Vežbačima besplatno"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "92-s-cena.webp",
+     "w": 1520,
+     "adresa": "fitlink.rs"
+    }
+   ],
+   "pokriva": {
+    "7.2": {
+     "Vežbačima besplatno": "Vežbačima besplatno",
+     "Proba 30 dana bez kartice": "30 dana je besplatno i bez kartice",
+     "Mesečna: 49 EUR": "49 EUR",
+     "Godišnja: 349 EUR": "349",
+     "Sve uključeno": "Sve uključeno"
+    }
+   },
+   "beleske": "Cena je jednostavna. Mesečno 49 evra, ili godišnje 349 evra, što je oko 29 evra mesečno. U oba plana je sve uključeno i broj vežbača nije ograničen. Vežbači ne plaćaju ništa, a prvih 30 dana je besplatno, bez kartice."
+  },
+  {
+   "broj": 93,
+   "id": "p-pokretanje",
+   "raspored": "racunar",
+   "oznaka": "Pokretanje",
+   "naslov": "Pretplata se pokreće *na sajtu*",
+   "uvod": "Na fitlink.rs/pretplata trener vidi stanje svog naloga i šta sledi.",
+   "tacke": [
+    {
+     "naslov": "Izaberi plan",
+     "tekst": "Mesečno ili godišnje, jednim klikom."
+    },
+    {
+     "naslov": "Dani probe ostaju",
+     "tekst": "Ko izabere plan ranije, ne gubi preostale dane probe."
+    },
+    {
+     "naslov": "Plaćanje karticom",
+     "tekst": "Kartica se unosi na zaštićenom obrascu, preko Stripe-a."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Prečica do kontrolne table"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "93-s-izaberi-plan.webp",
+     "w": 1226,
+     "adresa": "fitlink.rs/pretplata"
+    }
+   ],
+   "pokriva": {
+    "7.3": {
+     "Stranica Trenerski nalog": "fitlink.rs/pretplata",
+     "Izaberi plan": "Izaberi plan",
+     "Preostali dani probe ostaju": "ne gubi preostale dane probe",
+     "Plaćanje karticom preko Stripe-a": "Stripe",
+     "FitLink na računaru": "Prečica do kontrolne table"
+    }
+   },
+   "beleske": "Pretplata se pokreće na sajtu. Trener izabere mesečni ili godišnji plan i unese karticu na zaštićenom obrascu. Ako to uradi pre kraja probe, preostali dani mu ostaju."
+  },
+  {
+   "broj": 94,
+   "id": "p-stanja",
+   "raspored": "racunar-dva",
+   "oznaka": "Stanje naloga",
+   "naslov": "Uvek znaš *gde ti je nalog*",
+   "tacke": [
+    {
+     "naslov": "Datum uvek piše",
+     "tekst": "Do kada traje proba i kada je sledeća naplata."
+    },
+    {
+     "naslov": "Naplata nije uspela",
+     "tekst": "Pristup još traje, a stranica kaže da proveriš karticu."
+    }
+   ],
+   "uz": {
+    "naslov": "Sva stanja",
+    "stavke": [
+     "Proba bez kartice",
+     "Proba sa izabranim planom",
+     "Pretplata je aktivna",
+     "Proba je istekla",
+     "Pretplata je istekla",
+     "Još nemaš pretplatu"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "94-s-proba-sa-karticom.webp",
+     "w": 1000,
+     "adresa": "fitlink.rs/pretplata"
+    },
+    {
+     "vrsta": "web",
+     "slika": "94-s-naplata-nije-uspela.webp",
+     "w": 1000,
+     "adresa": "fitlink.rs/pretplata"
+    }
+   ],
+   "pokriva": {
+    "7.4": {
+     "Stanje: Proba bez kartice": "Proba bez kartice",
+     "Stanje: Proba sa izabranim planom": "Proba sa izabranim planom",
+     "Stanje: Pretplata je aktivna": "Pretplata je aktivna",
+     "Stanje: Naplata nije uspela": "Naplata nije uspela",
+     "Stanje: Proba je istekla": "Proba je istekla",
+     "Stanje: Pretplata je istekla": "Pretplata je istekla",
+     "Stanje: Još nemaš pretplatu": "Još nemaš pretplatu"
+    }
+   },
+   "beleske": "Stranica pretplate uvek jasno kaže u kom je stanju nalog: proba, aktivna pretplata, neuspela naplata ili istek. Uz svako stanje stoji datum i šta trener treba da uradi."
+  },
+  {
+   "broj": 95,
+   "id": "p-kartice",
+   "raspored": "racunar",
+   "obrnuto": true,
+   "oznaka": "Kartice i fakture",
+   "naslov": "Kartice i fakture, *bez traženja*",
+   "tacke": [
+    {
+     "naslov": "Kartice",
+     "tekst": "Dodaš novu i izabereš glavnu, sa koje ide naplata."
+    },
+    {
+     "naslov": "Fakture",
+     "tekst": "Svaki račun otvoriš ili preuzmeš kao PDF."
+    },
+    {
+     "naslov": "Pređi na godišnju",
+     "tekst": "Sa mesečnog plana prelaziš na godišnji i štediš 239 EUR."
+    },
+    {
+     "naslov": "Obnovi za još godinu",
+     "tekst": "Godišnji pretplatnik sam produžava pristup."
+    }
+   ],
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "95-s-kartice-fakture.webp",
+     "w": 1226,
+     "adresa": "fitlink.rs/pretplata"
+    }
+   ],
+   "pokriva": {
+    "7.3": {
+     "Kartice": "Dodaš novu",
+     "Fakture": "Fakture",
+     "Pređi na godišnju": "Pređi na godišnju",
+     "Obnovi za još godinu": "Obnovi za još godinu"
+    }
+   },
+   "beleske": "Sve oko plaćanja je na jednoj stranici: kartice, računi za preuzimanje i prelazak na godišnji plan. Računi su uvek spremni za preuzimanje."
+  },
+  {
+   "broj": 96,
+   "id": "p-otkazivanje",
+   "raspored": "racunar-sirok",
+   "oznaka": "Otkazivanje",
+   "naslov": "Otkažeš kad hoćeš, *podaci ostaju*",
+   "uvod": "Pristup traje do kraja plaćenog perioda. Kad pretplata nije aktivna, svi podaci ostaju sačuvani za nastavak.",
+   "uz": {
+    "naslov": "Jednim klikom",
+    "stavke": [
+     "Otkaži pretplatu",
+     "Reaktiviraj pretplatu"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "94-s-otkazana.webp",
+     "w": 1520,
+     "adresa": "fitlink.rs/pretplata"
+    }
+   ],
+   "pokriva": {
+    "7.3": {
+     "Otkaži pretplatu": "Otkaži pretplatu",
+     "Reaktiviraj pretplatu": "Reaktiviraj pretplatu"
+    },
+    "7.4": {
+     "Stanje: Pretplata je otkazana": "Pretplata je otkazana"
+    }
+   },
+   "beleske": "Pretplatu trener otkazuje sam, a pristup mu ostaje do kraja plaćenog perioda. Podaci ostaju sačuvani, pa može da nastavi tamo gde je stao."
+  },
+  {
+   "broj": 97,
+   "id": "p-nalog",
+   "raspored": "scena",
+   "oznaka": "Nalog i privatnost",
+   "naslov": "Nalog otvoriš sam, *i sam ga zatvoriš*",
+   "tacke": [
+    {
+     "naslov": "Registracija",
+     "tekst": "Ime, mejl i lozinka, pa potvrda na mejlu."
+    },
+    {
+     "naslov": "Zaboravljena lozinka",
+     "tekst": "Na mejl stigne kod, pa upišeš novu."
+    },
+    {
+     "naslov": "Brisanje naloga",
+     "tekst": "Korisnik ga briše sam u aplikaciji, a uputstvo je i na sajtu."
+    }
+   ],
+   "uz": {
+    "naslov": "Još",
+    "stavke": [
+     "Proveri mejl",
+     "Uloguj se",
+     "Nastavi kao poslednji nalog",
+     "Dovrši profil",
+     "Odjavi se",
+     "Politika privatnosti",
+     "Uslovi korišćenja"
+    ]
+   },
+   "ekrani": [
+    {
+     "vrsta": "web",
+     "slika": "97-s-prijava.webp",
+     "w": 552,
+     "adresa": "fitlink.rs/dashboard",
+     "poz": "left:0;top:8px;"
+    },
+    {
+     "vrsta": "web",
+     "slika": "97-s-brisanje-naloga.webp",
+     "w": 552,
+     "adresa": "fitlink.rs/brisanje-naloga",
+     "poz": "left:572px;top:8px;"
+    },
+    {
+     "slika": "97-registracija.webp",
+     "w": 236,
+     "poz": "left:0;top:424px;"
+    },
+    {
+     "slika": "97-prijava.webp",
+     "w": 236,
+     "poz": "left:296px;top:424px;"
+    },
+    {
+     "slika": "97-zaboravljena.webp",
+     "w": 236,
+     "poz": "left:592px;top:424px;"
+    },
+    {
+     "slika": "97-obrisi-nalog.webp",
+     "w": 236,
+     "poz": "left:888px;top:424px;"
+    }
+   ],
+   "pokriva": {
+    "7.1": {
+     "Registruj se kao trener": "Registracija",
+     "Proveri mejl": "Proveri mejl",
+     "Uloguj se": "Uloguj se",
+     "Nastavi kao": "Nastavi kao poslednji nalog",
+     "Zaboravljena lozinka": "Zaboravljena lozinka",
+     "Dovrši profil (trener)": "Dovrši profil",
+     "Odjavi se": "Odjavi se",
+     "Obriši nalog": "Brisanje naloga",
+     "Brisanje naloga na sajtu": "uputstvo je i na sajtu",
+     "Politika privatnosti i Uslovi korišćenja": "Politika privatnosti"
+    }
+   },
+   "beleske": "Trener sam otvara nalog: ime, mejl, lozinka i potvrda na mejlu. Ako zaboravi lozinku, kod stiže na mejl. Svaki korisnik može i sam da obriše nalog iz aplikacije, uz potvrdu, a uputstvo je javno i na sajtu."
+  },
+  {
+   "broj": 98,
+   "id": "kraj",
+   "raspored": "zavrsna",
+   "naslov": "Vidiš ko trenira,\n*dok trenira*",
+   "uvod": "FitLink je spreman za trenere i njihove klijente. Za pitanja, demonstraciju aplikacije i saradnju pišite nam.",
+   "uredjaji": [
+    "info@fitlink.rs",
+    "fitlink.rs",
+    "App Store",
+    "Google Play"
+   ],
+   "ekrani": [
+    {
+     "slika": "10-t-detalj.webp",
+     "w": 396,
+     "poz": "left:0;top:70px;z-index:1;"
+    },
+    {
+     "vrsta": "sat",
+     "slika": "56-s-set.webp",
+     "w": 290,
+     "poz": "left:430px;top:300px;z-index:2;"
+    }
+   ],
+   "beleske": "To je FitLink: trener vodi klijente, termine, članarine, programe i ishranu na jednom mestu, i vidi ko trenira dok trenira. Aplikacija je na App Store-u i Google Play-u, a na fitlink.rs je sve ostalo. Za pitanja, demonstraciju uživo ili saradnju pišite nam na info@fitlink.rs. Hvala vam."
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8"><title>FitLink Kolekcija 01</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:#121214;font-family:Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:210mm;padding:14mm 16mm 12mm;display:flex;flex-direction:column;page-break-after:always;break-after:page;overflow:hidden;position:relative}
+.ph{display:flex;justify-content:space-between;align-items:center;padding-bottom:5mm;border-bottom:.3mm solid #e2e0db}
+.ph h2{font:800 22pt "Inter Tight",sans-serif;letter-spacing:-.02em;margin:0}
+.ph-line{font-size:9pt;color:#6b6a70}
+.ph-mark{height:4.2mm;width:auto}
+.pf{display:flex;justify-content:space-between;font-size:8pt;color:#8a8990;padding-top:3mm;border-top:.3mm solid #e2e0db;font-variant-numeric:tabular-nums}
+/* cover */
+.cover{background:#f3f2ef}
+.cv-top{display:flex;justify-content:space-between;align-items:center;font-size:10pt;color:#6b6a70}
+.cv-mark{height:7mm;width:auto}
+.cv-mid{display:grid;grid-template-columns:1.25fr 1fr;gap:14mm;align-items:end;margin-top:14mm}
+.cv-mid h1{font:800 46pt/0.95 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0}
+.cv-mid p{font-size:11pt;color:#55545a;margin:0;line-height:1.5}
+.cv-hero{flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;align-items:end;margin-top:6mm;background:radial-gradient(120% 90% at 50% 25%,#eceae6,#d9d6cf);border-radius:2mm;padding:6mm 8mm 2mm}
+.cv-hero svg{width:100%;height:auto;max-height:92mm}
+.cv-foot{display:flex;justify-content:space-between;font-size:9pt;color:#55545a;margin-top:5mm}
+const HERO_BACK=['FL-C01','FL-C02','FL-C04','FL-M02','FL-M05'];
+/* overview */
+.ov-line{margin-top:6mm}
+.ov-line h3{font:700 10pt "Inter Tight",sans-serif;margin:0 0 2mm;color:#55545a}
+.ov-row{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm}
+.ov-row figure{margin:0;background:radial-gradient(120% 90% at 50% 25%,#f0eeea,#dedbd5);border-radius:1.5mm;padding:4mm 3mm 2.5mm}
+.ov-row svg{width:100%;height:auto}
+.ov-row figcaption i{font-style:normal;color:#8a8990}
+.ov-row figcaption{font-size:7.5pt;margin-top:1mm;text-align:center}
+.ov-row figcaption b{font-weight:600;color:#6b6a70;margin-right:1mm}
+/* piece page */
+.pp-body{flex:1;display:grid;grid-template-columns:1.55fr 1fr;gap:9mm;padding-block:6mm;min-height:0}
+.pp-stage{display:grid;grid-template-columns:1fr 1fr;gap:2mm;align-items:center;background:radial-gradient(120% 90% at 50% 22%,#efede9,#d8d5ce);border-radius:2mm;padding:6mm 4mm 3mm}
+.pp-side{display:grid;justify-items:center;gap:1mm}
+.pp-side svg{width:100%;height:auto}
+.pp-side small{font-size:8pt;color:#6b6a70}
+.pp-info{display:flex;flex-direction:column;gap:2.4mm;min-width:0}
+.code{font-size:9pt;color:#6b6a70;font-variant-numeric:tabular-nums}
+.pp-info h2{font:800 26pt/1.02 "Inter Tight",sans-serif;letter-spacing:-.025em;margin:0}
+.idea{font-size:10pt;line-height:1.5;color:#45444a;margin:0}
+.pp-info h4{font:700 8.5pt "Inter Tight",sans-serif;margin:2mm 0 0;color:#121214}
+.cws{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm}
+.cws figure{margin:0;background:#f1efeb;border-radius:1.2mm;padding:1.5mm 1mm 1mm;text-align:center}
+.cws svg{width:100%;height:auto}
+.cws figcaption{font-size:7.5pt;color:#45444a}
+.spec{list-style:none;margin:0;padding:0;display:grid;gap:1.6mm;font-size:9pt}
+.spec li{display:grid;grid-template-columns:5.5mm 1fr;gap:2mm;align-items:start}
+.spec b{display:inline-grid;place-items:center;width:4.6mm;height:4.6mm;border-radius:50%;background:#121214;color:#fff;font-size:7pt;font-weight:600}
+.mat{font-size:8pt;color:#6b6a70;margin:auto 0 0}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" id="defs-host"></svg><svg id="top-mark" style="display:none"></svg>
+<main id="doc"></main>
+<script>
+/* Brand vectors from src/components/BrandMark.tsx */
+const GP="M662.2.44l-142.2,81.41v76.48l117.57-67.31,99.98,174.63-255.11,146.05c-10.34,5.92-19.44,1.93-22.88-.06-3.43-1.99-11.42-7.91-11.42-19.82v-36.17s198.53-113.66,198.53-113.66l-32.97-57.6-165.59,94.8-.02-79.69.05-.03v-76.48l-.09.05c-.61-31.48-17.15-59.58-44.49-75.43-27.86-16.15-61.18-16.24-89.13-.24L0,227.37l165.92,289.83,150.04-85.9v-76.48l-125.42,71.8-99.98-174.63L347.39,104.97c10.34-5.92,19.44-1.93,22.87.06,3.43,1.99,11.42,7.91,11.42,19.82v36.17s-189.19,108.31-189.19,108.31l32.97,57.6,156.25-89.45.02,79.69-.23.13v76.48l.27-.15c.61,31.48,17.15,59.58,44.49,75.43,27.86,16.15,61.18,16.24,89.13.24l312.71-179.02L662.2.44Z";
+const WM=`<path d="M985.49,19.31h-4.73v-2.78h12.87v2.78h-4.73v11.98h-3.42v-11.98Z"/><path d="M1008.92,31.3l-.02-8.86-4.35,7.3h-1.54l-4.32-7.11v8.67h-3.21v-14.77h2.83l5.53,9.18,5.44-9.18h2.81l.04,14.77h-3.21Z"/><path d="M281.18,119.51V16.17h64.96v17.72h-45.47v24.95h41.93v17.72h-41.93v42.96h-19.49Z"/><path d="M389.55,119.51V16.17h19.49v103.34h-19.49Z"/><path d="M481.96,119.51V33.89h-30.12v-17.72h79.72v17.72h-30.12v85.63h-19.49Z"/><path d="M574.38,119.51V16.17h19.49v85.63h47.24v17.72h-66.73Z"/><path d="M683.92,119.51V16.17h19.49v103.34h-19.49Z"/><path d="M752.42,119.51V16.17h37.06l20.52,90.05h2.66V16.17h19.19v103.34h-37.06l-20.52-90.05h-2.66v90.05h-19.19Z"/><path d="M880.86,119.51V16.17h19.49v41.04h2.66l33.51-41.04h24.95l-43.11,50.93,44.58,52.41h-25.69l-34.25-41.93h-2.66v41.93h-19.49Z"/><path d="M194.88,0l-41.85,23.96v22.51l34.6-19.81,29.42,51.39-75.08,42.98c-3.04,1.74-5.72.57-6.73-.02-1.01-.59-3.36-2.33-3.36-5.83v-10.64s58.43-33.45,58.43-33.45l-9.7-16.95-48.73,27.9v-23.45s0,0,0,0v-22.51l-.03.02c-.18-9.26-5.05-17.54-13.09-22.2-8.2-4.75-18.01-4.78-26.23-.07L0,66.78l48.83,85.3,44.16-25.28v-22.51l-36.91,21.13-29.42-51.39L102.24,30.76c3.04-1.74,5.72-.57,6.73.02s3.36,2.33,3.36,5.83v10.64s-55.68,31.88-55.68,31.88l9.7,16.95,45.98-26.32v23.45s-.06.04-.06.04v22.51l.08-.04c.18,9.26,5.05,17.54,13.09,22.2,8.2,4.75,18.01,4.78,26.23.07l92.03-52.68L194.88,0Z"/>`;
+const GH=517.2/828.12, WH=152.08/1012.12;
+const IT='Inter Tight, Inter, system-ui, sans-serif';
+
+/* glyph / wordmark centered on (cx,cy), width w */
+const G=(cx,cy,w,f,a='')=>`<path d="${GP}" transform="translate(${(cx-w/2).toFixed(2)} ${(cy-w*GH/2).toFixed(2)}) scale(${(w/828.12).toFixed(5)})" fill="${f}" ${a}/>`;
+const W=(cx,cy,w,f,a='')=>`<g transform="translate(${(cx-w/2).toFixed(2)} ${(cy-w*WH/2).toFixed(2)}) scale(${(w/1012.12).toFixed(5)})" fill="${f}" ${a}>${WM}</g>`;
+const T=(x,y,s,txt,f,o={})=>`<text x="${x}" y="${y}" font-family="${IT}" font-size="${s}" font-weight="${o.w||800}" letter-spacing="${o.ls||0}" text-anchor="${o.a||'middle'}" fill="${f}" ${o.op?`opacity="${o.op}"`:''} ${o.tr?`transform="${o.tr}"`:''}>${txt}</text>`;
+
+/* shared effects: puff (raised), embroidery (thread + relief), reflective, brand gradient, fabric grain */
+const DEFS=`<defs>
+<filter id="fx-puff" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="1.2" stdDeviation=".8" flood-color="#000" flood-opacity=".45"/></filter>
+<filter id="fx-emb" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy=".7" stdDeviation=".4" flood-color="#000" flood-opacity=".55"/></filter>
+<pattern id="pt-emb" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width=".7" height="1.8" fill="#000" fill-opacity=".28"/></pattern>
+<linearGradient id="gr-refl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8f959d"/><stop offset=".42" stop-color="#f1f3f6"/><stop offset=".56" stop-color="#aeb4bc"/><stop offset="1" stop-color="#eef0f3"/></linearGradient>
+<linearGradient id="gr-brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8935E9"/><stop offset=".55" stop-color="#603EEA"/><stop offset="1" stop-color="#E949AE"/></linearGradient>
+<linearGradient id="gr-shade-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".13"/></linearGradient>
+<linearGradient id="gr-shade-h" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".14"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".14"/></linearGradient>
+<filter id="fx-grain"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .12"/></feComponentTransfer><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>`;
+document.getElementById('defs-host').innerHTML=DEFS;
+document.getElementById('top-mark').innerHTML=WM;
+
+/* garment colors */
+const GAR={
+  'Washed Black':'#1d1d20','Bone':'#e7e0d3','Slate':'#4b5059','Deep Violet':'#2c1a52','Heather Grey':'#b9b9bb','Optic White':'#f5f5f2'};
+const OFF='#ede7db', INKK='#1c1c1e', VIO='#8935E9', MAG='#E949AE';
+function rgb(h){const n=parseInt(h.slice(1),16);return [n>>16,(n>>8)&255,n&255]}
+function hex(a){return '#'+a.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('')}
+function light(h){const [r,g,b]=rgb(h);return r*.299+g*.587+b*.114>150}
+/* tone-on-tone ink: a few steps off the garment */
+function tonal(h,k=1){const [r,g,b]=rgb(h);const t=light(h)?-0.13*k:0.16*k;return hex([r,g,b].map(v=>t<0?v*(1+t):v+(255-v)*t))}
+
+const LABEL=(c)=>`<rect x="82" y="392" width="13" height="17" rx="1" fill="${VIO}"/>${G(88.5,400.5,9,'#fff')}`;
+
+/* each piece: front(c), back(c) draw in garment coords (400x440). c = {g, ink, acc} */
+/* heart-rate zones, same as the app (lib/workout/hrZone.ts, LiveDesktop ZONE) */
+const ZONES=[{od:60,do:110,ime:'Lagano',boja:'#007AFF'},{od:110,do:140,ime:'Umereno',boja:'#34C759'},{od:140,do:165,ime:'Teško',boja:'#FF9500'},{od:165,do:200,ime:'Maksimum',boja:'#FF3B30'}];
+const zoneOf=b=>{const i=ZONES.findIndex(z=>b<z.do);return i===-1?3:i};
+const naTraci=b=>{const i=zoneOf(b),z=ZONES[i];return (i+Math.min(1,Math.max(0,(b-z.od)/(z.do-z.od))))/4};
+const LIVE={tiles:[142,156,128,171,135,149],me:172};
+const PIECES=[
+{line:'coach',code:'FL-C01',name:'Coach Staff',idea:'Osnova trenerske uniforme. Znak u puff štampi ton u ton se vidi tek izbliza, a COACH na leđima kaže ko vodi trening.',
+ cw:[['Washed Black',OFF],['Bone',INKK],['Deep Violet',OFF]],
+ front:c=>G(262,116,48,tonal(c.g,1.1),'filter="url(#fx-puff)"')+LABEL(c),
+ back:c=>T(200,118,30,'COACH',c.ink,{ls:9})+T(200,136,7.4,'FITLINK CERTIFIED TRAINER',c.ink,{ls:3,w:600,op:.7}),
+ spec:[['f',262,116,'Leve grudi: znak, puff štampa ton u ton, 7 cm'],['b',200,112,'Gornja leđa: COACH, sitoštampa, 24 cm'],['f',88,400,'Porub: tkana etiketa sa znakom, 2 × 2,5 cm']]},
+
+{line:'coach',code:'FL-C02',name:'Coach Oversized Mark',idea:'Napred samo wordmark. Na leđima znak od 46 cm koji izlazi preko ivice majice, u boji tek malo svetlijoj od tkanine. Komad koji izgleda skupo.',
+ cw:[['Bone','#2a2a2c'],['Slate',OFF],['Washed Black',OFF]],
+ front:c=>W(200,106,96,c.ink)+LABEL(c),
+ back:c=>`<g clip-path="url(#clip-{ID})">${G(258,252,390,tonal(c.g,.8))}</g>`+W(200,58,44,c.ink),
+ spec:[['f',200,106,'Grudi: wordmark, sitoštampa, 13 cm'],['b',240,240,'Leđa: znak 46 cm preko ivice, vodena boja ton u ton'],['b',200,58,'Ispod okovratnika: wordmark, 6 cm']]},
+
+{line:'coach',code:'FL-C03',name:'Coach Sleeve',idea:'Vezen znak na grudima i COACH duž levog rukava. Radi i na treningu i na sastanku sa klijentom.',
+ cw:[['Deep Violet',OFF],['Washed Black',OFF],['Bone','#2c1a52']],
+ front:c=>G(262,116,42,c.ink,'filter="url(#fx-emb)"')+G(262,116,42,'url(#pt-emb)')+T(0,0,12,'COACH',c.ink,{ls:4,tr:'translate(368 120) rotate(67)'})+LABEL(c),
+ back:c=>W(200,60,60,c.ink),
+ spec:[['f',262,116,'Leve grudi: vez znaka, 6 cm'],['f',368,120,'Levi rukav: COACH, sitoštampa, 10 cm'],['b',200,60,'Ispod okovratnika: wordmark, 8 cm']]},
+
+{line:'coach',code:'FL-C04',name:'Coach Uživo',idea:'Na leđima ekran Uživo iz aplikacije: puls šest vežbača u bojama zona, baš kao što ga trener vidi tokom treninga. Napred samo traka zona.',
+ cw:[['Washed Black',OFF],['Slate',OFF],['Deep Violet',OFF]],
+ front:c=>T(244,110,6.5,'UŽIVO',c.ink,{a:'start',ls:2.4,w:700})+ZONES.map((z,i)=>`<rect x="${244+i*9.5}" y="115" width="8.5" height="3" rx="1" fill="${z.boja}"/>`).join('')+LABEL(c),
+ back:c=>{const f=c.ink;let s=`<circle cx="115" cy="94" r="3.4" fill="#FF3B30"/>`+T(123,98,11,'UŽIVO',f,{a:'start',ls:3})+T(288,98,8,'6 VEŽBAČA',f,{a:'end',ls:2,w:600,op:.7});
+  LIVE.tiles.forEach((b,i)=>{const x=112+(i%3)*61,y=110+Math.floor(i/3)*69,z=ZONES[zoneOf(b)];
+   s+=`<rect x="${x}" y="${y}" width="54" height="62" rx="7" fill="none" stroke="${f}" stroke-width="1" opacity=".45"/>`+
+      T(x+8,y+30,23,String(b),f,{a:'start',w:900,ls:-.5})+T(x+8,y+41,6,'BPM',f,{a:'start',w:700,ls:1.5,op:.7})+
+      `<rect x="${x+8}" y="${y+49}" width="38" height="4" rx="2" fill="${z.boja}"/>`});
+  ZONES.forEach((z,i)=>{s+=`<rect x="${112+i*44.5}" y="254" width="42" height="5" rx="2" fill="${z.boja}"/>`+T(112+i*44.5,269,5.8,z.ime.toUpperCase(),f,{a:'start',w:700,ls:1,op:.8})});
+  return s+T(200,300,8.4,'VIDIM KO TRENIRA DOK TRENIRA.',f,{ls:2.4,w:700})},
+ spec:[['b',200,170,'Leđa: ekran Uživo, 24 × 22 cm, DTG (boje zona iz aplikacije)'],['f',262,116,'Leve grudi: traka zona i UŽIVO, 5 cm'],['f',88,400,'Porub: tkana etiketa sa znakom']]},
+
+{line:'coach',code:'FL-C05',name:'Coach Night',idea:'Za treninge napolju posle mraka. Znak i wordmark su od refleksne folije: danju sivi i diskretni, u mraku svetle pod farovima.',
+ cw:[['Washed Black','#d9dde2'],['Slate','#d9dde2'],['Deep Violet','#d9dde2']],
+ front:c=>G(200,112,70,'url(#gr-refl)')+T(200,146,7.6,'COACH',c.ink,{ls:4,w:700})+LABEL(c),
+ back:c=>W(200,110,200,'url(#gr-refl)'),
+ spec:[['f',200,112,'Grudi: znak, refleksna folija (3M), 10 cm'],['b',200,110,'Leđa: wordmark, refleksna folija, 30 cm'],['f',200,146,'Ispod znaka: COACH, sitoštampa']]},
+
+{line:'member',code:'FL-M01',name:'Member Essential',idea:'Najprodavaniji komad: mali znak na sredini grudi, jedna boja, ništa više. Nosi se svaki dan.',
+ cw:[['Heather Grey',INKK],['Optic White',INKK],['Washed Black',OFF]],
+ front:c=>G(200,108,34,c.ink)+LABEL(c),
+ back:c=>T(200,62,7.6,'MEMBER',c.ink,{ls:4,w:700}),
+ spec:[['f',200,108,'Sredina grudi: znak, sitoštampa, 5 cm'],['b',200,60,'Ispod okovratnika: MEMBER, 4 cm']]},
+
+{line:'member',code:'FL-M02',name:'Member Connected',idea:'Na leđima znak kao centar mreže ljudi koji treniraju zajedno. Tanke linije, jedna boja, kao tehnički crtež.',
+ cw:[['Bone','#232325'],['Washed Black',OFF],['Heather Grey','#232325']],
+ front:c=>W(262,116,62,c.ink)+LABEL(c),
+ back:c=>{const f=c.ink,cx=200,cy=196;const N=[[128,120],[162,98],[238,96],[276,124],[296,178],[286,240],[250,284],[200,298],[148,286],[110,244],[100,182],[214,138],[150,160],[256,206],[176,250]];
+  let s='';N.forEach((p,i)=>{s+=`<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="${f}" stroke-width=".8" opacity="${i>10?.9:.45}"/>`});
+  [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],[9,10],[10,0]].forEach(([a,b])=>{s+=`<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" stroke="${f}" stroke-width=".6" opacity=".35"/>`});
+  N.forEach((p,i)=>{s+=`<circle cx="${p[0]}" cy="${p[1]}" r="${i>10?2.4:3.2}" fill="${c.g}" stroke="${f}" stroke-width="1.1"/>`});
+  return s+`<circle cx="${cx}" cy="${cy}" r="30" fill="${c.g}" stroke="${f}" stroke-width="1.2"/>`+G(cx,cy,40,f)+T(200,334,9,'TRENIRAMO ZAJEDNO',f,{ls:5,w:700})},
+ spec:[['f',262,116,'Leve grudi: wordmark, sitoštampa, 9 cm'],['b',200,196,'Leđa: mreža sa znakom, 30 cm, tanke linije 0,6 mm']]},
+
+{line:'member',code:'FL-M03',name:'Member Signature',idea:'Jedini komad sa brend gradijentom. Znak od 13 cm u HD transferu, ograničena serija za članove sa dugim nizom treninga.',
+ cw:[['Washed Black',OFF],['Optic White',INKK],['Deep Violet',OFF]],
+ front:c=>G(200,114,92,'url(#gr-brand)')+LABEL(c),
+ back:c=>W(200,60,48,c.ink)+T(200,78,6.4,'SIGNATURE EDITION',c.ink,{ls:3,w:600,op:.7}),
+ spec:[['f',200,114,'Grudi: znak u brend gradijentu, HD transfer, 13 cm'],['b',200,64,'Ispod okovratnika: wordmark i oznaka serije']]},
+
+{line:'member',code:'FL-M04',name:'Member Wordmark',idea:'Wordmark preko celih grudi u jednoj boji. Najjednostavniji način da se brend vidi sa druge strane sale.',
+ cw:[['Optic White',VIO],['Deep Violet',OFF],['Washed Black',OFF]],
+ front:c=>W(200,112,214,c.ink)+LABEL(c),
+ back:c=>G(200,64,30,c.ink),
+ spec:[['f',200,112,'Grudi: wordmark, sitoštampa, 32 cm'],['b',200,64,'Ispod okovratnika: znak, 4,5 cm']]},
+
+{line:'member',code:'FL-M05',name:'Member Maksimum',idea:'Puls iz aplikacije preko celih leđa: 172 otkucaja, traka zona i oznaka u crvenoj zoni Maksimum. Za one koji treniraju do kraja, dok ih trener gleda uživo.',
+ cw:[['Washed Black',OFF],['Bone',INKK],['Slate',OFF]],
+ front:c=>`<path d="M236 118 h10 l3 -6 l4 13 l4 -17 l4 14 l3 -4 h12" fill="none" stroke="#FF3B30" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>`+LABEL(c),
+ back:c=>{const f=c.ink,b=LIVE.me,zi=zoneOf(b),z=ZONES[zi],mx=110+naTraci(b)*180;
+  let s=`<path d="M104 94 h34 l5 -10 l6 22 l7 -30 l6 26 l5 -12 l4 4 h30 l5 -9 l6 20 l7 -26 l6 22 l5 -10 l4 3 h46" fill="none" stroke="${f}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" opacity=".8"/>`;
+  s+=T(200,204,112,String(b),f,{w:900,ls:-5})+T(200,224,11,'BPM',f,{ls:7,w:700});
+  ZONES.forEach((q,i)=>{s+=`<rect x="${110+i*45.5}" y="244" width="43.5" height="7" rx="3" fill="${q.boja}" opacity="${i===zi?1:.32}"/>`});
+  s+=`<path d="M${mx-5} 236 h10 l-5 6 z" fill="${f}"/><rect x="${mx-1}" y="242" width="2" height="11" fill="${f}"/>`;
+  return s+T(200,276,12,z.ime.toUpperCase(),z.boja,{ls:5,w:800})+T(200,304,8,'TRENER VIDI SVAKI OTKUCAJ.',f,{ls:2.4,w:700})},
+ spec:[['b',200,190,'Leđa: puls, traka zona i oznaka zone, 22 cm, DTG'],['f',262,116,'Leve grudi: linija pulsa u crvenoj, 5 cm']]}
+
+];
+
+const FRONT='M162 28 C178 52 222 52 238 28 L298 40 L344 56 Q372 68 382 96 L398 168 L338 182 L330 150 L330 418 Q200 424 70 418 L70 150 L62 182 L2 168 L18 96 Q28 68 56 56 L102 40 Z';
+const BACK ='M162 28 C182 38 218 38 238 28 L298 40 L344 56 Q372 68 382 96 L398 168 L338 182 L330 150 L330 418 Q200 424 70 418 L70 150 L62 182 L2 168 L18 96 Q28 68 56 56 L102 40 Z';
+let uid=0;
+function garment(isBack,c,art,marks,label){
+  const id='u'+(uid++);const path=isBack?BACK:FRONT;const lt=light(c.g);
+  const edge=lt?'rgba(0,0,0,.2)':'rgba(255,255,255,.16)', st=lt?'rgba(0,0,0,.28)':'rgba(255,255,255,.22)';
+  const inner=isBack?'':`<path d="M162 28 C182 38 218 38 238 28 C222 52 178 52 162 28 Z" fill="${tonal(c.g,lt?1.6:-1.2)}"/>`;
+  const rib=isBack?`<path d="M162 28 C182 38 218 38 238 28 L246 31 C222 47 178 47 154 31 Z" fill="${c.g}" stroke="${edge}" stroke-width="1"/>`
+                  :`<path d="M162 28 C178 52 222 52 238 28 L246 31 C226 62 174 62 154 31 Z" fill="${c.g}" stroke="${edge}" stroke-width="1"/>`;
+  const ribStitch=isBack?'M154 31 C178 47 222 47 246 31':'M154 31 C174 62 226 62 246 31';
+  const m=marks.map((k,i)=>`<g class="mk"><circle cx="${k[0]}" cy="${k[1]}" r="9" fill="#fff" stroke="#121214" stroke-width="1.4"/><text x="${k[0]}" y="${k[1]+3.6}" font-family="${IT}" font-size="10" font-weight="800" text-anchor="middle" fill="#121214">${k[2]}</text></g>`).join('');
+  return `<svg viewBox="0 0 400 440" role="img" aria-label="${label}">
+<defs><clipPath id="clip-${id}"><path d="${path}"/></clipPath></defs>
+<path d="${path}" fill="${c.g}"/>
+<g clip-path="url(#clip-${id})">
+${art.replaceAll('{ID}',id)}
+<rect width="400" height="440" fill="url(#gr-shade-v)"/><rect width="400" height="440" fill="url(#gr-shade-h)"/>
+
+<path d="M98 196 Q114 280 104 384 M302 196 Q286 280 296 384 M150 418 Q156 386 150 356" stroke="${lt?'#000':'#fff'}" stroke-opacity=".05" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+${inner}${rib}
+<g fill="none" stroke="${st}" stroke-width="1" stroke-dasharray="2.5 2.5">
+<path d="${ribStitch}"/><path d="M56 56 Q66 100 70 150 M344 56 Q334 100 330 150"/><path d="M5 157 L64 171 M395 157 L336 171"/><path d="M71 408 Q200 414 329 408"/></g>
+<path d="${path}" fill="none" stroke="${edge}" stroke-width="1.4" stroke-linejoin="round"/>
+${m}</svg>`}
+
+function exportSvg(fn,c){return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440">${DEFS}<defs><clipPath id="clip-x"><path d="${FRONT}"/></clipPath></defs>${fn(c).replaceAll('{ID}','x')}</svg>`.replace(/\n/g,'')}
+
+
+/* ---------- PRINT LAYOUT (A4 landscape) ---------- */
+const root=document.getElementById('doc');
+const LINE={coach:'Linija Coach, za trenere',member:'Linija Member, za članove'};
+function marksFor(p,side){return p.spec.map((s,i)=>[s,i]).filter(([s])=>s[0]===side).map(([s,i])=>[s[1],s[2],i+1])}
+function colorObj(p,i){const [n,ink,acc]=p.cw[i];return {name:n,g:GAR[n],ink,acc:acc||VIO}}
+
+/* cover */
+root.insertAdjacentHTML('beforeend',`<section class="page cover">
+ <div class="cv-top"><svg viewBox="0 0 1012.12 152.08" fill="#121214" class="cv-mark">${WM}</svg><span>Kolekcija 01</span></div>
+ <div class="cv-mid">
+   <h1>Odeća za ljude koji treniraju zajedno.</h1>
+   <p>Deset majica u dve linije: Coach za trenere i Member za članove. Znak ostaje mali i miran, a karakter nose materijal, tehnika štampe i detalji.</p>
+ </div>
+ <div class="cv-hero">${garment(false,colorObj(PIECES[1],0),PIECES[1].front(colorObj(PIECES[1],0)),[],'')}${garment(true,colorObj(PIECES[1],0),PIECES[1].back(colorObj(PIECES[1],0)),[],'')}${garment(false,colorObj(PIECES[7],0),PIECES[7].front(colorObj(PIECES[7],0)),[],'')}</div>
+ <div class="cv-foot"><span>Radni predlog, novembar 2026</span><span>Javi šifru i boju koja ti se najviše dopada, npr. FL-C02 Bone.</span></div>
+</section>`);
+
+const HERO_BACK=['FL-C01','FL-C02','FL-C04','FL-M02','FL-M05'];
+/* overview */
+root.insertAdjacentHTML('beforeend',`<section class="page overview">
+ <header class="ph"><h2>Pregled kolekcije</h2><svg viewBox="0 0 1012.12 152.08" fill="#121214" class="ph-mark">${WM}</svg></header>
+ ${['coach','member'].map(l=>`<div class="ov-line"><h3>${LINE[l]}</h3><div class="ov-row">${PIECES.filter(p=>p.line===l).map(p=>{const c=colorObj(p,0);const back=HERO_BACK.includes(p.code);
+   return `<figure>${garment(back,c,back?p.back(c):p.front(c),[],'')}<figcaption><b>${p.code}</b> ${p.name}${back?' <i>(pozadi)</i>':''}</figcaption></figure>`}).join('')}</div></div>`).join('')}
+</section>`);
+
+/* one page per piece */
+PIECES.forEach((p,n)=>{const c=colorObj(p,0);
+ root.insertAdjacentHTML('beforeend',`<section class="page piece-p">
+  <header class="ph"><span class="ph-line">${LINE[p.line]}</span><svg viewBox="0 0 1012.12 152.08" fill="#121214" class="ph-mark">${WM}</svg></header>
+  <div class="pp-body">
+    <div class="pp-stage">
+      <div class="pp-side">${garment(false,c,p.front(c),[],'')}<small>Napred</small></div>
+      <div class="pp-side">${garment(true,c,p.back(c),[],'')}<small>Pozadi</small></div>
+    </div>
+    <aside class="pp-info">
+      <div class="code">${p.code}</div>
+      <h2>${p.name}</h2>
+      <p class="idea">${p.idea}</p>
+      <h4>Boje</h4>
+      <div class="cws">${p.cw.map((_,i)=>{const k=colorObj(p,i);return `<figure>${garment(false,k,p.front(k),[],'')}<figcaption>${k.name}</figcaption></figure>`}).join('')}</div>
+      <h4>Pozicije i tehnike</h4>
+      <ol class="spec">${p.spec.map((s,i)=>`<li><b>${i+1}</b><span>${s[3]}</span></li>`).join('')}</ol>
+      <p class="mat">100% češljani pamuk, 240 g/m², oversized kroj sa spuštenim ramenom. Mere važe za veličinu L.</p>
+    </aside>
+  </div>
+  <footer class="pf"><span>FitLink Kolekcija 01</span><span>${n+3} / 12</span></footer>
+ </section>`)});
+document.fonts.ready.then(()=>{document.body.dataset.ready='1'});
+</script>

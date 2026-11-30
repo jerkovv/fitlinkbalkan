@@ -1,0 +1,35 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 25: pet pravih ekrana u lepezi, izlaze iz kadra levo, desno i dole. Dno se gasi u mrak da dugme stoji na cistoj podlozi. */
+.o25 .nas{font-size:104px;line-height:1.04}
+.o25 .pod{white-space:nowrap}
+.o25 .t{position:absolute;transform-origin:50% 100%}
+.o25 .mrak{position:absolute;left:0;top:960px;width:1080px;height:390px;z-index:5;
+  background:linear-gradient(180deg,rgba(11,10,16,0) 0%,rgba(11,10,16,.9) 40%,#0B0A10 58%)}
+.o25 .dno{z-index:6}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[540, 1180, 1500]] });
+r.classList.add('o25');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:150px;width:936px">
+    <div class="nas">Sve ovo je<br><em>jedna aplikacija</em></div>
+    <div class="pod" style="margin-top:22px">Programi, ishrana, termini, članarine i puls uživo</div>
+  </div>
+  <div class="t" style="left:-150px;top:640px;z-index:1;transform:rotate(-6deg)">${R.telefon('t-kalendar', 320)}</div>
+  <div class="t" style="left:910px;top:640px;z-index:1;transform:rotate(6deg)">${R.telefon('t-uzivo-spisak', 320)}</div>
+  <div class="t" style="left:96px;top:570px;z-index:2;transform:rotate(-3deg)">${R.telefon('t-uplate', 360)}</div>
+  <div class="t" style="left:624px;top:570px;z-index:2;transform:rotate(3deg)">${R.telefon('t-programi', 360)}</div>
+  <div class="t" style="left:335px;top:500px;z-index:3">${R.telefon('t-pocetna', 410)}</div>
+  <div class="mrak"></div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

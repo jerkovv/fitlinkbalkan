@@ -1,0 +1,24 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 14: brojka 30 je deo naslova (Probaj / 30 / dana sa svojim klijentima), pa se ne ponavlja dva puta */
+.b30{font-size:690px;line-height:.78;letter-spacing:-.055em;white-space:nowrap}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[1120, 520, 1000, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps nad" style="left:72px;top:160px">Besplatna proba</div>
+  <div class="aps nas" style="left:72px;top:190px;font-size:88px">Probaj</div>
+  <div class="aps broj b30" style="left:36px;top:326px">30</div>
+  <div class="aps nas" style="left:72px;top:866px;font-size:88px"><em>dana</em> sa svojim<br>klijentima</div>
+  <div class="aps pod" style="left:72px;top:1078px;white-space:nowrap">Vežbači ulaze tvojim kodom i ne plaćaju ništa</div>
+  ${R.dno('Počni besplatno')}
+`);
+R.gotovo();
+</script></body></html>

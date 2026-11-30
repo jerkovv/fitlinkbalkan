@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<!-- Mockup po skill-u unslop, Damir Sokolovsky (@heydamir), CC BY 4.0 -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FitLink - aplikacija za personalne trenere</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#0B0A10;--bg:#0F0D15;--card:#15121C;--raised:#1F1B28;--raised2:#2A2535;
+  --line:rgba(236,228,255,.08);--line2:rgba(236,228,255,.12);
+  --tx:#F6F3FB;--tx2:#B9B2C9;--tx3:#8A83A0;
+  --acc:#7C3AED;--acc-tx:#C4A2FF;
+  --btn:linear-gradient(100deg,#7C3AED,#5B4BEF);--btn-h:linear-gradient(100deg,#8748F0,#6858F2);
+  --nav-bg:rgba(15,13,21,.92);--watch:#07060A;--qr:#F6F3FB;
+  --z1:#5B8DEF;--z2:#4CC38A;--z3:#E8C547;--z4:#EE8A3C;--z5:#E5484D;
+  --ok:#4cc38a;--bad:#e5484d;
+  --ease:cubic-bezier(0.22,1,0.36,1);
+  --mono:"Geist Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font-family:"Geist",system-ui,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.num,.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+[data-lucide]{width:18px;height:18px;color:var(--tx3);flex:none}
+:focus-visible{outline:2px solid var(--acc-tx);outline-offset:2px;border-radius:6px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2)}
+.nav .wrap{height:64px;display:flex;align-items:center;gap:32px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:600;font-size:17px;letter-spacing:-.01em}
+.logo svg{width:22px;height:22px}
+.links{display:flex;gap:24px;font-size:14px;color:var(--tx2)}
+.links a{transition:color .15s var(--ease)}
+.links a:hover{color:var(--tx)}
+.nav .right{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:14px}
+.nav .right .login{color:var(--tx2)}
+.nav .right .login:hover{color:var(--tx)}
+.menu{display:none;width:36px;height:36px;border-radius:8px;border:1px solid var(--line2);background:var(--raised);align-items:center;justify-content:center}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:10px;font-size:15px;font-weight:500;transition:background-color .15s var(--ease),transform .15s var(--ease);white-space:nowrap}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--btn);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-p:hover{background:var(--btn-h)}
+.btn-s{background:var(--raised);color:var(--tx);border:1px solid var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.btn-s:hover{background:var(--raised2)}
+.btn-sm{height:36px;padding:0 16px;font-size:14px;border-radius:8px}
+.btn-s [data-lucide]{width:16px;height:16px;color:var(--tx2)}
+
+/* hero */
+.hero{padding:80px 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center}
+h1{font-size:64px;line-height:1.04;font-weight:500;letter-spacing:-.03em;max-width:12ch}
+h1 span{color:var(--tx2)}
+.sub{margin-top:24px;font-size:19px;line-height:1.55;color:var(--tx2);max-width:34rem}
+.sub em{font-style:normal;color:var(--tx)}
+.cta{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.plate{position:relative;aspect-ratio:1;width:100%;max-width:580px;justify-self:end}
+.plate canvas{width:100%;height:100%;display:block}
+.note{position:absolute;font-family:var(--mono);font-size:12px;line-height:16px;background:var(--raised);border:1px solid var(--line2);color:var(--tx);padding:6px 8px;border-radius:6px;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.note b{font-weight:500;color:var(--ok)}
+.leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.leaders line{stroke:rgba(236,228,255,.35);stroke-width:1}
+.leaders rect{fill:var(--tx)}
+
+/* window */
+.win{margin-top:64px;border:1px solid var(--line2);border-radius:18px;background:var(--deep);overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.45)}
+.win-bar{height:40px;display:flex;align-items:center;gap:8px;padding:0 16px;border-bottom:1px solid var(--line)}
+.win-bar i{width:10px;height:10px;border-radius:50%;background:var(--raised2)}
+.win-bar .t{margin-left:12px;font-size:12px;color:var(--tx3);font-family:var(--mono)}
+.win-body{display:grid;grid-template-columns:minmax(0,1fr) 380px}
+.live{padding:20px 24px;border-right:1px solid var(--line)}
+.live-h{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.live-h h3{font-size:20px;font-weight:500;letter-spacing:-.01em}
+.live-h .meta{font-size:13px;color:var(--tx3)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);position:relative}
+.dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--ok);animation:ping 2s var(--ease) infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.6}100%{transform:scale(2.6);opacity:0}}
+.rows{display:grid;grid-template-columns:minmax(0,1fr) 112px 96px 128px;column-gap:0}
+.rows .hd{font-size:12px;color:var(--tx3);padding:0 12px 8px;border-bottom:1px solid var(--line)}
+.rows .hd.r,.rows .c.r{text-align:right;justify-content:flex-end}
+.row{display:contents}
+.row .c{display:flex;align-items:center;min-height:60px;padding:0 12px;border-bottom:1px solid var(--line)}
+.row.sel .c{background:var(--raised)}
+.row.sel .c:first-child{border-radius:10px 0 0 10px;box-shadow:inset 2px 0 0 var(--acc-tx)}
+.row.sel .c:last-child{border-radius:0 10px 10px 0}
+.who{display:flex;align-items:center;gap:12px;min-width:0}
+.av{width:32px;height:32px;border-radius:50%;background:var(--raised2);color:var(--tx2);font-size:12px;font-weight:500;display:grid;place-items:center;flex:none}
+.who .n{font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.who .e{font-size:13px;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.big{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:20px;font-weight:500}
+.unit{font-family:var(--mono);font-size:12px;color:var(--tx3);margin-left:4px}
+.zt{display:inline-flex;gap:2px;margin-left:8px;align-items:flex-end}
+.zt i{width:3px;height:12px;border-radius:1px;background:var(--raised2)}
+.dev{font-family:var(--mono);font-size:12px;color:var(--tx3);white-space:nowrap}
+.side{padding:20px 24px}
+.side .lbl{font-size:13px;color:var(--tx2)}
+.side .fig{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.side .fig .big{font-size:32px}
+.side .chart{margin-top:16px}
+.side .chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:12px;margin-top:12px;flex-wrap:wrap}
+.legend span{font-family:var(--mono);font-size:12px;color:var(--tx3);display:flex;align-items:center;gap:6px}
+.legend i{width:8px;height:8px;border-radius:2px}
+.rest{margin-top:20px;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.rest .k{font-size:13px;color:var(--tx2)}
+
+/* sections */
+section{padding:128px 0 0}
+.eyebrow{font-size:14px;color:var(--tx3);margin-bottom:12px}
+h2{font-size:44px;line-height:1.08;font-weight:500;letter-spacing:-.025em;max-width:16ch}
+h2 span{color:var(--tx2)}
+.lead{margin-top:20px;font-size:17px;line-height:1.6;color:var(--tx2);max-width:36rem}
+h3{font-size:16px;font-weight:500}
+.p{font-size:14px;line-height:1.55;color:var(--tx2);margin-top:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.tags{display:flex;gap:16px;flex-wrap:wrap;margin-top:20px}
+.tags span{font-family:var(--mono);font-size:12px;color:var(--tx3);display:flex;align-items:center;gap:6px}
+.tags span::before{content:"";width:4px;height:4px;border-radius:1px;background:var(--tx3)}
+
+/* studio rows (s1-s4) */
+.studio{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;margin-top:0}
+.studio .item{padding:32px;display:flex;flex-direction:column;gap:24px}
+.studio .item h2{font-size:32px;max-width:none}
+.studio .item .lead{font-size:15px;margin-top:12px}
+.s-lock{grid-column:span 7}
+.s-term{grid-column:span 5}
+.s-clan{grid-column:span 5}
+.s-zar{grid-column:span 7}
+.prev{margin-top:auto}
+
+.lock{border-radius:14px;background:var(--deep);border:1px solid var(--line);padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:end}
+.lock .time{font-size:56px;font-weight:500;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.lock .date{font-size:13px;color:var(--tx3);margin-top:4px}
+.la{background:var(--raised);border-radius:14px;padding:12px 16px}
+.la-h{display:flex;justify-content:space-between;font-size:12px;color:var(--tx3);margin-bottom:8px}
+.la-r{display:grid;grid-template-columns:minmax(0,1fr) 72px 64px;align-items:center;height:28px;font-size:13px}
+.la-r .v{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right}
+.la-r .k{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;color:var(--tx2)}
+
+.slots{display:flex;flex-direction:column;gap:8px}
+.slot{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-radius:10px;background:var(--raised)}
+.slot .h{font-family:var(--mono);font-size:13px;color:var(--tx2)}
+.slot .t{font-size:14px}
+.slot .t small{display:block;font-size:12px;color:var(--tx3)}
+.slot .c{font-family:var(--mono);font-size:13px;color:var(--tx2)}
+.cap{display:flex;gap:2px;margin-top:6px}
+.cap i{height:3px;flex:1;border-radius:1px;background:var(--raised2)}
+.cap i.on{background:var(--tx2)}
+
+.ips{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:16px;align-items:center;padding:16px;border-radius:12px;background:var(--raised)}
+.ips .k{font-size:12px;color:var(--tx3)}
+.ips .v{font-size:14px;margin-bottom:8px}
+.ips .amt{font-family:var(--mono);font-size:22px;font-weight:500;font-variant-numeric:tabular-nums}
+.ips svg{width:96px;height:96px;border-radius:8px;background:var(--qr);padding:6px}
+.state{display:flex;gap:8px;margin-top:12px}
+.state span{font-size:12px;padding:4px 8px;border-radius:6px;border:1px solid var(--line2);color:var(--tx2)}
+.state span.on{background:var(--tx);color:var(--bg);border-color:transparent}
+
+.rev-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.rev-top .big{font-size:28px}
+.rev-top .ch{font-family:var(--mono);font-size:12px;color:var(--tx3)}
+.rev-top .ch b{color:var(--ok);font-weight:500}
+.bars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:end;height:140px;margin-top:20px;border-bottom:1px solid var(--line)}
+.bars div{background:var(--raised2);border-radius:4px 4px 0 0}
+.bars div.on{background:var(--acc)}
+.bars-l{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:8px}
+.bars-l span{font-family:var(--mono);font-size:12px;color:var(--tx3);text-align:center}
+.bars-l span.on{color:var(--tx)}
+.unpaid{margin-top:16px;display:flex;justify-content:space-between;font-size:13px;color:var(--tx2);padding-top:12px;border-top:1px solid var(--line)}
+
+/* uzivo section */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start;margin-top:48px}
+.flist{display:flex;flex-direction:column}
+.fi{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:20px 0;border-top:1px solid var(--line)}
+.fi:last-child{border-bottom:1px solid var(--line)}
+.fi [data-lucide]{margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips span{font-size:13px;padding:6px 10px;border-radius:8px;background:var(--raised);border:1px solid var(--line);color:var(--tx)}
+.ath{padding:24px}
+.ath-h{display:flex;align-items:center;gap:12px}
+.ath-h .av{width:40px;height:40px;font-size:14px}
+.ath-h .n{font-size:16px;font-weight:500}
+.ath-h .e{font-size:13px;color:var(--tx3)}
+.ath-h .dev{margin-left:auto}
+.twins{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:20px}
+.tw{padding:16px;border-radius:12px;background:var(--raised)}
+.tw .k{font-size:13px;color:var(--tx2)}
+.tw .big{font-size:32px;margin-top:4px;display:flex;align-items:center}
+.zbar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:20px;gap:2px}
+.zbar i{display:block}
+.zrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:8px}
+.zrow span{font-family:var(--mono);font-size:12px;color:var(--tx3)}
+.plan{margin-top:20px;border-top:1px solid var(--line)}
+.plan-r{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:16px;align-items:center;height:44px;border-bottom:1px solid var(--line);font-size:14px}
+.plan-r .s{font-family:var(--mono);font-size:13px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.plan-r .ok{color:var(--ok)}
+.plan-r.cur{color:var(--tx)}
+.plan-r.cur .nm::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--acc-tx);margin-right:8px;vertical-align:middle}
+.plan-r .nm{color:var(--tx2)}
+.plan-r.cur .nm{color:var(--tx)}
+
+/* klijenti */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:48px}
+.grp{padding:32px}
+.grp h3.g{font-size:20px;letter-spacing:-.01em;margin-bottom:8px}
+.gi{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:16px 0;border-top:1px solid var(--line)}
+.clist{margin-top:24px;display:flex;flex-direction:column;gap:2px}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;height:44px;padding:0 12px;border-radius:8px}
+.cl:nth-child(odd){background:var(--raised)}
+.cl .n{font-size:14px;display:flex;align-items:center;gap:8px}
+.cl .s{font-size:12px;color:var(--tx3);font-family:var(--mono)}
+.sd{width:6px;height:6px;border-radius:50%}
+
+/* programi */
+.prog{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;margin-top:48px;align-items:stretch}
+.day{padding:24px}
+.day-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.day-h h3{font-size:18px}
+.day-h span{font-family:var(--mono);font-size:12px;color:var(--tx3)}
+.ex{display:grid;grid-template-columns:28px minmax(0,1fr) 88px 72px;gap:12px;align-items:center;min-height:52px;border-top:1px solid var(--line);font-size:14px}
+.ex .i{font-family:var(--mono);font-size:12px;color:var(--tx3)}
+.ex .m{font-size:12px;color:var(--tx3)}
+.ex .v{font-family:var(--mono);font-size:13px;color:var(--tx2);text-align:right;font-variant-numeric:tabular-nums}
+.ex .tag{font-size:11px;color:var(--tx2);border:1px solid var(--line2);border-radius:4px;padding:1px 6px;margin-left:8px}
+.lib{padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.lib .huge{font-size:96px;line-height:1;font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.pf{display:flex;flex-direction:column;gap:16px}
+
+/* ishrana */
+.meal{padding:24px}
+.mac{display:grid;grid-template-columns:96px minmax(0,1fr) 96px;align-items:center;gap:16px;height:40px;font-size:14px}
+.mac .tr{height:6px;border-radius:3px;background:var(--raised2);overflow:hidden}
+.mac .tr i{display:block;height:100%;background:var(--tx2);border-radius:3px}
+.mac.kc .tr i{background:var(--acc)}
+.mac .v{font-family:var(--mono);font-size:13px;color:var(--tx2);text-align:right;font-variant-numeric:tabular-nums}
+.mrow{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:48px;border-top:1px solid var(--line);font-size:14px}
+.mrow .h{font-family:var(--mono);font-size:13px;color:var(--tx3)}
+.mrow .k{font-family:var(--mono);font-size:13px;color:var(--tx2)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+
+/* watch */
+.watches{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:48px}
+.wcard{padding:32px;display:grid;grid-template-columns:168px minmax(0,1fr);gap:32px;align-items:center}
+.watch{width:168px;height:204px;border-radius:44px;background:var(--watch);border:6px solid var(--raised2);padding:16px 14px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.watch .wt{display:flex;justify-content:space-between;font-size:11px;color:var(--tx3)}
+.watch .wr{display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.watch .wr .v{font-family:var(--mono);font-variant-numeric:tabular-nums;display:flex;align-items:center}
+.watch .zt i{width:2px;height:9px}
+.watch .bpm{font-family:var(--mono);font-size:40px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums;margin-top:4px}
+.watch .msg{margin-top:auto;font-size:12px;background:var(--raised);border-radius:10px;padding:8px}
+.devs{display:flex;gap:32px;flex-wrap:wrap;margin-top:32px;align-items:center}
+.devs span{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--tx2)}
+.devs .note2{font-size:14px;color:var(--tx3);max-width:36rem}
+
+/* vezbaci */
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;margin-top:48px}
+.vi{padding:20px 0;border-top:1px solid var(--line)}
+.vi .ix{font-family:var(--mono);font-size:12px;color:var(--tx3);margin-bottom:8px}
+.extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:48px}
+.extra p{font-size:14px;color:var(--tx2);line-height:1.6}
+.extra p b{color:var(--tx);font-weight:500}
+
+/* platforme */
+.plat{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:48px}
+.plat > div{background:var(--card);padding:24px;display:flex;flex-direction:column;gap:12px;min-height:180px}
+.plat a{text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+
+/* cena */
+.price{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,4fr) minmax(0,4fr);gap:24px;margin-top:48px;align-items:stretch}
+.inc{padding:8px 0}
+.inc li{list-style:none;display:flex;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+.inc [data-lucide]{width:16px;height:16px}
+.tier{padding:32px;display:flex;flex-direction:column}
+.tier .nm{font-size:15px;color:var(--tx2)}
+.tier .pr{display:flex;align-items:baseline;gap:8px;margin-top:12px}
+.tier .pr .big{font-size:56px;letter-spacing:-.03em;font-family:"Geist",sans-serif;font-weight:500}
+.tier .pr span{font-size:14px;color:var(--tx3)}
+.tier .d{font-size:14px;color:var(--tx2);margin-top:12px;line-height:1.55}
+.tier .btn{margin-top:auto;width:100%}
+.tier .sp{height:32px}
+.free{margin-top:24px;font-size:14px;color:var(--tx2)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px;margin-top:0}
+.qa{border-top:1px solid var(--line)}
+.q{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px}
+.q h3{font-size:15px}
+.q p{font-size:14px;color:var(--tx2)}
+.q a{color:var(--tx);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+
+/* kraj */
+.end{padding:128px 0 96px}
+.end-box{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px;align-items:end;padding-top:48px;border-top:1px solid var(--line)}
+.end h2{font-size:56px;max-width:14ch}
+.end .mail{margin-top:20px;font-size:14px;color:var(--tx3)}
+.end .mail a{color:var(--tx2)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;gap:24px;align-items:center;height:72px;font-size:13px;color:var(--tx3);flex-wrap:wrap}
+footer .wrap .l{display:flex;gap:20px;margin-left:auto}
+footer a:hover{color:var(--tx)}
+
+/* entrance */
+@media (prefers-reduced-motion:no-preference){
+  .hero-grid > *{animation:rise .5s var(--ease) both}
+  .hero-grid > *:nth-child(2){animation-delay:.06s}
+  .win{animation:rise .5s var(--ease) .12s both}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){.dot::after{animation:none}}
+
+/* responsive */
+@media (max-width:1080px){
+  .win-body{grid-template-columns:minmax(0,1fr)}
+  .live{border-right:0;border-bottom:1px solid var(--line)}
+  .studio .item{grid-column:span 12}
+  .split,.prog,.faq,.end-box{grid-template-columns:minmax(0,1fr);gap:32px}
+  .watches{grid-template-columns:minmax(0,1fr)}
+  .price{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .price .inc{grid-column:span 2}
+  .plat{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .wrap{padding:0 16px}
+  .links,.nav .right .login,.nav .right .btn{display:none}
+  .menu{display:flex}
+  .hero{padding-top:48px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  h1{font-size:40px}
+  .sub{font-size:17px;margin-top:16px}
+  .cta{margin-top:24px}
+  .cta .btn{flex:1}
+  .plate{justify-self:center;max-width:380px}
+  .note{font-size:11px;padding:4px 6px}
+  .plate .note[data-at^="0.70"]{left:auto!important;right:0}
+  .plate .note[data-at^="0.78"]{left:auto!important;right:0}
+  .win{margin-top:40px;border-radius:14px}
+  .live,.side{padding:16px}
+  .rows{grid-template-columns:minmax(0,1fr) 92px 64px}
+  .rows .dv{display:none}
+  .row .c{padding:0 8px}
+  .big{font-size:17px}
+  section{padding-top:96px}
+  h2,.studio .item h2{font-size:30px}
+  .studio .item{padding:20px}
+  .lock{grid-template-columns:minmax(0,1fr);gap:16px}
+  .lock .time{font-size:44px}
+  .twins{grid-template-columns:1fr 1fr}
+  .twins .tw:last-child{grid-column:span 2}
+  .two,.vgrid,.extra,.facts,.price,.plat{grid-template-columns:minmax(0,1fr)}
+  .price .inc{grid-column:auto}
+  .wcard{grid-template-columns:minmax(0,1fr);justify-items:start;padding:20px}
+  .grp{padding:20px}
+  .ex{grid-template-columns:24px minmax(0,1fr) 72px}
+  .ex .v.w{display:none}
+  .lib .huge{font-size:72px}
+  .q{grid-template-columns:minmax(0,1fr);gap:8px}
+  .end{padding:96px 0 64px}
+  .end h2{font-size:36px}
+  footer .wrap{height:auto;padding:24px 16px}
+  footer .wrap .l{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="FitLink">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#7C3AED"/><path d="M7 15.5l3-3 2.5 2.5L17 10.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      FitLink
+    </a>
+    <nav class="links" aria-label="Glavni meni">
+      <a href="#uzivo">Za trenere</a>
+      <a href="#vezbaci">Za vežbače</a>
+      <a href="#sat">Apple Watch</a>
+      <a href="#cena">Cena</a>
+    </nav>
+    <div class="right">
+      <a class="login" href="#">Prijavi se</a>
+      <a class="btn btn-p btn-sm" href="#cena">Počni besplatno</a>
+      <button class="menu" aria-label="Meni"><i data-lucide="menu"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1>Vidiš ko trenira, <span>dok trenira</span></h1>
+        <p class="sub">FitLink je aplikacija za personalne trenere i njihove vežbače: puls i kalorije uživo, termini, članarine, programi i ishrana, na telefonu, satu i računaru. <em>Prvih 30 dana besplatno, bez kartice.</em></p>
+        <div class="cta">
+          <a class="btn btn-p" href="#cena">Počni besplatno</a>
+          <a class="btn btn-s" href="#platforme"><i data-lucide="smartphone"></i>Preuzmi aplikaciju</a>
+        </div>
+      </div>
+      <div class="plate" id="plate">
+        <canvas id="plateCanvas" aria-label="Ploča tega od 20 kg nacrtana ciframa, sa beleškama iz treninga" role="img"></canvas>
+        <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+        <div class="note" data-at="0.70,0.30" style="left:66%;top:6%">Serija 4 · 100 kg × 6</div>
+        <div class="note" data-at="0.26,0.36" style="left:-2%;top:14%">Puls 164</div>
+        <div class="note" data-at="0.78,0.70" style="left:72%;top:84%">Odmor 1:30</div>
+        <div class="note" data-at="0.33,0.74" style="left:0%;top:88%">Rekord <b>+2,5 kg</b></div>
+      </div>
+    </div>
+
+    <div class="win" role="img" aria-label="Pregled ekrana Uživo u FitLink-u">
+      <div class="win-bar"><i></i><i></i><i></i><span class="t">fitlink.rs/dashboard/uzivo</span></div>
+      <div class="win-body">
+        <div class="live">
+          <div class="live-h"><span class="dot" aria-hidden="true"></span><h3>Uživo</h3><span class="meta">4 vežbača trenira · termin 19:00</span></div>
+          <div class="rows" id="liveRows">
+            <div class="hd">Vežbač</div><div class="hd r">Puls</div><div class="hd r">Kalorije</div><div class="hd r dv">Uređaj</div>
+          </div>
+        </div>
+        <div class="side">
+          <div class="lbl">Marko Petrović · poslednjih 10 minuta</div>
+          <div class="fig"><span class="big">164</span><span class="unit">bpm</span><span class="zt" id="selZt"></span></div>
+          <div class="chart"><svg id="hrChart" viewBox="0 0 332 160" aria-hidden="true"></svg></div>
+          <div class="legend">
+            <span><i style="background:var(--z1)"></i>Z1</span><span><i style="background:var(--z2)"></i>Z2</span><span><i style="background:var(--z3)"></i>Z3</span><span><i style="background:var(--z4)"></i>Z4</span><span><i style="background:var(--z5)"></i>Z5</span>
+          </div>
+          <div class="rest"><span class="k">Odmor do sledeće serije</span><span class="big" style="font-size:17px">1:12</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- S1-S4 -->
+<section id="studio">
+  <div class="wrap studio">
+    <article class="card item s-lock">
+      <div>
+        <h2>Cela grupa na zaključanom ekranu</h2>
+        <p class="lead">Live Activity drži aktivne vežbače na zaključanom ekranu iPhone-a: ko trenira, puls i kalorije, bez otključavanja. Boja prati zonu pulsa, pa odmah vidiš ko gura, a ko odmara.</p>
+      </div>
+      <div class="prev lock">
+        <div><div class="time">19:24</div><div class="date">utorak, 11. novembar</div></div>
+        <div class="la">
+          <div class="la-h"><span>FitLink · uživo</span><span>3 trenira</span></div>
+          <div class="la-r"><span>Marko P.</span><span class="v" data-hr="164"></span><span class="k">412 kcal</span></div>
+          <div class="la-r"><span>Jelena S.</span><span class="v" data-hr="128"></span><span class="k">286 kcal</span></div>
+          <div class="la-r"><span>Nikola I.</span><span class="v" data-hr="149"></span><span class="k">351 kcal</span></div>
+        </div>
+      </div>
+      <div class="tags" style="margin-top:0"><span>Uživo</span><span>Zone pulsa</span><span>Bez otključavanja</span></div>
+    </article>
+
+    <article class="card item s-term">
+      <div>
+        <h2>Termini se popune sami</h2>
+        <p class="lead">Individualni, mala grupa ili grupni, svaki sa svojim kapacitetom. Klijenti rezervišu sami, a kad neko otkaže, lista čekanja popuni mesto. Otkazni rok određuješ ti, a kasno otkazivanje se računa kao trening. Klijente bez aplikacije i goste upisuješ sam.</p>
+      </div>
+      <div class="prev slots">
+        <div class="slot"><span class="h">18:00</span><span class="t">Mala grupa<small>Snaga, donji deo</small><span class="cap"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span class="c">4/6</span></div>
+        <div class="slot"><span class="h">19:00</span><span class="t">Individualni<small>Ana Marković</small></span><span class="c">1/1</span></div>
+        <div class="slot"><span class="h">20:00</span><span class="t">Grupni<small>2 na listi čekanja</small><span class="cap"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></span><span class="c">8/8</span></div>
+      </div>
+    </article>
+
+    <article class="card item s-clan">
+      <div>
+        <h2>Članarina u dva klika</h2>
+        <p class="lead">Paketi na mesec ili na broj treninga. Klijent pošalje zahtev, ti potvrdiš kešom ili na račun, ili ga vodiš kao neplaćenog dok novac ne stigne. Klijent ima uplatnicu sa IPS QR kodom i podsetnik 3 dana pre isteka, na dan isteka i kad potroši paket.</p>
+      </div>
+      <div class="prev">
+        <div class="ips">
+          <div>
+            <div class="k">Paket</div>
+            <div class="v">12 treninga · Stefan Jovanović</div>
+            <div class="k">Za uplatu</div>
+            <div class="amt">7.200 RSD</div>
+          </div>
+          <svg id="qr" viewBox="0 0 29 29" shape-rendering="crispEdges" aria-label="IPS QR kod"></svg>
+        </div>
+        <div class="state"><span>Keš</span><span class="on">Račun</span><span>Nije plaćeno</span></div>
+      </div>
+    </article>
+
+    <article class="card item s-zar">
+      <div>
+        <h2>Znaš koliko si zaradio</h2>
+        <p class="lead">Prihod po mesecu i po paketu, za 3, 6 ili 12 meseci. Prosek po aktivnom klijentu, šta čeka potvrdu i spisak onih koji još nisu platili.</p>
+      </div>
+      <div class="prev">
+        <div class="rev-top">
+          <div><div class="k" style="font-size:13px;color:var(--tx2)">Novembar 2026</div><div class="big num">186.400 RSD</div></div>
+          <div class="ch"><b>+12%</b> vs oktobar · prosek 8.100 RSD po klijentu</div>
+        </div>
+        <div class="bars" aria-hidden="true"><div style="height:52%"></div><div style="height:61%"></div><div style="height:58%"></div><div style="height:70%"></div><div style="height:80%"></div><div class="on" style="height:90%"></div></div>
+        <div class="bars-l"><span>jun</span><span>jul</span><span>avg</span><span>sep</span><span>okt</span><span class="on">nov</span></div>
+        <div class="unpaid"><span>Nije platilo</span><span class="num">3 klijenta · 19.800 RSD</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- UZIVO -->
+<section id="uzivo">
+  <div class="wrap">
+    <div class="eyebrow">Uživo</div>
+    <h2>Ceo trening, <span>dok traje</span></h2>
+    <p class="lead">Spisak ko trenira sada, a za svakog vežbača sve što ti treba da ga vodiš, čak i kad nisi pored njega.</p>
+    <div class="split">
+      <div class="flist">
+        <div class="fi"><i data-lucide="heart-pulse"></i><div><h3>Puls i zona</h3><p class="p">Otkucaji u zonama od 1 do 5 i kalorije, uz uređaj sa kog stižu i njegovu bateriju, na primer Apple Watch 64%.</p></div></div>
+        <div class="fi"><i data-lucide="timer"></i><div><h3>Odmor i grafik</h3><p class="p">Tajmer odmora između serija i grafik pulsa za poslednjih 10 minuta.</p></div></div>
+        <div class="fi"><i data-lucide="list-checks"></i><div><h3>Plan za danas</h3><p class="p">Menjaš plan uživo i beležiš serije. Izmena važi samo za danas, a vežbač vodi tempo.</p></div></div>
+        <div class="fi"><i data-lucide="message-square"></i><div><h3>Brze poruke</h3><p class="p">Stižu vežbaču na telefon i na sat, usred serije. Ili napišeš svoju.</p><div class="chips"><span>Bravo, samo tako</span><span>Smanji tempo</span><span>Spusti težinu</span><span>Diši dublje</span></div></div></div>
+        <div class="fi"><i data-lucide="trophy"></i><div><h3>Rekord na kraju</h3><p class="p">Obaveštenje o ličnom rekordu stiže kad se trening završi, iz konačnih brojki.</p></div></div>
+      </div>
+      <div class="card ath">
+        <div class="ath-h"><span class="av">JS</span><div><div class="n">Jelena Stojanović</div><div class="e">Rumunsko mrtvo dizanje · serija 3 od 4</div></div><span class="dev">Apple Watch 64%</span></div>
+        <div class="twins">
+          <div class="tw"><div class="k">Puls</div><div class="big"><span>142</span><span class="zt" data-z="3"></span></div></div>
+          <div class="tw"><div class="k">Kalorije</div><div class="big">318</div></div>
+          <div class="tw"><div class="k">Odmor</div><div class="big">0:48</div></div>
+        </div>
+        <div class="zbar" aria-label="Vreme po zonama"><i style="flex:6;background:var(--z1)"></i><i style="flex:14;background:var(--z2)"></i><i style="flex:19;background:var(--z3)"></i><i style="flex:7;background:var(--z4)"></i><i style="flex:2;background:var(--z5)"></i></div>
+        <div class="zrow"><span>Z1 6 min</span><span>Z2 14 min</span><span>Z3 19 min</span><span>Z4 7 min</span><span>Z5 2 min</span></div>
+        <div class="plan">
+          <div class="plan-r"><span class="nm">Čučanj sa šipkom</span><span class="s">4 × 8 · 70 kg</span><span class="s ok">gotovo</span></div>
+          <div class="plan-r cur"><span class="nm">Rumunsko mrtvo dizanje</span><span class="s">3 od 4 · 55 kg</span><span class="s">u toku</span></div>
+          <div class="plan-r"><span class="nm">Iskorak sa bučicama</span><span class="s">3 × 10 · 2 × 12 kg</span><span class="s">sledeće</span></div>
+          <div class="plan-r"><span class="nm">Hip thrust</span><span class="s">3 × 12 · 80 kg</span><span class="s"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KLIJENTI -->
+<section id="klijenti">
+  <div class="wrap">
+    <h2>Svi klijenti, <span>jedan spisak</span></h2>
+    <p class="lead">Ko je aktivan, kome uskoro ističe članarina i ko je istekao. Novi klijent ulazi sa tvojim kodom i odmah je na spisku.</p>
+    <div class="two">
+      <div class="card grp">
+        <h3 class="g">Spisak vežbača</h3>
+        <div class="gi"><i data-lucide="activity"></i><div><h3>Ko redovno trenira</h3><p class="p">Na prvi pogled: redovni, oni koji su usporili i oni koji su nestali.</p></div></div>
+        <div class="gi"><i data-lucide="bell"></i><div><h3>Javi se posle 14 dana</h3><p class="p">Podsetnik za one koji nisu trenirali dve nedelje, sa porukom na dodir.</p></div></div>
+        <div class="gi"><i data-lucide="filter"></i><div><h3>Filteri</h3><p class="p">Aktivni, uskoro ističe, istekli, i pretraga po imenu.</p></div></div>
+        <div class="clist">
+          <div class="cl"><span class="n"><i class="sd" style="background:var(--ok)"></i>Ana Marković</span><span class="s">3× nedeljno</span></div>
+          <div class="cl"><span class="n"><i class="sd" style="background:var(--z3)"></i>Luka Đorđević</span><span class="s">ističe za 3 dana</span></div>
+          <div class="cl"><span class="n"><i class="sd" style="background:var(--tx3)"></i>Milica Ilić</span><span class="s">16 dana bez treninga</span></div>
+        </div>
+      </div>
+      <div class="card grp">
+        <h3 class="g">Profil klijenta</h3>
+        <div class="gi"><i data-lucide="target"></i><div><h3>Cilj, težina i visina</h3><p class="p">I da li trenira baš sada.</p></div></div>
+        <div class="gi"><i data-lucide="calendar-check"></i><div><h3>Treninzi i niz</h3><p class="p">Paket, dani ishrane i treninzi nedeljno.</p></div></div>
+        <div class="gi"><i data-lucide="notebook-pen"></i><div><h3>Povrede i beleške</h3><p class="p">Ono što moraš da znaš pre prve serije.</p></div></div>
+        <div class="gi"><i data-lucide="layers"></i><div><h3>Program, ishrana, članarina</h3><p class="p">Šta mu je dodeljeno, uz izmenu jednim dodirom.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMI -->
+<section id="programi">
+  <div class="wrap">
+    <h2>Program sastaviš <span>jednom</span></h2>
+    <p class="lead">Po danima, sa vežbama, serijama, ponavljanjima i ciljnom kilažom. Sačuvaš ga kao šablon i dodeliš bilo kom klijentu jednim dodirom.</p>
+    <div class="prog">
+      <div class="card day">
+        <div class="day-h"><h3>Dan 2 · Gornji deo</h3><span>Snaga 8 nedelja · šablon</span></div>
+        <div class="ex"><span class="i">1</span><span>Potisak sa ravne klupe<span class="tag">zagrevanje</span></span><span class="v w">2 × 12</span><span class="v">40 kg</span></div>
+        <div class="ex"><span class="i">2</span><span>Potisak sa ravne klupe</span><span class="v w">4 × 6</span><span class="v">80 kg</span></div>
+        <div class="ex"><span class="i">3</span><span>Veslanje bučicom<div class="m">kilaža po ruci</div></span><span class="v w">3 × 10</span><span class="v">2 × 24 kg</span></div>
+        <div class="ex"><span class="i">4</span><span>Zgibovi<span class="tag">drop set</span></span><span class="v w">3 × max</span><span class="v">telo</span></div>
+        <div class="ex"><span class="i">5</span><span>Rameni potisak bučicama</span><span class="v w">3 × 10</span><span class="v">2 × 16 kg</span></div>
+      </div>
+      <div class="card lib">
+        <div>
+          <div class="huge">4.699</div>
+          <p class="p" style="font-size:15px;margin-top:12px">vežbi u biblioteci. Svaka sa animacijom pokreta i označenom mišićnom grupom, pa klijent tačno vidi kako se radi.</p>
+        </div>
+        <div class="pf">
+          <div><h3>Svi programi</h3><p class="p">Šabloni koje praviš jednom i dodeljuješ svima.</p></div>
+          <div><h3>Uređivač po danima</h3><p class="p">Zagrevanje i drop set, a za bučice kilaža po ruci.</p></div>
+          <div><h3>Biblioteka vežbi</h3><p class="p">Pretraga i filteri po mišiću i opremi: šipka, bučice, kettlebell, mašina.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ISHRANA -->
+<section id="ishrana">
+  <div class="wrap">
+    <div class="split" style="margin-top:0;align-items:center">
+      <div>
+        <h2>Plan ishrane <span>do grama</span></h2>
+        <p class="lead">Ti praviš plan, klijent upisuje obroke i vidi koliko mu je ostalo za danas.</p>
+      </div>
+      <div class="card meal">
+        <div class="day-h"><h3>Danas · dan treninga</h3><span>Ana Marković</span></div>
+        <div class="mac kc"><span>Kalorije</span><span class="tr"><i style="width:68%"></i></span><span class="v">1.428 / 2.100</span></div>
+        <div class="mac"><span>Proteini</span><span class="tr"><i style="width:74%"></i></span><span class="v">104 / 140 g</span></div>
+        <div class="mac"><span>Ugljeni hidrati</span><span class="tr"><i style="width:61%"></i></span><span class="v">142 / 232 g</span></div>
+        <div class="mac"><span>Masti</span><span class="tr"><i style="width:70%"></i></span><span class="v">49 / 70 g</span></div>
+        <div style="margin-top:12px">
+          <div class="mrow"><span class="h">08:00</span><span>Ovsene pahuljice, jogurt, banana</span><span class="k">512 kcal</span></div>
+          <div class="mrow"><span class="h">12:30</span><span>Piletina, pirinač, salata</span><span class="k">640 kcal</span></div>
+          <div class="mrow"><span class="h">17:00</span><span>Jaja na komad: 3 kom, hleb</span><span class="k">276 kcal</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="facts">
+      <div><h3>Obroci po satnici</h3><p class="p">Kalorije i makroi se računaju sami dok kucaš.</p></div>
+      <div><h3>Dan treninga, dan odmora</h3><p class="p">Poseban plan za svaki dan u nedeljnom rasporedu.</p></div>
+      <div><h3>Više od 1.000 namirnica</h3><p class="p">U gramima ili na komad. Šablon napraviš jednom i dodeliš jednim dodirom.</p></div>
+      <div><h3>Klijent vidi cilj za danas</h3><p class="p">Upisuje obroke i vidi koliko mu je ostalo kalorija, proteina, ugljenih hidrata i masti.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SAT -->
+<section id="sat">
+  <div class="wrap">
+    <h2>FitLink i na <span>Apple Watch-u</span></h2>
+    <p class="lead">Za trenera koji je u sali, i za vežbača koji ne želi telefon u ruci.</p>
+    <div class="watches">
+      <div class="card wcard">
+        <div class="watch" aria-hidden="true">
+          <div class="wt"><span>Trenira sada</span><span>19:24</span></div>
+          <div class="wr"><span>Marko</span><span class="v" data-hr="164"></span></div>
+          <div class="wr"><span>Jelena</span><span class="v" data-hr="142"></span></div>
+          <div class="wr"><span>Nikola</span><span class="v" data-hr="118"></span></div>
+          <div class="wr" style="color:var(--tx3)"><span>Danas</span><span class="v">5 termina</span></div>
+        </div>
+        <div><h3 style="font-size:20px">Na satu trenera</h3><p class="p">Spisak ko trenira sa pulsom i kalorijama, detalj vežbača sa dugmetom Poruka, i Danas: današnji termini i zahtevi za članarinu koji čekaju.</p></div>
+      </div>
+      <div class="card wcard">
+        <div class="watch" aria-hidden="true">
+          <div class="wt"><span>Serija 3 od 4</span><span>0:48</span></div>
+          <div class="bpm" style="display:flex;align-items:center">142<span class="zt" data-z="3" style="margin-left:6px"></span></div>
+          <div class="wt"><span>Zona 3</span><span>318 kcal</span></div>
+          <div class="msg">Trener: Spusti težinu</div>
+        </div>
+        <div><h3 style="font-size:20px">Na satu vežbača</h3><p class="p">Izbor treninga, serije na ruci, pauza, zone pulsa i kalorije, poruke od trenera. Trening se čuva u Apple Health.</p></div>
+      </div>
+    </div>
+    <div class="devs">
+      <span><i data-lucide="watch"></i>Apple Watch</span>
+      <span><i data-lucide="bluetooth"></i>Bluetooth traka</span>
+      <span><i data-lucide="heart-pulse"></i>Polar, Garmin, Huawei</span>
+      <span class="note2">Puls stiže i bez Apple Watch-a: sa Bluetooth trake ili sata koji šalje puls. Trening radi i bez uređaja za puls.</span>
+    </div>
+  </div>
+</section>
+
+<!-- VEZBACI -->
+<section id="vezbaci">
+  <div class="wrap">
+    <h2>Za vežbače, <span>uvek besplatno</span></h2>
+    <p class="lead">Vežbač ulazi kodom svog trenera i ne plaća ništa. U aplikaciji ima sve za danas: trening, ishranu, termine i članarinu.</p>
+    <div class="vgrid">
+      <div class="vi"><div class="ix">01</div><h3>Plan za danas</h3><p class="p">Trening, ishrana, termin i članarina na prvom ekranu. Kreni i počinje.</p></div>
+      <div class="vi"><div class="ix">02</div><h3>Dan po programu</h3><p class="p">Vežbe, serije i supersetovi za danas, pre nego što krene.</p></div>
+      <div class="vi"><div class="ix">03</div><h3>Vidiš tačno kako se radi</h3><p class="p">Animacija vežbe, prošli put, kg i ponavljanja na brojčaniku, RPE.</p></div>
+      <div class="vi"><div class="ix">04</div><h3>Pauza odbrojava sama</h3><p class="p">Sledeća serija je spremna, a puls se smiruje pred očima.</p></div>
+      <div class="vi"><div class="ix">05</div><h3>Slobodan trening</h3><p class="p">Bez plana, sa pulsom, zonama i kalorijama.</p></div>
+      <div class="vi"><div class="ix">06</div><h3>Termin u dva dodira</h3><p class="p">Rezerviše, otkaže ili čeka na listi kad je pun.</p></div>
+      <div class="vi"><div class="ix">07</div><h3>Napredak koji se vidi</h3><p class="p">Treninzi, niz dana, aktivnost za 8 nedelja i lični rekordi.</p></div>
+    </div>
+    <div class="extra">
+      <p><b>Posle treninga</b> stiže pregled: volumen, prosečan i maksimalan puls i vreme po zonama. Lični rekordi se prepoznaju sami.</p>
+      <p><b>Telo i fotografije:</b> težina, procenat masti i obimi kroz vreme. Fotografije napretka su privatne dok ih vežbač sam ne podeli.</p>
+      <p><b>Članarina:</b> status paketa i uplata IPS QR kodom iz aplikacije banke.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORME -->
+<section id="platforme">
+  <div class="wrap">
+    <h2>Telefon, sat <span>i računar</span></h2>
+    <div class="plat">
+      <div><i data-lucide="smartphone"></i><h3>iPhone</h3><p class="p">Nova nativna aplikacija, sa grupom uživo na zaključanom ekranu.</p></div>
+      <div><i data-lucide="watch"></i><h3>Apple Watch</h3><p class="p">Za trenera i za vežbača, sa čuvanjem treninga u Apple Health.</p></div>
+      <div><i data-lucide="tablet-smartphone"></i><h3>Android</h3><p class="p">Aplikacija na <a href="#">Google Play-u</a>.</p></div>
+      <div><i data-lucide="monitor"></i><h3>Računar</h3><p class="p">Kontrolna tabla za trenera na fitlink.rs/dashboard. <a href="#">Prijavi se</a> i sve je tu.</p></div>
+    </div>
+    <div class="extra" style="margin-top:32px">
+      <p><b>Pregled studija:</b> aktivni članovi, programi, planovi ishrane, paketi i termini nedeljno.</p>
+      <p><b>Chat i obaveštenja:</b> poruke sa klijentima, a obaveštenja za rezervacije, uplate, završene treninge i rekorde.</p>
+      <p><b>Na srpskom, bez reklama.</b> Podaci su na serverima u EU, a nalog se briše iz aplikacije. <a href="#" style="text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px">Privatnost</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- CENA -->
+<section id="cena">
+  <div class="wrap">
+    <h2>Jedna cena, <span>sve uključeno</span></h2>
+    <p class="lead">Jedna pretplata za trenera otključava sve. Bez naplate po klijentu i bez skrivenih troškova.</p>
+    <div class="price">
+      <div class="inc">
+        <h3 style="margin-bottom:12px;color:var(--tx2);font-weight:400">Obe pretplate uključuju</h3>
+        <ul>
+          <li><i data-lucide="check"></i>Neograničen broj vežbača</li>
+          <li><i data-lucide="check"></i>Programi, ishrana, termini i chat</li>
+          <li><i data-lucide="check"></i>Uživo praćenje i Apple Watch</li>
+          <li><i data-lucide="check"></i>Naplata članarina sa IPS QR</li>
+        </ul>
+        <p class="free">Za vežbače je FitLink besplatan. Ulaze kodom svog trenera i ne plaćaju ništa, nikad.</p>
+      </div>
+      <div class="card tier">
+        <div class="nm">Mesečna</div>
+        <div class="pr"><span class="big">49</span><span>EUR mesečno</span></div>
+        <p class="d">Prvih 30 dana besplatno, bez kartice. Posle toga 49 EUR mesečno.</p>
+        <div class="sp"></div>
+        <a class="btn btn-p" href="#">Probaj 30 dana besplatno</a>
+      </div>
+      <div class="card tier">
+        <div class="nm">Godišnja</div>
+        <div class="pr"><span class="big">349</span><span>EUR godišnje</span></div>
+        <p class="d">Oko 29 EUR mesečno, ušteda 239 EUR. Jedna uplata za celu godinu, uz fakturu za firmu.</p>
+        <div class="sp"></div>
+        <a class="btn btn-s" href="#">Uzmi godišnju</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PITANJA -->
+<section id="pitanja">
+  <div class="wrap faq">
+    <div><h2>Pre nego što <span>počneš</span></h2></div>
+    <div class="qa">
+      <div class="q"><h3>Da li vežbači plaćaju?</h3><p>Ne. Za vežbače je FitLink uvek besplatan. Ulaze kodom svog trenera.</p></div>
+      <div class="q"><h3>Šta ako vežbač ima Android?</h3><p>FitLink ima aplikaciju na <a href="#">Google Play-u</a>.</p></div>
+      <div class="q"><h3>Da li mi treba Apple Watch?</h3><p>Ne. Puls može da stiže sa Apple Watch-a ili sa Bluetooth trake, a trening radi i bez uređaja za puls.</p></div>
+      <div class="q"><h3>Mogu li da radim na računaru?</h3><p>Da, na fitlink.rs/dashboard. <a href="#">Prijavi se</a> istim nalogom.</p></div>
+      <div class="q"><h3>Koliko vežbača mogu da imam?</h3><p>Neograničeno, u obe pretplate.</p></div>
+      <div class="q"><h3>Šta posle 30 dana?</h3><p>Biraš mesečnu ili godišnju pretplatu. <a href="#cena">Pogledaj cene</a></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- KRAJ -->
+<div class="end">
+  <div class="wrap end-box">
+    <div>
+      <h2>Za pet minuta <span>sve radi</span></h2>
+      <p class="lead">Preuzmi aplikaciju, otvori nalog i pozovi prvog vežbača. Prvih 30 dana ne plaćaš ništa.</p>
+    </div>
+    <div>
+      <div class="cta" style="margin-top:0">
+        <a class="btn btn-p" href="#">Počni besplatno</a>
+        <a class="btn btn-s" href="#platforme"><i data-lucide="smartphone"></i>Preuzmi aplikaciju</a>
+      </div>
+      <p class="mail">Pitanje pre početka? Piši nam na <a href="mailto:info@fitlink.rs">info@fitlink.rs</a></p>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>FitLink, aplikacija za trenere i vežbače</span>
+    <span>© 2026 FitLink</span>
+    <div class="l"><a href="#">Privatnost</a><a href="#">Uslovi</a><a href="#">Brisanje naloga</a><a href="mailto:info@fitlink.rs">Kontakt</a></div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+(function(){
+  const Z = ['#5B8DEF','#4CC38A','#E8C547','#EE8A3C','#E5484D'];
+  const MAX = 190;
+  const zoneOf = b => b < 114 ? 1 : b < 133 ? 2 : b < 152 ? 3 : b < 171 ? 4 : 5;
+  const ztHTML = z => '<span class="zt" aria-label="zona '+z+'">' + [1,2,3,4,5].map(i => '<i style="'+(i<=z?'background:'+Z[z-1]:'')+'"></i>').join('') + '</span>';
+
+  // zonske trake iz data-z
+  document.querySelectorAll('.zt[data-z]').forEach(el => { el.outerHTML = ztHTML(+el.dataset.z); });
+  // brojke pulsa sa trakom
+  document.querySelectorAll('[data-hr]').forEach(el => { const b = +el.dataset.hr; el.innerHTML = b + ztHTML(zoneOf(b)); });
+  document.getElementById('selZt').outerHTML = ztHTML(zoneOf(164));
+
+  // spisak uzivo
+  const people = [
+    ['MP','Marko Petrović','Potisak sa ravne klupe · 4/5',164,412,'Apple Watch 64%',true],
+    ['JS','Jelena Stojanović','Rumunsko mrtvo dizanje · 3/4',142,318,'Apple Watch 81%'],
+    ['NI','Nikola Ilić','Veslanje na mašini · odmor',118,351,'Polar H10'],
+    ['AM','Ana Marković','Iskorak sa bučicama · 2/3',151,264,'Garmin 47%']
+  ];
+  const rows = document.getElementById('liveRows');
+  people.forEach(p => {
+    const r = document.createElement('div'); r.className = 'row' + (p[6] ? ' sel' : '');
+    r.innerHTML = '<div class="c"><div class="who"><span class="av">'+p[0]+'</span><div style="min-width:0"><div class="n">'+p[1]+'</div><div class="e">'+p[2]+'</div></div></div></div>' +
+      '<div class="c r"><span class="big">'+p[3]+'</span>'+ztHTML(zoneOf(p[3]))+'</div>' +
+      '<div class="c r"><span class="big">'+p[4]+'</span></div>' +
+      '<div class="c r dv"><span class="dev">'+p[5]+'</span></div>';
+    rows.appendChild(r);
+  });
+
+  // grafik pulsa, 10 min, obojen po zoni
+  const svg = document.getElementById('hrChart');
+  const W = 332, H = 160, L = 28, B = 136, T = 8;
+  const y = b => B - (b - 90) / (190 - 90) * (B - T);
+  let pts = [], b = 128;
+  const shape = [128,134,141,150,158,163,166,152,138,129,124,131,143,154,161,167,170,158,142,132,126,133,146,157,164];
+  for (let i = 0; i < 61; i++) {
+    const f = i / 60 * (shape.length - 1), a = Math.floor(f), t = f - a;
+    const v = shape[a] + (shape[Math.min(a+1, shape.length-1)] - shape[a]) * t + Math.sin(i * 1.7) * 1.5;
+    pts.push([L + i / 60 * (W - L), y(v), v]);
+  }
+  let s = '';
+  [100,130,160,190].forEach(v => { s += '<line x1="'+L+'" x2="'+W+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="rgba(236,228,255,.06)"/>' + '<text x="0" y="'+(y(v)+4)+'" fill="#8A83A0" font-family="Geist Mono" font-size="10">'+v+'</text>'; });
+  for (let i = 1; i < pts.length; i++) {
+    const [x1,y1,v1] = pts[i-1], [x2,y2,v2] = pts[i];
+    s += '<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'" stroke="'+Z[zoneOf((v1+v2)/2)-1]+'" stroke-width="2" stroke-linecap="round"/>';
+  }
+  const last = pts[pts.length-1];
+  s += '<circle cx="'+last[0]+'" cy="'+last[1]+'" r="3.5" fill="#0B0A10" stroke="'+Z[zoneOf(last[2])-1]+'" stroke-width="2"/>';
+  ['-10 min','-5 min','sada'].forEach((t,i) => { const x = [L, L + (W-L)/2, W][i]; s += '<text x="'+x+'" y="'+(H-4)+'" fill="#8A83A0" font-family="Geist Mono" font-size="10" text-anchor="'+(['start','middle','end'][i])+'">'+t+'</text>'; });
+  svg.innerHTML = s;
+
+  // IPS QR (prikaz)
+  const qr = document.getElementById('qr'); let q = '';
+  let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  const finder = (x,y) => { q += '<rect x="'+x+'" y="'+y+'" width="7" height="7" fill="#0B0A10"/><rect x="'+(x+1)+'" y="'+(y+1)+'" width="5" height="5" fill="#F6F3FB"/><rect x="'+(x+2)+'" y="'+(y+2)+'" width="3" height="3" fill="#0B0A10"/>'; };
+  for (let yy = 0; yy < 29; yy++) for (let xx = 0; xx < 29; xx++) {
+    const inF = (xx < 8 && yy < 8) || (xx > 20 && yy < 8) || (xx < 8 && yy > 20);
+    if (!inF && rnd() > .52) q += '<rect x="'+xx+'" y="'+yy+'" width="1" height="1" fill="#0B0A10"/>';
+  }
+  finder(0,0); finder(22,0); finder(0,22);
+  qr.innerHTML = q;
+
+  // ploča tega u ciframa
+  const wrap = document.getElementById('plate');
+  const cv = document.getElementById('plateCanvas');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const CHARS = ' .:125k0g';
+  let cells = [], ctx, cell, dpr, cols, rowsN;
+
+  function drawSource(size){
+    const c = document.createElement('canvas'); c.width = c.height = size;
+    const g = c.getContext('2d'); const R = size / 2, cx = R, cy = R;
+    // spoljni obod
+    let gr = g.createRadialGradient(cx - R*.35, cy - R*.4, R*.1, cx, cy, R);
+    gr.addColorStop(0, '#9a9a9e'); gr.addColorStop(.55, '#5a5a5e'); gr.addColorStop(1, '#2a2a2d');
+    g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, R*.96, 0, 7); g.fill();
+    // udubljena ploha
+    gr = g.createRadialGradient(cx + R*.2, cy + R*.25, R*.1, cx, cy, R*.82);
+    gr.addColorStop(0, '#3a3a3d'); gr.addColorStop(1, '#1d1d1f');
+    g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, R*.82, 0, 7); g.fill();
+    // svetla ivica udubljenja
+    g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = R*.02;
+    g.beginPath(); g.arc(cx, cy, R*.82, Math.PI*.9, Math.PI*1.75); g.stroke();
+    // prsten oko rupe
+    gr = g.createRadialGradient(cx - R*.08, cy - R*.1, R*.02, cx, cy, R*.3);
+    gr.addColorStop(0, '#b4b4b8'); gr.addColorStop(1, '#4a4a4e');
+    g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, R*.3, 0, 7); g.fill();
+    // rupa
+    g.fillStyle = '#000'; g.beginPath(); g.arc(cx, cy, R*.15, 0, 7); g.fill();
+    // utisnuto 20 kg
+    g.font = '600 ' + Math.round(R*.34) + 'px Geist, sans-serif';
+    g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillStyle = 'rgba(0,0,0,.6)'; g.fillText('20 kg', cx + R*.012, cy - R*.53 + R*.012);
+    g.fillStyle = '#c8c8cc'; g.fillText('20 kg', cx, cy - R*.53);
+    g.font = '500 ' + Math.round(R*.11) + 'px Geist, sans-serif';
+    g.fillStyle = '#8a8a8e'; g.fillText('FITLINK  ·  OLIMPIJSKA', cx, cy + R*.55);
+    // senke za dubinu
+    gr = g.createLinearGradient(0, 0, size, size);
+    gr.addColorStop(0, 'rgba(255,255,255,.06)'); gr.addColorStop(1, 'rgba(0,0,0,.45)');
+    g.globalCompositeOperation = 'source-atop'; g.fillStyle = gr; g.fillRect(0, 0, size, size);
+    return c;
+  }
+
+  function build(){
+    const css = wrap.clientWidth; dpr = Math.min(2, devicePixelRatio || 1);
+    cv.width = cv.height = Math.round(css * dpr);
+    ctx = cv.getContext('2d');
+    cell = Math.round((css < 420 ? 6 : 8) * dpr);
+    cols = Math.floor(cv.width / cell); rowsN = Math.floor(cv.height / cell);
+    const src = drawSource(600);
+    const smp = document.createElement('canvas'); smp.width = cols; smp.height = rowsN;
+    const sx = smp.getContext('2d', { willReadFrequently: true });
+    sx.drawImage(src, 0, 0, cols, rowsN);
+    const px = sx.getImageData(0, 0, cols, rowsN).data;
+    cells = [];
+    for (let yy = 0; yy < rowsN; yy++) for (let xx = 0; xx < cols; xx++) {
+      const i = (yy * cols + xx) * 4;
+      if (px[i+3] < 40) continue;
+      const light = (0.2126*px[i] + 0.7152*px[i+1] + 0.0722*px[i+2]) / 255;
+      if (light < 0.05) continue;
+      const v = 70 + light * 175;
+      const tint = light * 26; // ljubičast ton Ponoć palete
+      const col = 'rgb(' + Math.round(v*0.95 + tint*0.5) + ',' + Math.round(v*0.9) + ',' + Math.round(v + tint) + ')';
+      cells.push({ x: xx, y: yy, light, col, pick: Math.min(CHARS.length - 1, 1 + Math.floor(light * (CHARS.length - 1))) });
+    }
+    ctx.font = '500 ' + (cell + dpr) + 'px "Geist Mono", monospace';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    cells.forEach(drawCell);
+    placeLeaders();
+  }
+  function drawCell(c){
+    ctx.clearRect(c.x * cell, c.y * cell, cell, cell);
+    ctx.fillStyle = c.col;
+    ctx.fillText(CHARS[c.pick], c.x * cell + cell / 2, c.y * cell + cell / 2 + dpr * .5);
+  }
+  function placeLeaders(){
+    const svgL = document.getElementById('leaders');
+    const W = wrap.clientWidth, H = wrap.clientHeight; const wr = wrap.getBoundingClientRect();
+    let s = '';
+    wrap.querySelectorAll('.note').forEach(n => {
+      const [ax, ay] = n.dataset.at.split(',').map(Number);
+      const r = n.getBoundingClientRect();
+      const nx = r.left - wr.left + r.width / 2, ny = r.top - wr.top + r.height / 2;
+      const px = ax * W, py = ay * H;
+      // kraj linije na ivici beleške
+      const ex = Math.max(r.left - wr.left, Math.min(r.right - wr.left, px));
+      const ey = py < ny ? r.top - wr.top : r.bottom - wr.top;
+      s += '<line x1="'+ex+'" y1="'+ey+'" x2="'+px+'" y2="'+py+'"/><rect x="'+(px-2.5)+'" y="'+(py-2.5)+'" width="5" height="5"/>';
+    });
+    svgL.innerHTML = s;
+  }
+
+  let visible = true, lastT = 0;
+  new IntersectionObserver(([e]) => visible = e.isIntersecting).observe(cv);
+  function loop(now){
+    requestAnimationFrame(loop);
+    if (reduce || !visible || now - lastT < 125 || !cells.length) return;
+    lastT = now;
+    for (let k = 0; k < Math.max(12, cells.length * .012); k++) {
+      const c = cells[(Math.random() * cells.length) | 0];
+      const base = Math.min(CHARS.length - 1, 1 + Math.floor(c.light * (CHARS.length - 1)));
+      c.pick = Math.random() > .5 ? Math.max(1, Math.min(CHARS.length - 1, base + (Math.random() > .5 ? 1 : -1))) : base;
+      drawCell(c);
+    }
+  }
+  const go = () => { build(); requestAnimationFrame(loop); };
+  (document.fonts ? Promise.all([document.fonts.load('500 10px "Geist Mono"'), document.fonts.load('600 40px Geist')]).catch(()=>{}) : Promise.resolve()).then(go);
+  let to; addEventListener('resize', () => { clearTimeout(to); to = setTimeout(build, 150); });
+
+  if (window.lucide) lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+})();
+</script>
+</body>
+</html>

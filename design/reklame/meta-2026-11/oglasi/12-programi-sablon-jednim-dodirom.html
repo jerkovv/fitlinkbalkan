@@ -1,0 +1,58 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 12: jedan sablon pa tri klijenta. Kartica programa je izvor (krupno, levo), isti program stoji kod trojice (manji spisak, desno).
+   Na slici nema dugmeta: jedino dugme je dugme oglasa. */
+.o12 .nas{font-size:78px;line-height:1.1;white-space:nowrap}
+.o12 .pod{font-size:30px;white-space:nowrap}
+.o12 .prog,.o12 .lista{filter:drop-shadow(0 26px 40px rgba(5,4,8,.5))}
+.o12 .prog .app{box-shadow:inset 0 0 0 1px rgba(236,228,255,.12)!important}
+.o12 .veza{position:absolute;left:0;top:0;pointer-events:none}
+</style>
+</head><body><script>
+const { SF, lice, pil } = FK;
+// Spisak vezbaca iz lista "Dodeli program" (DodelaVezbacuView: lice 42, ime 14/600, red 10x12, linija od 66).
+// Umesto kruzica za izbor stoji ishod koji aplikacija javlja posle dodele ("Dodeljeno: ime").
+const KLIJENTI = [['AM', 'Ana Marković'], ['LP', 'Luka Petrović'], ['SI', 'Stefan Ilić']];
+const dodeljeni = `<div class="app" style="width:340px;background:#15121C;border-radius:22px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(236,228,255,.1)">
+  ${KLIJENTI.map((k, i) => `<div style="position:relative;display:flex;align-items:center;gap:12px;padding:10px 14px 10px 12px">${lice(k[0], 42)}
+    <div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:600;white-space:nowrap">${k[1]}</div><div style="font-size:11.5px;color:#B9B2C9;white-space:nowrap">Snaga 8 nedelja</div></div>
+    ${pil('Dodeljeno', 'ok', SF.check(10, '#3DDC97', 3.6))}
+    ${i < 2 ? '<div style="position:absolute;left:66px;right:0;bottom:0;height:1px;background:rgba(236,228,255,.08)"></div>' : ''}</div>`).join('')}</div>`;
+
+const PZ = 2, PX = 72, PY = 438;          // kartica programa
+const LZ = 1.72, LW = 340 * LZ, LX = 1008 - LW, RED = 62 * LZ;
+const r = R.platno({ sjaj: [[1140, 720, 980], [-200, 1380, 700, 'slabo']] });
+r.classList.add('o12');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:156px;width:936px">
+    <div class="nas">Napiši program jednom,<br>dodeli <em>jednim dodirom</em></div>
+    <div class="pod" style="margin-top:22px">Isti šablon dodeliš sledećem klijentu kad god zatreba</div>
+  </div>
+  <svg class="veza" id="veza" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none"></svg>
+  ${R.kartica(FK.program('pr'), { x: PX, y: PY, z: PZ }).replace('class="kar"', 'class="kar prog"')}
+  ${R.kartica(dodeljeni, { x: LX, y: 0, z: LZ }).replace('class="kar"', 'class="kar lista" id="lista"')}
+  ${R.dno()}
+`);
+R.gotovo(() => {
+  // spisak staje ispod kartice programa; veza ide iz kartice do svakog od tri reda
+  const pr = document.getElementById('pr').getBoundingClientRect();
+  const dnoKartice = pr.bottom, LY = Math.round(dnoKartice + 32);
+  const lista = document.getElementById('lista'); lista.style.top = LY + 'px';
+  const sx = 196, kraj = LX - 20, ugao = 26;
+  let d = '', t = '';
+  for (let i = 0; i < 3; i++) {
+    const y = LY + RED * (i + .5);
+    d += `<path d="M${sx} ${dnoKartice + 10}V${y - ugao}Q${sx} ${y} ${sx + ugao} ${y}H${kraj}"/>`;
+    t += `<circle cx="${kraj}" cy="${y}" r="6" fill="#C4A2FF"/>`;
+  }
+  // jedna putanja u grupi: stablo se ne zgusnjava tamo gde se tri linije poklapaju
+  document.getElementById('veza').innerHTML = `<path d="${d.replace(/<path d="|"\/>/g, '')}" stroke="#C4A2FF" stroke-opacity=".5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>${t}`;
+});
+</script></body></html>

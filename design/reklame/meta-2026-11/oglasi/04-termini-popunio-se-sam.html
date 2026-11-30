@@ -1,0 +1,32 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<style>
+/* 04: naslov gore, obavestenje lebdi nize u kadru (nije vrh ekrana, da ne glumi sistemski baner) */
+.o04 .nas{font-size:102px;line-height:1.13}
+/* zadnja kartica: dalja, manja i bleda; prednja nosi ceo sjaj */
+.o04 .zadnja{opacity:.42;transform:rotate(3deg);transform-origin:0 50%}
+/* senka ide preko filtera na omotacu: box-shadow na uvecanoj i zarotiranoj kartici ostavlja ravne ivice u sjaju */
+.o04 .zadnja .app{box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)!important}
+.o04 .prednja{transform:rotate(-3.2deg);transform-origin:0 50%;filter:drop-shadow(0 34px 44px rgba(0,0,0,.5))}
+.o04 .prednja .app{background:rgba(52,47,64,.97)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)!important}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[930, 800, 1040], [-180, 1420, 760, 'slabo']] });
+r.classList.add('o04');
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:164px;width:940px">
+    <div class="nas">Termin se<br><em>popunio</em> dok si<br>držao trening</div>
+  </div>
+  ${R.kartica(FK.notifikacija('n2', 'Ana Marković rezervisala termin', 'Mala grupa · sreda u 18:00'), { x: 318, y: 606, z: 1.9 }).replace('class="kar"', 'class="kar zadnja"')}
+  ${R.kartica(FK.notifikacija('n1', 'Luka Petrović rezervisao termin', 'Mala grupa · sreda u 18:00'), { x: 52, y: 768, z: 2.72 }).replace('class="kar"', 'class="kar prednja"')}
+  <div class="aps pod" style="left:72px;top:1058px;width:820px">Klijenti rezervišu sami, tebi stiže obaveštenje</div>
+  ${R.dno()}
+`);
+R.gotovo();
+</script></body></html>

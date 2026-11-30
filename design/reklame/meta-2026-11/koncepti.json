@@ -1,0 +1,612 @@
+[
+  {
+    "id": "01-naplata-poruka-koju-ne-saljes",
+    "grupa": "A",
+    "tip": "poruka",
+    "sablon": "Problem / Solution",
+    "svest": "ne zna za problem",
+    "vizual": "poruke",
+    "vizual_napomena": "Jedan oblačić koji trener kuca klijentu: “Ćao, samo da te podsetim, članarina ti ističe u petak”. Ispod, manje, obaveštenje koje klijentu stiže iz aplikacije. Oblačić je kartica u brendiranom kadru (logo, dugme), ne imitacija sistemskog ekrana. Tačan tekst obaveštenja iz aplikacije: naslov “Članarina ističe za 3 dana”, tekst “Paket Mesečna 8 važi do 21.11. Produži je na vreme da treninzi idu bez pauze.”",
+    "ugao": "Neprijatnost kad trener sam mora da podseća klijenta na pare.",
+    "princip": "Liking / Similarity Bias: oblačić je poruka koju je svaki trener već kucao istim rečima, pa se prepozna pre nego što pročita naslov.",
+    "slika": {
+      "nadnaslov": "Članarina ističe",
+      "naslov": "Ovu poruku više ne šalješ ti",
+      "istaknuto": "ne šalješ ti",
+      "podnaslov": "Klijentu stiže podsetnik 3 dana pre isteka i na dan isteka",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Poruku “samo da te podsetim za članarinu” niko ne voli da kuca.\n\nKroz FitLink klijent dobija podsetnik 3 dana pre isteka, na dan isteka i kad potroši paket. Ti u aplikaciji vidiš ko je platio.\n\nProbaj 30 dana besplatno na fitlink.rs",
+      "headline": "Podsetnik za članarinu ide sam",
+      "description": "30 dana besplatno",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: reči kupca iz product-marketing.md (“juri klijenta za pare”), jedna ideja po oglasu",
+      "marketing-psychology: Liking / Similarity Bias",
+      "ad-creative: pravilo da naslov ne opisuje sliku (slika je bol, naslov je ishod); obrada Feeling za publiku koja ne zna za problem; upozorenje da lažni sistemski ekran ne prolazi, zato je oblačić kartica u kadru",
+      "copy-editing: sweep So What, podnaslov nosi mehanizam (3 dana pre isteka)"
+    ]
+  },
+  {
+    "id": "02-naplata-ko-nije-platio",
+    "grupa": "A",
+    "tip": "kartica",
+    "sablon": "Problem / Solution",
+    "svest": "zna za problem",
+    "vizual": "\"NA ČEKANJU\" zbir uplata",
+    "vizual_napomena": "Kartica krupno, sa imenima iz kartice.js i zbirom koji čeka. Naslov iznad kartice.",
+    "ugao": "Trener ne zna napamet ko mu duguje za ovaj mesec.",
+    "princip": "Zeigarnik Effect: pitanje na koje trener ne ume odmah da odgovori ostaje otvoreno, a kartica ispod pokazuje gde se zatvara.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "Ko nije platio članarinu?",
+      "istaknuto": "nije platio",
+      "podnaslov": "Otvoriš aplikaciju i vidiš imena i zbir koji čeka",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Znaš li napamet ko ti duguje za ovaj mesec?\n\nU FitLink-u svaka članarina stoji kao “nije plaćeno” dok novac ne stigne, u kešu ili na račun. Na jednom ekranu su imena i zbir koji čeka.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Vidiš ko je platio, a ko nije",
+      "description": "Keš ili račun, sve upisano",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: pitanje u glasu čitaoca kao naslov, tvrdnja koja može da se proveri (“nije plaćeno” dok novac ne stigne)",
+      "marketing-psychology: Zeigarnik Effect",
+      "ad-creative: udica tipa Question, pitanje koje trener sam sebi postavlja; udica u prve tri reči (“Ko nije platio”)",
+      "copy-editing: sweep Specificity, “imena i zbir koji čeka” umesto “pregled uplata”"
+    ]
+  },
+  {
+    "id": "03-naplata-kraj-meseca",
+    "grupa": "A",
+    "tip": "telefon",
+    "sablon": "Headline Statement",
+    "svest": "zna za problem",
+    "vizual": "t-finansije",
+    "vizual_napomena": "Naslov gore, telefon dole izlazi iz kadra. Na ekranu se vidi prihod po mesecu.",
+    "ugao": "Na kraju meseca trener ne zna koliko je zaradio dok ne sabere iz sveske.",
+    "princip": "Hyperbolic Discounting / Present Bias: korist je odmah vidljiva (broj koji stoji na ekranu), ne obećanje boljeg posla za pola godine.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "Kraj meseca, a zaradu sabiraš iz sveske",
+      "istaknuto": "Kraj meseca",
+      "podnaslov": "Prihod po mesecu i po paketu stoji u aplikaciji",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Koliko si tačno zaradio prošlog meseca?\n\nFitLink sabira prihod po mesecu i po paketu iz članarina koje su plaćene. Ispod je spisak onih koji još nisu platili.\n\nPočni besplatno na fitlink.rs",
+      "headline": "Prihod po mesecu i po paketu",
+      "description": "Za trenere, na srpskom",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: konkretna scena umesto apstrakcije (“bolji uvid u finansije”)",
+      "marketing-psychology: Hyperbolic Discounting / Present Bias",
+      "ad-creative: obrada Time-anchored friction (trenutak kada stari način zaboli: kraj meseca)",
+      "antislop-copywriting: bez praznih reči tipa “pregledno” i “jednostavno”, piše se šta ekran prikazuje"
+    ]
+  },
+  {
+    "id": "04-termini-popunio-se-sam",
+    "grupa": "B",
+    "tip": "poruka",
+    "sablon": "Lifestyle Hero",
+    "svest": "zna za problem",
+    "vizual": "push obaveštenje",
+    "vizual_napomena": "Push kartica (FK.notifikacija) sa tačnim tekstom iz aplikacije: naslov “Luka Petrović rezervisao termin”, tekst “Mala grupa · sreda u 18:00”. Kartica stoji u brendiranom kadru, ne kao lažni zaključani ekran. Sme i druga, bleđa kartica iza nje.",
+    "ugao": "Trener dogovara termine porukama dok bi trebalo da radi sa klijentom.",
+    "princip": "Availability Heuristic: jedno konkretno obaveštenje sa imenom čini ishod lakim za zamisliti, lakše nego opis funkcije.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "Termin se popunio dok si držao trening",
+      "istaknuto": "popunio",
+      "podnaslov": "Klijenti rezervišu sami, tebi stiže obaveštenje",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Dok ti brojiš ponavljanja, klijenti sami biraju termin u aplikaciji.\n\nOtvoriš termine i odrediš broj mesta, za individualni trening, malu grupu ili grupni. Klijent rezerviše sa svog telefona, a tebi stigne ko dolazi.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Klijenti sami rezervišu termin",
+      "description": "30 dana besplatno",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: scena iz sale u naslovu, korist pre funkcije",
+      "marketing-psychology: Availability Heuristic",
+      "ad-creative: udica Proof-first (obaveštenje je dokaz), šablon Lifestyle Hero u SaaS obliku (alat u stvarnom radnom trenutku); obaveštenje sme samo kao prikaz stvarne funkcije",
+      "copy-editing: sweep Clarity, jedna radnja po rečenici u tekstu iznad slike"
+    ]
+  },
+  {
+    "id": "05-termini-lista-cekanja",
+    "grupa": "B",
+    "tip": "kartica",
+    "sablon": "Problem / Solution",
+    "svest": "zna za problem",
+    "vizual": "detalj termina sa listom čekanja",
+    "vizual_napomena": "Kartica termina sa popunjenim mestima i listom čekanja ispod. Istaći red prvog sa liste ljubičastim prstenom.",
+    "ugao": "Otkazan termin znači prazno mesto i izgubljen novac.",
+    "princip": "Loss Aversion: naslov počinje gubitkom koji trener već trpi (prazno mesto), a završava se time ko ga nadoknadi.",
+    "slika": {
+      "nadnaslov": "Neko je otkazao",
+      "naslov": "Prazno mesto popuni lista čekanja",
+      "istaknuto": "Prazno mesto",
+      "podnaslov": "Mesto ide sledećem sa liste, ti ne zoveš nikoga",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Klijent otkaže pred trening i mesto u grupi ostane prazno.\n\nSa FitLink-om oni koji nisu stigli da rezervišu staju na listu čekanja. Kad se mesto oslobodi, lista ga popuni.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Lista čekanja popuni otkazan termin",
+      "description": "Mala grupa i grupni termini",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: korist ispred funkcije, naslov je ishod a ne naziv opcije",
+      "marketing-psychology: Loss Aversion",
+      "ad-creative: obrada Pain + outcome (jedno imenovano trenje i ishod u manje od deset reči)",
+      "copy-editing: sweep Prove It, tvrdi se samo ono što piše u product-marketing.md (lista čekanja popuni mesto)"
+    ]
+  },
+  {
+    "id": "06-termini-kasno-otkazivanje",
+    "grupa": "B",
+    "tip": "tipografija",
+    "sablon": "Headline Statement",
+    "svest": "ne zna za problem",
+    "vizual": "bez ekrana",
+    "vizual_napomena": "Naslov je klijentova poruka, krupno, u gornjim navodnicima. Bez imena, bez slike profila i bez oblačića koji liči na pravu aplikaciju za poruke: ovo je dramatizacija situacije, ne izjava korisnika.",
+    "ugao": "Klijent otkaže u poslednji čas, a trener ostane bez plaćenog termina i ne ume da mu to naplati.",
+    "princip": "Commitment & Consistency: pravilo je postavljeno unapred i klijent ga prihvata rezervacijom, pa trener ne pregovara svaki put iznova.",
+    "slika": {
+      "nadnaslov": "Sat pred trening",
+      "naslov": "“Ne mogu večeras, javljam se sutra”",
+      "istaknuto": "Ne mogu večeras",
+      "podnaslov": "Kasno otkazivanje se računa kao trening, a rok određuješ ti",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Klijent otkaže u poslednji čas, a ti si taj termin čuvao za njega.\n\nU FitLink-u sam određuješ otkazni rok. Ko otkaže posle roka, trening mu se računa, i to zna unapred.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Kasno otkazivanje se računa",
+      "description": "Otkazni rok određuješ ti",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: jedan udarac po oglasu, ostatak je ravan i tačan",
+      "marketing-psychology: Commitment & Consistency",
+      "ad-creative: obrada Conversation za publiku koja ne zna za problem; pravilo da se izmišljen dijalog ne potpisuje kao izjava, zato je bez imena",
+      "antislop-copywriting: navodnici samo oko stvarne poruke, nigde kao ukras"
+    ]
+  },
+  {
+    "id": "07-puls-ko-gura",
+    "grupa": "C",
+    "tip": "telefon",
+    "sablon": "Headline Statement",
+    "svest": "zna za problem",
+    "vizual": "t-uzivo-spisak",
+    "vizual_napomena": "Telefon dominira, naslov gore levo. Na ekranu spisak vežbača sa pulsom i kalorijama.",
+    "ugao": "U maloj grupi trener ne može da prati svakoga, pa ne zna ko radi punom snagom.",
+    "princip": "Jobs to Be Done: naslov je posao iz product-marketing.md skoro doslovno (“da u sali vidim ko koliko gura”), ne spisak funkcija.",
+    "slika": {
+      "nadnaslov": "Mala grupa",
+      "naslov": "Vidiš ko gura, a ko se štedi",
+      "istaknuto": "ko gura",
+      "podnaslov": "Puls i zona svakog vežbača, uživo na tvom telefonu",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Kad vodiš grupu, ne stigneš da pratiš svakog posebno.\n\nFitLink ti na jednom spisku pokazuje puls, zonu od 1 do 5 i kalorije svakog ko trenira. Znaš kome da dodaš, a koga da usporiš.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Puls svakog vežbača, uživo",
+      "description": "Zone 1 do 5 na telefonu",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: rečnik iz sale (“gura”, “štedi se”) umesto “intenzitet treninga”",
+      "marketing-psychology: Jobs to Be Done",
+      "ad-creative: udica u prve tri reči (“Vidiš ko gura”); reči niše u naslovu, po pravilu da jezik dolazi od publike",
+      "copy-editing: naslov prepravljen iz pitanja u tvrdnju da ne zvuči kao oglas 02"
+    ]
+  },
+  {
+    "id": "08-puls-zakljucan-ekran",
+    "grupa": "C",
+    "tip": "telefon",
+    "sablon": "Feature Spotlight",
+    "svest": "traži alat",
+    "vizual": "zakljucan-ekran",
+    "vizual_napomena": "Pravi snimak zaključanog ekrana u telefonu, blag nagib. Naslov iznad, ništa preko kartice uživo.",
+    "ugao": "Usred treninga trener nema ruku ni vreme da otključava telefon i otvara aplikaciju.",
+    "princip": "EAST Framework (Easy, Timely): podatak stiže u trenutku kad treba i bez ijednog koraka, telefon se ne otključava.",
+    "slika": {
+      "nadnaslov": "Na iPhone-u",
+      "naslov": "Vidiš puls svih i na zaključanom telefonu",
+      "istaknuto": "puls svih",
+      "podnaslov": "Telefon ostaje na klupi, a ti gledaš vežbače",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Usred treninga nemaš slobodnu ruku da otključavaš telefon.\n\nNa iPhone-u FitLink drži karticu uživo na zaključanom ekranu, sa pulsom i kalorijama vežbača koji treniraju. Baciš pogled i nastaviš da brojiš.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Puls grupe na zaključanom ekranu",
+      "description": "Uživo na iPhone-u",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: test zamene, ovu rečenicu konkurent ne može da napiše",
+      "marketing-psychology: EAST Framework",
+      "ad-creative: obrada State change za publiku koja poredi alate; udica Bold claim sa dokazom na samoj slici",
+      "copy-editing: sweep Clarity, “Na iPhone-u” izdvojeno u nadnaslov da se ne obeća isto za Android"
+    ]
+  },
+  {
+    "id": "09-haos-viber-grupa",
+    "grupa": "D",
+    "tip": "pre-posle",
+    "sablon": "Challenging Your Beliefs",
+    "svest": "ne zna za problem",
+    "vizual": "poruke + termin",
+    "vizual_napomena": "Gore haos “poruke” kao grupni razgovor (pitanja tipa “ko dolazi sutra”, “jesam li platio”), bez Viber logoa i boja. Dole jedna kartica termina sa brojem mesta.",
+    "ugao": "Trener misli da mu grupa u porukama završava posao, dok mu ne zatreba tačan odgovor.",
+    "princip": "Confirmation Bias: oglas ne napada naviku nego je izgovara trenerovim rečima, pa tek onda postavlja pitanje na koje grupa nema odgovor.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "“Meni Viber grupa radi posao”",
+      "istaknuto": "radi posao",
+      "podnaslov": "A ko dolazi u četvrtak i ko je platio?",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "U Viber grupi se lako dogovoriš, ali iz nje ne vidiš ko je platio ni koliko je mesta ostalo.\n\nU FitLink-u klijenti sami rezervišu termin, a članarina stoji kao “nije plaćeno” dok novac ne stigne. Program i ishrana su im u istoj aplikaciji.\n\nGrupu zadrži za dogovor. Ostalo probaj 30 dana besplatno na fitlink.rs",
+      "headline": "Ko dolazi i ko je platio",
+      "description": "30 dana besplatno",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: navika iz product-marketing.md (“WhatsApp radi”) kao polazna tačka, pošten zaključak (grupu zadrži za dogovor)",
+      "marketing-psychology: Confirmation Bias",
+      "ad-creative: šablon Challenging Your Beliefs i udica Declaration, then question; uverenje se navodi, činjenica se kaže bez “nije X nego Y”",
+      "antislop-copywriting: rečenica ima vršioca (“iz nje ne vidiš”), grupa ne dobija ljudski glagol"
+    ]
+  },
+  {
+    "id": "10-haos-trener-danju-sekretar-uvece",
+    "grupa": "D",
+    "tip": "pre-posle",
+    "sablon": "With / Without",
+    "svest": "ne zna za problem",
+    "vizual": "sveska + poruke + tabela + \"Da li je plaćeno?\"",
+    "vizual_napomena": "Levo ili gore tri komada haosa (sveska, poruke, tabela) blago zatamnjena. Desno ili dole jedna kartica “Da li je plaćeno?” u punoj boji. Haos ne prelazi preko naslova.",
+    "ugao": "Trener se oseća kao sekretar sam sebi: veče mu ode na poruke, svesku i tabelu.",
+    "princip": "Opportunity Cost: veče potrošeno na administraciju je veče koje nije otišlo na odmor ili na još jednog klijenta.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "Trener danju, sekretar uveče",
+      "istaknuto": "sekretar uveče",
+      "podnaslov": "Sveska, poruke i tabela staju u jednu aplikaciju",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Posle poslednjeg treninga sedneš i odgovaraš ko može sutra, ko je platio i gde je program.\n\nKroz FitLink klijenti sami rezervišu termin, podsetnik za članarinu im stiže iz aplikacije, a program otvaraju na svom telefonu.\n\nPočni besplatno na fitlink.rs",
+      "headline": "Jedna aplikacija umesto sveske",
+      "description": "Počni besplatno",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: emotivna napetost iz product-marketing.md (“sekretar sebi”) kao naslov",
+      "marketing-psychology: Opportunity Cost",
+      "ad-creative: šablon With / Without (poredi dva načina rada, ne obećava preobražaj); obrada Feeling za publiku koja ne zna za problem",
+      "copy-editing: sweep Heightened Emotion, tekst iznad slike opisuje veče umesto da nabraja alate"
+    ]
+  },
+  {
+    "id": "11-programi-4699-vezbi",
+    "grupa": "E",
+    "tip": "broj",
+    "sablon": "Stat Callout",
+    "svest": "traži alat",
+    "vizual": "t-biblioteka",
+    "vizual_napomena": "Brojka 4.699 dominira (gradijent). Telefon sa bibliotekom manji, desno dole, izlazi iz kadra.",
+    "ugao": "Trener koji bira alat proverava da li u biblioteci ima vežbe koje on daje.",
+    "princip": "Anchoring Effect: prva stvar koju oko uhvati je tačna, neokrugla brojka, pa se biblioteka procenjuje kao duboka pre čitanja ostatka.",
+    "slika": {
+      "nadnaslov": "Biblioteka vežbi",
+      "naslov": "4.699 vežbi sa snimkom",
+      "istaknuto": "4.699",
+      "podnaslov": "Klijent vidi kako se vežba radi i kad nisi pored njega",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Koliko puta si klijentu u poruci objašnjavao kako se radi vežba?\n\nU FitLink biblioteci je 4.699 vežbi i svaka ima animaciju. Ubaciš je u program, a klijent je pogleda na svom telefonu pre serije.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "4.699 vežbi sa animacijom",
+      "description": "Programi za tvoje klijente",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: tačna brojka iz Proof Points, bez zaokruživanja",
+      "marketing-psychology: Anchoring Effect",
+      "ad-creative: šablon Stat Callout i obrada Documented statistic (jedan podržan broj i na šta se odnosi); broj je razlika, zato sme da nosi oglas",
+      "copy-editing: sweep So What, podnaslov prevodi broj u korist (klijent vidi i kad nisi pored njega)"
+    ]
+  },
+  {
+    "id": "12-programi-sablon-jednim-dodirom",
+    "grupa": "E",
+    "tip": "kartica",
+    "sablon": "Feature Spotlight",
+    "svest": "zna za problem",
+    "vizual": "dodela programa",
+    "vizual_napomena": "Kartica programa sa dugmetom “Dodeli vežbaču” krupno. Prsten oko dugmeta, bez strelica.",
+    "ugao": "Trener isti program prepisuje iznova za svakog novog klijenta.",
+    "princip": "Activation Energy: prelazak izgleda mali jer se posao radi jednom, a svaki sledeći klijent košta jedan dodir.",
+    "slika": {
+      "nadnaslov": "Šabloni",
+      "naslov": "Napiši program jednom, dodeli jednim dodirom",
+      "istaknuto": "jednim dodirom",
+      "podnaslov": "Isti šablon dodeliš sledećem klijentu kad god zatreba",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Isti program kucaš ponovo za svakog novog klijenta?\n\nNapravi ga jednom kao šablon u FitLink-u i dodeli jednim dodirom. Novi klijent uđe tvojim kodom i odmah ti je na spisku.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Program kao šablon za sve klijente",
+      "description": "30 dana besplatno",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: odgovor na prigovor “nemam vremena da prebacim sve” iz tabele prigovora",
+      "marketing-psychology: Activation Energy",
+      "ad-creative: obrada Pain + outcome; naredba kao oblik naslova da se razlikuje od ostalih u seriji",
+      "copy-editing: izbačena tvrdnja o kopiji šablona po klijentu jer je nema u product-marketing.md"
+    ]
+  },
+  {
+    "id": "13-ishrana-do-grama",
+    "grupa": "F",
+    "tip": "kartica",
+    "sablon": "Callout",
+    "svest": "zna za problem",
+    "vizual": "plan ishrane",
+    "vizual_napomena": "Kartica plana ishrane sa obrocima i gramažom. Znak po namirnici u FitLink paleti, bez fotografija hrane.",
+    "ugao": "Plan ishrane ide klijentu kao tabela ili slika u poruci.",
+    "princip": "Status-Quo Bias: oglas imenuje sadašnju naviku (tabela) i pokazuje isti posao na poznat način, samo u aplikaciji, da promena deluje mala.",
+    "slika": {
+      "nadnaslov": "Ishrana",
+      "naslov": "Plan ishrane složen do grama",
+      "istaknuto": "do grama",
+      "podnaslov": "Više od 1.000 namirnica, u gramima ili na komad",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Plan ishrane šalješ kao tabelu ili sliku u poruci?\n\nFitLink ima više od 1.000 namirnica, pa plan složiš do grama, u gramima ili na komad. Klijent ga ima u aplikaciji i tu upisuje obroke.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Plan ishrane do grama",
+      "description": "Više od 1.000 namirnica",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: brojka i mehanizam umesto prideva (“detaljan”, “precizan”)",
+      "marketing-psychology: Status-Quo Bias",
+      "ad-creative: šablon Callout (oznake na delovima kartice: obrok, gramaža, komad); udica u prve dve reči (“Do grama”)",
+      "copy-editing: nisu navedene pojedinačne namirnice jer spisak nije proveren"
+    ]
+  },
+  {
+    "id": "14-ponuda-30-dana",
+    "grupa": "G",
+    "tip": "broj",
+    "sablon": "Stat Callout",
+    "svest": "traži alat",
+    "vizual": "bez ekrana",
+    "vizual_napomena": "Brojka 30 ogromna, u gradijentu. Naslov ispod. Bez telefona, da se ne takmiči sa brojkom.",
+    "ugao": "Trener koji bira alat hoće da proba na svojim klijentima pre nego što plati.",
+    "princip": "Endowment Effect: proba sa sopstvenim klijentima i terminima čini da aplikacija posle 30 dana već bude njegova.",
+    "slika": {
+      "nadnaslov": "Besplatna proba",
+      "naslov": "Probaj 30 dana sa svojim klijentima",
+      "istaknuto": "30 dana",
+      "podnaslov": "Vežbači ulaze tvojim kodom i ne plaćaju ništa",
+      "dugme": "Počni besplatno"
+    },
+    "meta": {
+      "primary_text": "Prvih 30 dana FitLink koristiš besplatno, sa svojim klijentima i svojim terminima.\n\nPodeliš kod, vežbači uđu i odmah su ti na spisku. Napraviš program, otvoriš termine i vidiš da li ti leži.\n\nPosle 30 dana biraš mesečnu ili godišnju pretplatu. fitlink.rs",
+      "headline": "30 dana besplatno za trenere",
+      "description": "Vežbači ne plaćaju ništa",
+      "cta": "Registruj se"
+    },
+    "skilovi": [
+      "copywriting: dugme kaže šta se dobija (“Počni besplatno”), odgovor na prigovor “šta posle 30 dana”",
+      "marketing-psychology: Endowment Effect",
+      "ad-creative: šablon Stat Callout; za publiku koja već traži alat poziv ide pravo na probu (Registruj se)",
+      "copy-editing: sweep Zero Risk, treći pasus kaže šta biva posle probe, bez cene"
+    ]
+  },
+  {
+    "id": "15-ponuda-jedna-cena",
+    "grupa": "G",
+    "tip": "spisak",
+    "sablon": "Competitor Callout",
+    "svest": "traži alat",
+    "vizual": "t-vezbaci",
+    "vizual_napomena": "Naslov i tri stavke levo. Telefon sa spiskom vežbača mali, desno, izlazi iz kadra; sme da se izostavi ako guši stavke. Konkurent se ne imenuje, poredi se praksa kategorije (naplata po klijentu).",
+    "ugao": "Trener se plaši da mu alat poskupljuje kako dobija nove klijente.",
+    "princip": "Mental Accounting: trošak se premešta iz računa “po klijentu” (koji kažnjava rast) u račun “jedna stalna cena”.",
+    "slika": {
+      "nadnaslov": "Jedna cena",
+      "naslov": "Više klijenata, ista cena",
+      "istaknuto": "ista cena",
+      "podnaslov": "",
+      "stavke": [
+        "Neograničen broj vežbača",
+        "Vežbači ne plaćaju ništa",
+        "Prvih 30 dana besplatno"
+      ],
+      "dugme": "Počni besplatno"
+    },
+    "meta": {
+      "primary_text": "Strane aplikacije za trenere često naplaćuju po klijentu, pa račun raste kad i posao.\n\nFitLink ima jednu cenu za neograničen broj vežbača. Vežbači ulaze tvojim kodom i ne plaćaju ništa.\n\nPrvih 30 dana je besplatno. fitlink.rs",
+      "headline": "Jedna cena, neograničeno vežbača",
+      "description": "Vežbači besplatno",
+      "cta": "Registruj se"
+    },
+    "skilovi": [
+      "copywriting: razlika iz odeljka Differentiation, bez iznosa",
+      "marketing-psychology: Mental Accounting",
+      "ad-creative: šablon Competitor Callout u obliku “kategorija naplaćuje po klijentu, mi ne”, bez imena konkurenta; tri stavke su tri stvarne činjenice, ne listikl razloga",
+      "antislop-copywriting: tri stavke ostaju jer su tačno tri činjenice ponude, nije usiljena trojka"
+    ]
+  },
+  {
+    "id": "16-nestali-14-dana",
+    "grupa": "H",
+    "tip": "broj",
+    "sablon": "Stat Callout",
+    "svest": "ne zna za problem",
+    "vizual": "obaveštenje u traci",
+    "vizual_napomena": "Brojka 14 dominira. Ispod kartica kakva stoji u aplikaciji na ekranu Vežbači: dva kruga sa inicijalima SI i NS, tekst “Javi se Stefan i Nikola”, ispod sitnije “nisu trenirali više od 14 dana”, desno dugme “Poruka” u brend gradijentu. Kartica je u kadru, ne sistemski ekran.",
+    "ugao": "Klijenti nestanu tiho i trener primeti tek kad je kasno.",
+    "princip": "BJ Fogg Behavior Model: trener ima volju i može da se javi klijentu, fali mu okidač, a oglas pokazuje da okidač stiže sam.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "14 dana ga nema na treningu",
+      "istaknuto": "14 dana",
+      "podnaslov": "FitLink te podseti da mu se javiš",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Klijent retko kaže da odustaje, češće samo prestane da dolazi.\n\nFitLink te podseti kad neko ne trenira 14 dana, pa mu se javiš ti lično.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Podsetnik kad klijent nestane",
+      "description": "Javi se posle 14 dana",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: bol iz product-marketing.md (“klijenti koji nestanu bez da trener primeti”)",
+      "marketing-psychology: BJ Fogg Behavior Model",
+      "ad-creative: udica Relatability (jedna prepoznatljiva situacija), obrada Feeling; brojka je ime funkcije, ne statistika o korisnicima",
+      "copy-editing: izbačeno obećanje da se klijent vraća, ostalo je samo ono što aplikacija radi"
+    ]
+  },
+  {
+    "id": "17-utisak-pdf-ili-aplikacija",
+    "grupa": "I",
+    "tip": "telefon",
+    "sablon": "Us vs. Them",
+    "svest": "zna za problem",
+    "vizual": "a-trening",
+    "vizual_napomena": "Ekran koji vežbač dobija, u telefonu, krupno. Nadnaslov jasno kaže da je to pogled klijenta. Levo sme mala, siva ikonica dokumenta kao “stari način”.",
+    "ugao": "Trener želi da pred klijentom izgleda ozbiljno, a program mu ide kao PDF u poruci.",
+    "princip": "Contrast Effect: dve stvari koje trener stvarno poredi stoje jedna uz drugu, pa aplikacija izgleda ozbiljnije nego kad se pokaže sama.",
+    "slika": {
+      "nadnaslov": "Šta klijent dobija",
+      "naslov": "PDF u poruci ili program u aplikaciji?",
+      "istaknuto": "program u aplikaciji",
+      "podnaslov": "Aplikacija sa tvojim programom, ishranom i terminima",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Program poslat kao PDF klijent traži po porukama svaki put kad dođe u salu.\n\nSa FitLink-om dobija aplikaciju u kojoj su tvoj program, plan ishrane, termini i članarina. Ulazi tvojim kodom i ne plaća ništa.\n\nRadi na iPhone-u i Androidu. 30 dana besplatno na fitlink.rs",
+      "headline": "Klijent dobija pravu aplikaciju",
+      "description": "iPhone i Android",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: vežbač se pominje samo kao ono što trener daje klijentu; odgovor na prigovor o Androidu",
+      "marketing-psychology: Contrast Effect",
+      "ad-creative: udica Choice (dve opcije koje publika stvarno važe) i šablon Us vs. Them u obliku starog i novog načina",
+      "copy-editing: sweep Voice, “izgledaš ozbiljno” nije napisano, pokazano je šta klijent dobija"
+    ]
+  },
+  {
+    "id": "18-sat-i-traka-puls",
+    "grupa": "J",
+    "tip": "sat",
+    "sablon": "FAQ Card",
+    "svest": "traži alat",
+    "vizual": "sat-v-set + t-uzivo-detalj",
+    "vizual_napomena": "Sat levo kao jedna od dve mogućnosti, telefon sa detaljem vežbača desno. Nadnaslov je prigovor, naslov je odgovor.",
+    "ugao": "Trener odustaje od pulsa uživo jer misli da svaki klijent mora da ima Apple Watch.",
+    "princip": "Regret Aversion: uklanja strah od pogrešne kupovine (“uzeću, pa neće raditi sa onim što moji klijenti nose”).",
+    "slika": {
+      "nadnaslov": "Klijent nema sat?",
+      "naslov": "Puls stiže i sa trake",
+      "istaknuto": "sa trake",
+      "podnaslov": "Polar ili Garmin traka radi uz iPhone i uz Android",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Za puls uživo vežbaču ne treba Apple Watch.\n\nFitLink čita puls sa Apple Watch-a uz iPhone ili sa Bluetooth trake kao što su Polar i Garmin, na iPhone-u i na Androidu. Ko nema nijedno, trenira u aplikaciji kao i ostali.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Puls sa sata ili sa trake",
+      "description": "Polar, Garmin, Apple Watch",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: prigovor “nemam Apple Watch” iz tabele prigovora, odgovoren činjenicom",
+      "marketing-psychology: Regret Aversion",
+      "ad-creative: šablon FAQ Card (prigovor rečima kupca kao udica, kratak odgovor); obrada za publiku koja već zna proizvod",
+      "copy-editing: sweep Prove It, Apple Watch vezan samo za iPhone, traka za oba telefona"
+    ]
+  },
+  {
+    "id": "19-racunar-ceo-program-palcem",
+    "grupa": "K",
+    "tip": "tipografija",
+    "sablon": "Headline Statement",
+    "svest": "traži alat",
+    "vizual": "FK.dashboard",
+    "vizual_napomena": "U kartice.js postoji FK.dashboard (prava stranica fitlink.rs/dashboard u kodu). Sme da se prikaže u jednostavnom okviru pregledača ili monitora ispod naslova, ako ostane čitko; naslov i dalje dominira. Adresa fitlink.rs/dashboard u podnaslovu čitka, u jednom redu.",
+    "ugao": "Trener ne želi da duge programe kuca na telefonu.",
+    "princip": "Framing Effect: računar i telefon nisu predstavljeni kao dve verzije istog, nego kao podela posla (tamo praviš, u sali otvaraš).",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "Ceo program kucaš palcem?",
+      "istaknuto": "palcem",
+      "podnaslov": "Na fitlink.rs/dashboard ga praviš na velikom ekranu, istim nalogom",
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Program od više nedelja lakše je složiti na tastaturi nego na telefonu.\n\nNa fitlink.rs/dashboard se prijaviš istim nalogom i praviš programe na velikom ekranu. U sali ih otvaraš na telefonu.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Programe praviš na računaru",
+      "description": "Isti nalog i na telefonu",
+      "cta": "Saznaj više"
+    },
+    "skilovi": [
+      "copywriting: pitanje u glasu čitaoca, sa slikom koju može da zamisli (palac)",
+      "marketing-psychology: Framing Effect",
+      "ad-creative: tekstualni statični oglas vredi samo sa jakom rečenicom, zato je naslov kratak i zauzima veći deo platna; udica Relatability",
+      "copy-editing: naslov prepravljen iz naredbe u pitanje da ne zvuči kao oglas 12"
+    ]
+  },
+  {
+    "id": "20-domace-na-srpskom",
+    "grupa": "L",
+    "tip": "spisak",
+    "sablon": "Callout",
+    "svest": "traži alat",
+    "vizual": "bez ekrana ili t-ishrana",
+    "vizual_napomena": "Naslov i tri stavke. Kartica zahteva za članarinu ne prikazuje QR kod, pa se ne koristi. Sme mali telefon t-ishrana desno ako ne guši stavke.",
+    "ugao": "Trener koji je gledao strane aplikacije odustao je jer su na engleskom i nemaju naše plaćanje.",
+    "princip": "Unity Principle: “na srpskom”, “naša uplatnica” i “domaće namirnice” kažu da je aplikacija pravljena za njega i njegove klijente.",
+    "slika": {
+      "nadnaslov": "",
+      "naslov": "Aplikacija za trenere, cela na srpskom",
+      "istaknuto": "na srpskom",
+      "podnaslov": "",
+      "stavke": [
+        "Uplatnica sa QR kodom za aplikaciju banke",
+        "Domaće namirnice u planu ishrane",
+        "iPhone, Android i računar"
+      ],
+      "dugme": "30 dana besplatno"
+    },
+    "meta": {
+      "primary_text": "Strane aplikacije za trenere su na engleskom i u njima nema naše uplatnice.\n\nFitLink je ceo na srpskom. Klijent skenira QR kod uplatnice aplikacijom svoje banke, a plan ishrane slažeš od domaćih namirnica.\n\n30 dana besplatno na fitlink.rs",
+      "headline": "Aplikacija za trenere na srpskom",
+      "description": "Uplatnica sa QR kodom",
+      "cta": "Registruj se"
+    },
+    "skilovi": [
+      "copywriting: naziv kategorije kako je treneri traže (“aplikacija za trenere”) na početku naslova",
+      "marketing-psychology: Unity Principle",
+      "ad-creative: šablon Callout (tri kratke oznake onoga što kupac proverava); za publiku koja traži alat naslov počinje rečima iz pretrage",
+      "copy-editing: “ne poznaju našu uplatnicu” zamenjeno sa “u njima nema naše uplatnice”, aplikacija ne dobija ljudski glagol"
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+<script src="../osnova/znaci.js"></script>
+<style>
+/* 22: pre i posle u dve polovine. Levo mrak i cetiri mesta na kojima trener drzi posao (crtano u kodu, bez tudjih logoa),
+   desno brend gradijent i pravi ekran aplikacije. Adresa je u zaglavlju jer dugme staje samo u levu polovinu. */
+.o22 .desno{position:absolute;left:560px;top:0;width:520px;height:1350px;overflow:hidden;
+  background:linear-gradient(168deg,#A259F5 0%,#7C3AED 40%,#5B4BEF 100%)}
+.o22 .desno::before{content:"";position:absolute;left:-160px;top:-300px;width:900px;height:900px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.3),rgba(255,255,255,0))}
+.o22 .zag{z-index:3}
+.o22 .zag .oznaka{color:#fff;font-size:26px}
+.o22 .nas{font-size:80px;line-height:1.07}
+.o22 .belo{color:#fff}
+.o22 .ploca{position:absolute;left:72px;width:432px;height:148px;border-radius:30px;background:#15121C;
+  box-shadow:inset 0 0 0 1px rgba(236,228,255,.09);display:flex;align-items:center;gap:26px;padding:0 24px;box-sizing:border-box}
+.o22 .min{flex:none;width:104px;height:104px;border-radius:20px;background:#1F1B28;overflow:hidden;display:grid;place-items:center}
+.o22 .ploca b{display:block;font-size:36px;font-weight:600;letter-spacing:-.02em;color:#F6F3FB;line-height:1.15}
+.o22 .ploca span{display:block;font-size:26px;font-weight:400;color:#8A83A0;margin-top:4px}
+.o22 .pdf{width:62px;height:78px;border-radius:8px;background:#F3EEE2;position:relative}
+.o22 .pdf::after{content:"PDF";position:absolute;left:0;right:0;bottom:10px;text-align:center;font:700 19px Pop;color:#C0392B;letter-spacing:.5px}
+.o22 .pdf::before{content:"";position:absolute;left:10px;right:10px;top:14px;height:22px;
+  background:repeating-linear-gradient(180deg,#B9B2A2 0 3px,transparent 3px 9px)}
+.o22 .crta-s{position:absolute;left:559px;top:0;width:2px;height:1350px;background:rgba(255,255,255,.9);z-index:2}
+.o22 .ruc{position:absolute;left:532px;top:742px;width:56px;height:56px;border-radius:28px;background:#fff;z-index:2;display:grid;place-items:center;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.o22 .dno{z-index:3}
+</style>
+</head><body><script>
+const r = R.platno({ sjaj: [[-140, 1380, 760, 'slabo']] });
+r.classList.add('o22');
+// HAOS crtezi se prave u punoj velicini pa smanjuju: u sitnoj velicini pregledac ne spusta font ispod svog minimuma
+const malo = (html, w, h, k) => `<div style="width:${w * k}px;height:${h * k}px;position:relative"><div style="position:absolute;left:0;top:0;transform:scale(${k});transform-origin:0 0">${html}</div></div>`;
+const ploca = (y, mini, a, b) => `<div class="ploca" style="top:${y}px">${mini}<div><b>${a}</b><span>${b}</span></div></div>`;
+r.insertAdjacentHTML('beforeend', `
+  <div class="desno"></div>
+  <div class="crta-s"></div>
+  <div class="ruc"><svg width="30" height="20" viewBox="0 0 30 20" fill="none" stroke="#5B4BEF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3L2 10l7 7M21 3l7 7-7 7"/></svg></div>
+  ${R.zaglavlje('fitlink.rs')}
+  <div class="aps" style="left:72px;top:168px;width:470px">
+    <div class="nas">Još vodiš<br>klijente<br><em>iz 4 mesta?</em></div>
+  </div>
+  ${ploca(452, `<div class="min">${malo(HAOS.sveska(360), 360, 439, .215)}</div>`, 'Sveska', 'za termine')}
+  ${ploca(620, R.obican('poruke'), 'Viber', 'za dogovore')}
+  ${ploca(788, R.obican('tabela'), 'Excel', 'za uplate')}
+  ${ploca(956, R.obican('dokument'), 'PDF', 'sa programom')}
+  <div class="aps" style="left:612px;top:168px;width:420px;z-index:3">
+    <div class="nas belo">Ili sve<br>u jednoj<br>aplikaciji</div>
+  </div>
+  <div class="aps" style="left:596px;top:468px;z-index:1">${R.telefon('t-pocetna', 470)}</div>
+  <div class="dno"><span class="dug">30 dana besplatno</span></div>
+`);
+R.gotovo();
+</script></body></html>

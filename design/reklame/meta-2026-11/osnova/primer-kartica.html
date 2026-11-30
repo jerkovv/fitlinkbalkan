@@ -1,0 +1,22 @@
+<!doctype html><html lang="sr"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../../motion/ava-fitlink/zajednicko/ava.css">
+<link rel="stylesheet" href="../osnova/reklama.css">
+<script src="../../../motion/ava-fitlink/zajednicko/ava.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/kartice.js"></script>
+<script src="../../../motion/ava-fitlink/zajednicko/haos.js"></script>
+<script src="../osnova/reklama.js"></script>
+</head><body><script>
+const r = R.platno({ sjaj: [[1010, 1120, 1100], [-120, 120, 700, 'slabo']] });
+r.insertAdjacentHTML('beforeend', `
+  ${R.zaglavlje()}
+  <div class="aps" style="left:72px;top:190px;width:900px">
+    <div class="nad">Naplata</div>
+    <div class="nas" style="margin-top:22px">Ko ti još<br><em>nije platio?</em></div>
+    <div class="pod" style="margin-top:30px;width:760px">Svaka uplata na jednom ekranu. Vidiš ko čeka, ko je platio kešom, a ko preko računa.</div>
+  </div>
+  ${R.kartica(FK.zbir('zb'), { x: 72, y: 690, z: 1.72 })}
+  ${R.kartica(FK.zahtev('zh', { ime: 'Luka Petrović', ini: 'LP', nacin: 'kes', iznos: '22.000', opis: 'Mesečna 12 · 12 treninga · 30 dana' }), { x: 400, y: 880, z: 1.72 })}
+  ${R.dno()}
+`);
+R.gotovo(() => FK.zbirAnim('zb', 1));
+</script></body></html>
