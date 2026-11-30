@@ -13,7 +13,9 @@ import {
   FullScreenSheetScroll,
   FullScreenSheetFooter,
 } from "@/components/ui/full-screen-sheet";
-import { Plus, Apple, ChevronRight, Loader2 } from "lucide-react";
+import { Plus, Apple, ChevronRight, Loader2, Trash2 } from "lucide-react";
+import { useConfirm } from "@/hooks/useConfirm";
+import { OBLASTI } from "@/components/pretplata/oblastiZakljucanja";
 import { toast } from "sonner";
 import { usePretplataLock } from "@/components/pretplata/usePretplataLock";
 import { LockMark } from "@/components/pretplata/LockMark";
@@ -35,6 +37,7 @@ const NutritionTemplates = () => {
   const { locked, openLock, guard } = usePretplataLock();
   const { user } = useAuth();
   const desktop = useDesktopWeb();
+  const confirm = useConfirm();
   const [items, setItems] = useState<Template[]>([]);
   const [counts, setCounts] = useState<Record<string, number>>({});
   const [loading, setLoading] = useState(true);
@@ -74,6 +77,24 @@ const NutritionTemplates = () => {
   };
 
   useEffect(() => { load(); }, []);
+
+  // CASCADE brise dane, obroke, stavke i raspored; dodeljeni planovi
+  // (assigned_nutrition_plans.source_template_id -> SET NULL) ostaju vezbacima.
+  const handleDelete = async (t: Template) => {
+    if (locked) return openLock(OBLASTI.ishrana);
+    if (!(await confirm({
+      title: "Obrisati plan ishrane?",
+      description: `${t.name} će biti trajno obrisan. Vežbači kojima je dodeljen zadržavaju svoju kopiju.`,
+      confirmLabel: "Obriši plan",
+      destructive: true,
+    }))) return;
+    // .select(): red koji RLS odbije ne vraca gresku, pa bismo lagali da je obrisan.
+    const { data, error } = await supabase.from("nutrition_plan_templates").delete().eq("id", t.id).select("id");
+    if (error) { toast.error(porukaGreske(error)); return; }
+    if (!data?.length) { toast.error("Plan nije obrisan"); return; }
+    toast.success("Plan ishrane obrisan");
+    load();
+  };
 
   const handleCreate = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -205,10 +226,21 @@ const NutritionTemplates = () => {
               <Link
                 key={t.id}
                 to={`/trener/ishrana/${t.id}`}
-                className="card-premium-hover flex min-h-[176px] flex-col p-5"
+                className="group card-premium-hover flex min-h-[176px] flex-col p-5"
               >
-                <div className="h-11 w-11 rounded-xl bg-gradient-brand-soft flex items-center justify-center">
-                  <Apple className="h-5 w-5 text-primary" strokeWidth={2.25} />
+                <div className="flex items-start justify-between">
+                  <div className="h-11 w-11 rounded-xl bg-gradient-brand-soft flex items-center justify-center">
+                    <Apple className="h-5 w-5 text-primary" strokeWidth={2.25} />
+                  </div>
+                  <button
+                    type="button"
+                    onClick={(e) => { e.preventDefault(); e.stopPropagation(); handleDelete(t); }}
+                    aria-label={`Obriši plan ishrane: ${t.name}`}
+                    title="Obriši plan"
+                    className="relative z-10 h-8 w-8 rounded-full flex items-center justify-center text-muted-foreground opacity-0 transition hover:bg-destructive-soft hover:text-destructive group-hover:opacity-100 focus-visible:opacity-100"
+                  >
+                    <Trash2 className="h-4 w-4" />
+                  </button>
                 </div>
                 <div className="mt-4 font-display text-[17px] font-bold leading-snug tracking-tight">
                   {t.name}
@@ -247,10 +279,10 @@ const NutritionTemplates = () => {
       ) : (
         <div className="space-y-2">
           {items.map((t) => (
+            <div key={t.id} className="flex items-center gap-1">
             <Link
-              key={t.id}
               to={`/trener/ishrana/${t.id}`}
-              className="card-premium-hover flex items-center gap-3 p-4"
+              className="card-premium-hover flex min-w-0 flex-1 items-center gap-3 p-4"
             >
               <div className="h-12 w-12 rounded-xl bg-gradient-brand-soft flex items-center justify-center shrink-0">
                 <Apple className="h-5 w-5 text-primary" strokeWidth={2.25} />
@@ -265,6 +297,15 @@ const NutritionTemplates = () => {
               </div>
               <ChevronRight className="h-4 w-4 text-muted-foreground" />
             </Link>
+            <button
+              type="button"
+              onClick={() => handleDelete(t)}
+              aria-label={`Obriši plan ishrane: ${t.name}`}
+              className="h-9 w-9 rounded-full hover:bg-destructive-soft flex items-center justify-center text-muted-foreground hover:text-destructive transition shrink-0"
+            >
+              <Trash2 className="h-4 w-4" />
+            </button>
+            </div>
           ))}
         </div>
       )}

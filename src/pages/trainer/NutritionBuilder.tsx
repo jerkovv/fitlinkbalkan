@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
-import { useParams } from "react-router-dom";
+import { useNavigate, useParams } from "react-router-dom";
 import { supabase } from "@/lib/supabase";
 import { useConfirm } from "@/hooks/useConfirm";
 import {
@@ -32,6 +32,7 @@ import { usePretplataLock } from "@/components/pretplata/usePretplataLock";
 import { useZakljucanaZona } from "@/components/pretplata/useZakljucanaZona";
 import { DodelaVezbacu } from "@/components/trainer/web/vezbaci/DodelaVezbacu";
 import { LockMark } from "@/components/pretplata/LockMark";
+import { OBLASTI } from "@/components/pretplata/oblastiZakljucanja";
 import { useAuth } from "@/hooks/useAuth";
 
 // ---- Namirnice na komad, 1:1 sa iOS Design/Komadi.swift ----
@@ -277,6 +278,7 @@ const NutritionBuilder = ({ mode = "template" }: { mode?: NutritionBuilderMode }
         parentCol: "template_id",
       } as const;
   const confirm = useConfirm();
+  const navigate = useNavigate();
   const desktop = useDesktopWeb();
   const { user } = useAuth();
   // Mali prag pomeranja pre nego sto se drag aktivira - obican tap na hendl (ili
@@ -445,6 +447,26 @@ const NutritionBuilder = ({ mode = "template" }: { mode?: NutritionBuilderMode }
     setAddDayOpen(false); setNewDayName("");
     toast.success("Dan dodat");
     load();
+  };
+
+  // Brisanje celog SABLONA (samo template mod). CASCADE brise dane, obroke,
+  // stavke i raspored; assigned_nutrition_plans.source_template_id -> SET NULL,
+  // pa vezbaci kojima je plan dodeljen zadrzavaju svoju kopiju.
+  const handleDeletePlan = async () => {
+    if (locked) return openLock(OBLASTI.ishrana);
+    if (mode !== "template" || !parentId) return;
+    if (!(await confirm({
+      title: "Obrisati plan ishrane?",
+      description: "Plan će biti trajno obrisan. Vežbači kojima je dodeljen zadržavaju svoju kopiju.",
+      confirmLabel: "Obriši plan",
+      destructive: true,
+    }))) return;
+    // .select(): red koji RLS odbije ne vraca gresku, pa bismo lagali da je obrisan.
+    const { data, error } = await supabase.from("nutrition_plan_templates").delete().eq("id", parentId).select("id");
+    if (error) { toast.error(porukaGreske(error)); return; }
+    if (!data?.length) { toast.error("Plan nije obrisan"); return; }
+    toast.success("Plan ishrane obrisan");
+    navigate("/trener/ishrana");
   };
 
   const handleDeleteDay = async (dayId: string) => {
@@ -965,14 +987,26 @@ const NutritionBuilder = ({ mode = "template" }: { mode?: NutritionBuilderMode }
       // Racunar: glavna akcija u zaglavlju, u visini naslova. Telefon je ima kao
       // traku prilepljenu za dno (vidi nize), koja je na sirokom ekranu plutala.
       action={
-        desktop && days.length > 0 ? (
-          mode === "template" ? (
-            <Button onClick={openAssign} className="h-10 rounded-full px-4 shadow-brand">
+        desktop && mode === "template" ? (
+          <>
+            <Button
+              variant="ghost"
+              onClick={handleDeletePlan}
+              className="h-10 rounded-full px-3.5 text-destructive hover:bg-destructive-soft hover:text-destructive"
+            >
               <LockMark className="mr-1.5" />
-              <UserPlus className="h-4 w-4 mr-1.5" />
-              Dodeli vežbaču
+              <Trash2 className="h-4 w-4 mr-1.5" />
+              Obriši
             </Button>
-          ) : (
+            {days.length > 0 && (
+              <Button onClick={openAssign} className="h-10 rounded-full px-4 shadow-brand">
+                <LockMark className="mr-1.5" />
+                <UserPlus className="h-4 w-4 mr-1.5" />
+                Dodeli vežbaču
+              </Button>
+            )}
+          </>
+        ) : desktop && days.length > 0 ? (
             <Button
               onClick={notifyAthlete}
               disabled={notifying}
@@ -982,7 +1016,6 @@ const NutritionBuilder = ({ mode = "template" }: { mode?: NutritionBuilderMode }
               <LockMark className="mr-1.5" />
               Pošalji vežbaču
             </Button>
-          )
         ) : undefined
       }
     >
@@ -1163,6 +1196,16 @@ const NutritionBuilder = ({ mode = "template" }: { mode?: NutritionBuilderMode }
             <LockMark /><Plus className="h-4 w-4" /> Dodaj dan
           </button>
         </div>
+      )}
+
+      {/* Brisanje celog sablona - samo template mod (dodeljeni plan se brise sa stranice vezbaca) */}
+      {mode === "template" && !desktop && !loading && (
+        <button
+          onClick={handleDeletePlan}
+          className={cn("w-full text-[13px] font-semibold text-destructive py-3 mt-2", days.length > 0 ? "mb-24" : "mb-6")}
+        >
+          Obriši plan ishrane
+        </button>
       )}
 
       {/* Add Day - full-screen (Wolt-style) */}
