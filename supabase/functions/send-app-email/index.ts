@@ -1,4 +1,4 @@
-import { uvekTamno } from "../_shared/uvekTamno.ts";
+import { logoPlocica } from "../_shared/logoPlocica.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
 const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY")!;
@@ -188,7 +188,7 @@ function renderTemplate(o: {
   <div class="t-muted" style="font-size:13px; color:#8c8c99; line-height:1.6;">${o.noteHtml}</div>`
     : "";
 
-  return uvekTamno(`<!DOCTYPE html>
+  return logoPlocica(`<!DOCTYPE html>
 <html lang="sr">
 <head>
 <meta charset="utf-8">

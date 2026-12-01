@@ -1,4 +1,4 @@
-import { uvekTamno } from "../_shared/uvekTamno.ts";
+import { logoPlocica } from "../_shared/logoPlocica.ts";
 // Dva mejla za trenera koji je potvrdio nalog a nije pokrenuo pretplatu: prvi istog dana,
 // drugi tri dana kasnije (poslednji). Sablon je isti kao u send-app-email: Poppins, zvanican logo
 // kao slika, svetla kartica sa tamnom temom. Bez cena, a proba uvek trazi karticu.
@@ -76,7 +76,7 @@ const pitanja = (niz: [string, string][]) => niz.map(([p, o], i) => `${i ? raz(1
   <div class="t-body" style="font-size:14px; color:#4b4b57; line-height:1.65;">${o}</div>`).join('');
 
 function mejl(o: { pre: string; dno: string; telo: string; veze: Veze }): string {
-  return uvekTamno(`<!DOCTYPE html>
+  return logoPlocica(`<!DOCTYPE html>
 <html lang="sr">
 <head>
 <meta charset="utf-8">

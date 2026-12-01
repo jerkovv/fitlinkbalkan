@@ -1,4 +1,4 @@
-import { uvekTamno } from "../_shared/uvekTamno.ts";
+import { logoPlocica } from "../_shared/logoPlocica.ts";
 // Mejlovi probe bez kartice: trener dobija 30 dana cim potvrdi nalog, a pretplatu pokrece
 // na sajtu tek pred kraj probe. Redosled:
 //   dobrodoslica      cim proba pocne (sta sve aplikacija radi i kako na racunaru)
@@ -104,7 +104,7 @@ const okvir = (t: string) => `<table role="presentation" class="okvir" width="10
   </table>`;
 
 function mejl(o: { pre: string; dno: string; telo: string; veze: Veze; odjava?: boolean }): string {
-  return uvekTamno(`<!DOCTYPE html>
+  return logoPlocica(`<!DOCTYPE html>
 <html lang="sr">
 <head>
 <meta charset="utf-8">
