@@ -38,6 +38,7 @@ function fitlinkMejl(o) {
   r.push('  @media (max-width: 620px) {');
   r.push('    .pad { padding: 32px 26px 30px 26px !important; }');
   r.push('    .pad-foot { padding: 20px 26px 24px 26px !important; }');
+  r.push('    .traka { padding-left: 26px !important; padding-right: 26px !important; }');
   r.push('    .email-wrap { padding: 18px 14px !important; }');
   r.push('  }');
   r.push('</style>', '</head>');
@@ -46,12 +47,11 @@ function fitlinkMejl(o) {
   r.push('<table role="presentation" class="email-bg" width="100%" cellpadding="0" cellspacing="0" style="background-color:#ededf3;">');
   r.push('<tr>', '<td align="center" class="email-wrap" style="padding:40px 16px;">', '');
   r.push('<table role="presentation" class="email-card" width="600" cellpadding="0" cellspacing="0" style="width:100%; max-width:600px; background-color:#ffffff; border-radius:20px; border:1px solid #e6e6ee; box-shadow:0 4px 28px rgba(22,22,38,0.07); overflow:hidden;">');
-  r.push('', '<tr><td class="pad" style="padding:44px 44px 38px 44px; ' + F + '">', '');
-  r.push('  ' + logo('logo-svetla', 'mejl-logo-svetla.png', 'block'));
-  r.push('  <!--[if !mso]><!-->' + logo('logo-tamna', 'mejl-logo-tamna.png', 'none') + '<!--<![endif]-->', '');
-  r.push(raz(22));
-  r.push('  <div class="hairline" style="border-top:1px solid #ececf2; font-size:0; line-height:0;">&nbsp;</div>');
-  r.push(raz(30), '');
+  // Zaglavlje je tamna traka sa belim logom (i pozadina kao gradijent): Gmail aplikacija karticu u
+  // tamnom rezimu sama prebojava, a sliku ne dira, pa je logo sa tamnim slovima bio supalj.
+  // Isto kao send-app-email (supabase/functions/_shared/logoPlocica.ts).
+  r.push('', '<tr><td class="traka" bgcolor="#1f2024" style="padding:26px 44px; background-color:#1f2024; background-image:linear-gradient(#1f2024,#1f2024);">' + logo('logo-traka', 'mejl-logo-tamna.png', 'block') + '</td></tr>');
+  r.push('<tr><td class="pad" style="padding:36px 44px 38px 44px; ' + F + '">', '');
   r.push('  <div class="t-accent" style="font-size:12px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; color:#8a36e8;">' + o.nadnaslov + '</div>');
   r.push(raz(8));
   r.push('  <div class="t-primary" style="' + F + ' font-size:24px; font-weight:600; letter-spacing:-0.4px; color:#16161f; line-height:1.25;">' + o.naslov + '</div>', '');
