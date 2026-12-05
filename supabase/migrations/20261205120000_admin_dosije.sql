@@ -470,6 +470,18 @@ begin
     'success', true,
     'puls_tacaka', (select case jsonb_typeof(w.hr_series) when 'array' then jsonb_array_length(w.hr_series) else 0 end
                     from public.workout_session_logs w where w.id = p_session_log_id),
+    -- Puls tokom treninga kao [sekunda od pocetka, bpm], najvise oko 180 stubica (najvisi puls u svakom delu).
+    -- Oba oblika hr_series cita _normalize_hr_series.
+    'puls', coalesce((
+      with t as (
+        select (e->>0)::int as sek, (e->>1)::int as bpm
+        from public.workout_session_logs w,
+             jsonb_array_elements(public._normalize_hr_series(w.hr_series, w.started_at)) e
+        where w.id = p_session_log_id
+      ), k as (select greatest(1, ceil(max(sek) / 180.0))::int as korak from t)
+      select jsonb_agg(jsonb_build_array(x.sek, x.bpm) order by x.sek)
+      from (select (t.sek / k.korak) * k.korak as sek, max(t.bpm) as bpm from t, k group by 1) x
+    ), '[]'::jsonb),
     'poruka_uzivo', (select count(*) from public.workout_live_messages lm where lm.session_log_id = p_session_log_id),
     'vezbe', coalesce((
       select jsonb_agg(x order by (x->>'prva')::timestamptz nulls last) from (
