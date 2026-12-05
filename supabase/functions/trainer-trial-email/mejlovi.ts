@@ -23,6 +23,7 @@ export type Trener = {
   vezbaca: number;
   treninga: number; // zavrseni treninzi njegovih vezbaca od pocetka probe
   programa: number;
+  mejl?: string; // mejl naloga, da trener zna sa cim se prijavljuje
 };
 
 const SLIKE = "https://fitlink.rs/slike/mejl/";
@@ -300,6 +301,181 @@ export function dobrodoslica(t: Trener, veze: Veze): Mejl {
   };
 }
 
+// ---- Mejl: nalog potvrdjen, a trener jos nije usao u aplikaciju (3 h i 3. dan) ----
+// ponovo: drugi put, kad se ni posle prvog mejla nije prijavio.
+export function instalirajAplikaciju(t: Trener, veze: Veze, ponovo = false): Mejl {
+  const prijava = t.mejl
+    ? `Otvori FitLink i prijavi se mejlom ${jak(t.mejl)} i lozinkom koju si upisao pri registraciji.`
+    : "Otvori FitLink i prijavi se istim mejlom i lozinkom koje si upisao pri registraciji.";
+  return {
+    tema: ponovo ? "Proba ti teče, a FitLink još nije na telefonu" : "Tvoj FitLink nalog te čeka u aplikaciji",
+    html: mejl({
+      pre: ponovo
+        ? `Proba traje do ${datum(t.kraj)}. Preuzmi aplikaciju i prijavi se, to je dva minuta.`
+        : "Preuzmi aplikaciju na telefon i prijavi se istim mejlom. Proba je već počela.",
+      dno: "Ovaj mejl stiže jer imaš FitLink nalog za trenera, a još se nisi prijavio u aplikaciji.",
+      veze,
+      telo: `
+  ${nadnaslov("Nalog je spreman")}
+  ${raz(8)}
+  ${naslov("Još jedan korak do prvog klijenta")}
+  ${raz(14)}
+  ${tekst(`${zdravo(t.ime)}nalog je potvrđen i proba traje do ${jak(datum(t.kraj))}. Sve se radi iz aplikacije na telefonu: tamo pozivaš klijente, praviš programe i vidiš ko trenira.`)}
+  ${raz(24)}
+  ${prodavnice()}
+  ${raz(30)}
+  ${koraci([
+    ["Preuzmi FitLink", "Iz App Store-a ili sa Google Play-a, dugmetom iznad. Besplatno je."],
+    ["Prijavi se", prijava],
+    ["Dodaj prvog klijenta", "Na ekranu Vežbači dodirni znak za poziv i upiši njegov mejl. Aplikacija je za njega besplatna."],
+  ])}
+  ${raz(36)}
+  ${crta()}
+  ${raz(30)}
+  ${nadnaslov("Šta te čeka unutra")}
+  ${raz(8)}
+  ${naslov("Ti napraviš, klijent dobije u telefon", 21)}
+  ${raz(22)}
+  ${par(SAJT, "par-program-serije", "Programi sa serijama i kilažom",
+    "Složiš dane i vežbe, upišeš serije, kilažu i ponavljanja.",
+    "Otvori trening u telefonu i upisuje šta je uradio, serija po serija.",
+    "Program sa serijama i kilažom kod trenera i trening kod vežbača")}
+  ${raz(30)}
+  ${sitno(`Zaboravio si lozinku? Na ekranu za prijavu, pored polja za lozinku, dodirni Zaboravljena? Pitanje? Odgovori na ovaj mejl ili piši na ${veza("mailto:info@fitlink.rs", "info@fitlink.rs")}.`)}`,
+    }),
+  };
+}
+
+// ---- Mejl: trener je u aplikaciji, a jos nije pozvao nijednog klijenta (jednom, umesto mejla serije upoznaj) ----
+export function prviKlijent(t: Trener, veze: Veze): Mejl {
+  return {
+    tema: "Pozovi prvog klijenta",
+    html: mejl({
+      pre: "Kad se poveže prvi klijent, vidiš njegove treninge, puls i napredak.",
+      dno: "Ovaj mejl stiže jer probaš FitLink, a na tvom spisku još nema vežbača.",
+      veze,
+      telo: `
+  ${nadnaslov("Prvi klijent")}
+  ${raz(8)}
+  ${naslov("FitLink pravo oživi sa prvim klijentom")}
+  ${raz(14)}
+  ${tekst(`${zdravo(t.ime)}aplikacija ti je spremna. Kad se poveže prvi klijent, vidiš njegove treninge, puls i napredak, a on dobija tvoj program u telefon.`)}
+  ${raz(26)}
+  ${nadnaslov("Kako da ga pozoveš")}
+  ${raz(14)}
+  ${koraci([
+    ["Otvori karticu Vežbači", "Dole na ekranu aplikacije."],
+    ["Dodirni znak za poziv", "Gore desno, pored naslova Vežbači."],
+    ["Upiši ime i mejl klijenta", "Dodirni Pošalji pozivnicu. Klijentu stiže mejl sa kodom i linkom, a aplikacija je za njega besplatna."],
+  ])}
+  ${raz(22)}
+  ${okvir(`${jak("Savet:")} počni sa jednim klijentom koji redovno trenira. Za par treninga vidiš kako izgleda kad sve radi.`)}
+  ${raz(36)}
+  ${crta()}
+  ${raz(30)}
+  ${nadnaslov("Šta dobijaš sa prvim klijentom")}
+  ${raz(8)}
+  ${naslov("Vidiš ceo trening, dok traje", 21)}
+  ${raz(22)}
+  ${par(SAJT, "par-uzivo", "Puls i kalorije uživo",
+    "Vidiš puls, zonu i kalorije svakog vežbača dok trenira, i ispraviš seriju usred treninga.",
+    "Trenira sa satom ili trakom za puls, a aplikacija radi i bez uređaja.",
+    "Puls vežbača uživo kod trenera i trening kod vežbača")}
+  ${raz(30)}
+  ${sitno(`Proba traje do ${datum(t.kraj)}. Pitanje? Odgovori na ovaj mejl ili piši na ${veza("mailto:info@fitlink.rs", "info@fitlink.rs")}.`)}`,
+    }),
+  };
+}
+
+// ---- Mejl: jednokratni poziv treneru koji jos nije u aplikaciji ----
+// potvrda: link koji potvrdjuje nalog (za one koji nisu potvrdili mejl); bez njega trener je
+// vec potvrdio, proba mu tece, a nije se prijavio u aplikaciji.
+export function pozivUAplikaciju(t: Trener, veze: Veze, potvrda?: string): Mejl {
+  const mejlNaloga = t.mejl ? jak(t.mejl) : "istim mejlom";
+  const prijava = t.mejl
+    ? `Otvori FitLink i prijavi se mejlom ${jak(t.mejl)} i lozinkom koju si upisao pri registraciji.`
+    : "Otvori FitLink i prijavi se istim mejlom i lozinkom koje si upisao pri registraciji.";
+  const sta = `
+  ${nadnaslov("Šta te čeka unutra")}
+  ${raz(8)}
+  ${naslov("Ti napraviš program, klijent ga dobije u telefon", 21)}
+  ${raz(22)}
+  ${par(SAJT, "par-program-serije", "Programi sa serijama i kilažom",
+    "Složiš dane i vežbe, upišeš serije, kilažu i ponavljanja.",
+    "Otvori trening u telefonu i upisuje šta je uradio, serija po serija.",
+    "Program sa serijama i kilažom kod trenera i trening kod vežbača")}
+  ${raz(26)}
+  ${par(SAJT, "par-uzivo", "Puls i kalorije uživo",
+    "Vidiš puls, zonu i kalorije svakog klijenta dok trenira.",
+    "Trenira sa satom ili trakom za puls, a aplikacija radi i bez uređaja.",
+    "Puls vežbača uživo kod trenera i trening kod vežbača")}`;
+  const pitanje = `Pitanje? Piši na ${veza("mailto:info@fitlink.rs", "info@fitlink.rs")}.`;
+
+  if (potvrda) {
+    return {
+      tema: "Tvojih 30 dana još nije počelo",
+      html: mejl({
+        pre: "Jedan dodir i proba kreće. Bez kartice, 30 dana.",
+        dno: "Ovaj mejl stiže jer si napravio FitLink nalog za trenera, a još ga nisi potvrdio.",
+        veze,
+        telo: `
+  ${nadnaslov("Jedan korak")}
+  ${raz(8)}
+  ${naslov("Tvoja proba kreće kad potvrdiš nalog")}
+  ${raz(14)}
+  ${tekst(`${zdravo(t.ime)}napravio si FitLink nalog za trenera, ali ga još nisi potvrdio. Dodirni dugme i proba odmah kreće: 30 dana, bez kartice.`)}
+  ${raz(24)}
+  ${dugme(potvrda, "Potvrdi nalog i počni")}
+  ${raz(30)}
+  ${koraci([
+    ["Potvrdi nalog", "Dugmetom iznad. Proba od 30 dana kreće istog trena."],
+    ["Preuzmi FitLink", "Iz App Store-a ili sa Google Play-a. Besplatno je."],
+    ["Prijavi se i pozovi klijenta", `Prijavi se mejlom ${mejlNaloga}, pa na ekranu Vežbači pozovi prvog klijenta. Za njega je aplikacija besplatna.`],
+  ])}
+  ${raz(24)}
+  ${prodavnice()}
+  ${raz(36)}
+  ${crta()}
+  ${raz(30)}
+  ${sta}
+  ${raz(30)}
+  ${sitno(`Dugme radi ograničeno vreme. Ako ne radi, piši na ${veza("mailto:info@fitlink.rs", "info@fitlink.rs")} i poslaćemo ti novo.`)}`,
+      }),
+    };
+  }
+
+  return {
+    tema: "Tvoj nalog je spreman, fali samo aplikacija",
+    html: mejl({
+      pre: `Proba traje do ${datum(t.kraj)}. Preuzmi FitLink i prijavi se istim mejlom.`,
+      dno: "Ovaj mejl stiže jer imaš FitLink nalog za trenera, a još se nisi prijavio u aplikaciji.",
+      veze,
+      telo: `
+  ${nadnaslov("Za dva minuta si unutra")}
+  ${raz(8)}
+  ${naslov("Proba ti teče, a FitLink još nije na telefonu")}
+  ${raz(14)}
+  ${tekst(`${zdravo(t.ime)}nalog ti je potvrđen i proba traje do ${jak(datum(t.kraj))}. Sve se radi iz aplikacije: tamo pozivaš klijente, praviš programe i vidiš ko trenira.`)}
+  ${raz(24)}
+  ${prodavnice()}
+  ${raz(30)}
+  ${koraci([
+    ["Preuzmi FitLink", "Iz App Store-a ili sa Google Play-a, dugmetom iznad. Besplatno je."],
+    ["Prijavi se", prijava],
+    ["Pozovi prvog klijenta", "Na ekranu Vežbači dodirni znak za poziv i upiši njegov mejl. Za njega je aplikacija besplatna."],
+  ])}
+  ${raz(22)}
+  ${okvir(`${jak("Kartica ne treba.")} Ništa se ne naplaćuje dok sam ne pokreneš pretplatu.`)}
+  ${raz(36)}
+  ${crta()}
+  ${raz(30)}
+  ${sta}
+  ${raz(30)}
+  ${sitno(`Zaboravio si lozinku? Na ekranu za prijavu, pored polja za lozinku, dodirni Zaboravljena? ${pitanje}`)}`,
+    }),
+  };
+}
+
 // ---- Mejl: 7 dana pre kraja ----
 export function proba7(t: Trener, veze: Veze): Mejl {
   const pretplata = veze.pretplata ?? PRETPLATA_URL;
@@ -472,4 +648,259 @@ export function pretplataAktivna(t: Trener, veze: Veze): Mejl {
   ${prodavnice()}`,
     }),
   };
+}
+
+// ---- Serija "Upoznaj FitLink": po jedan deo aplikacije, tokom probe ----
+// Salje se izmedju dobrodoslice i proba7 (dan probe u zagradi):
+//   upoznaj_uzivo (2), upoznaj_termini (4), upoznaj_clanarine (6), upoznaj_programi (9),
+//   upoznaj_ishrana (12), upoznaj_napredak (15), upoznaj_vezbaci (18), upoznaj_sat (20).
+// Pisano najjednostavnije moguce: kratke recenice, gde se sta nalazi u aplikaciji i sta trener
+// od toga ima. Bez strucnih skracenica bez objasnjenja. Uredjaj se zove punim imenom (Apple Watch).
+
+const UPOZNAJ_UKUPNO = 8;
+const jak = (t: string) => `<strong class="t-primary" style="color:#16161f; font-weight:600;">${t}</strong>`;
+
+// Kad trener jos nema vezbaca, svaki mejl iz serije zavrsava pozivom prvog.
+function prviVezbac(t: Trener): string {
+  if (t.vezbaca > 0) return "";
+  return `${raz(30)}
+  ${okvir(`${jak("Još nemaš nijednog vežbača u aplikaciji.")} Sve ovo vidiš tek kad dodaš klijenta. U aplikaciji otvori karticu ${jak("Vežbači")} (dole na ekranu), dodirni dugme za poziv i upiši mejl klijenta. Njemu stiže mejl sa kodom i linkom. Aplikacija je za njega besplatna.`)}`;
+}
+
+// Jedna stavka: kratko ime funkcije i jedna rečenica šta radi.
+const st = (ime: string, opis: string) => `${jak(ime)} ${opis}`;
+
+function upoznaj(o: {
+  t: Trener; veze: Veze; broj: number; tema: string; pre: string; nad: string; naslov: string;
+  uvod: string; slika?: [string, string]; ispodSlike?: string; stavke: string[]; danas: [string, string][]; posle?: string;
+}): Mejl {
+  return {
+    tema: o.tema,
+    html: mejl({
+      pre: o.pre,
+      dno: `Ovaj mejl stiže jer probaš FitLink. Tokom probe ti šaljemo ${UPOZNAJ_UKUPNO} kratkih mejlova, svaki o jednom delu aplikacije.`,
+      veze: o.veze,
+      telo: `
+  ${nadnaslov(`Upoznaj FitLink · ${o.broj} od ${UPOZNAJ_UKUPNO} · ${o.nad}`)}
+  ${raz(8)}
+  ${naslov(o.naslov)}
+  ${raz(14)}
+  ${tekst(`${zdravo(o.t.ime)}${o.uvod}`)}
+  ${o.slika ? `${raz(24)}${slika(SAJT, o.slika[0], o.slika[1])}` : ""}
+  ${o.ispodSlike ? `${raz(12)}${sitno(o.ispodSlike)}` : ""}
+  ${raz(28)}
+  ${nadnaslov("Šta tačno možeš")}
+  ${raz(12)}
+  ${stavke(o.stavke)}
+  ${o.posle ? `${raz(30)}${crta()}${raz(30)}${o.posle}` : ""}
+  ${raz(30)}
+  ${nadnaslov("Probaj danas, korak po korak")}
+  ${raz(14)}
+  ${koraci(o.danas)}
+  ${prviVezbac(o.t)}
+  ${raz(30)}
+  ${tekst("Nemaš aplikaciju na telefonu? Preuzmi je i prijavi se istim mejlom i lozinkom:")}
+  ${raz(12)}
+  ${prodavnice()}
+  ${raz(22)}
+  ${sitno(`Proba traje do ${datum(o.t.kraj)}. Kartica ti ne treba i sve je otključano. Pitanje? Odgovori na ovaj mejl ili piši na ${veza("mailto:info@fitlink.rs", "info@fitlink.rs")}.`)}`,
+    }),
+  };
+}
+
+export function upoznajUzivo(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 1, nad: "Trening uživo",
+    tema: "Gledaj trening svog klijenta uživo, sa telefona",
+    pre: "Dok klijent trenira, ti na svom telefonu vidiš koju vežbu radi, koju seriju i koliki mu je puls.",
+    naslov: "Vidiš ceo trening klijenta, dok traje",
+    uvod: `kad tvoj klijent pokrene trening u svojoj aplikaciji, ti to odmah vidiš na svom telefonu. Vidiš koju vežbu radi, koja je serija po redu, koliko mu je ostalo do kraja pauze i koliki mu je puls. Ovo radi i kad nisi pored njega, na primer kad trenira sam ili online.`,
+    slika: ["par-uzivo", "Levo ekran trenera sa pulsom klijenta, desno trening u telefonu klijenta"],
+    ispodSlike: "Levo je tvoj telefon, desno telefon tvog klijenta, u istom trenutku.",
+    stavke: [
+      st("Svi koji treniraju sada, na jednom ekranu.", "Za svakog vidiš ime, vežbu, seriju, puls i potrošene kalorije."),
+      st("Menjaš trening dok traje.", "Promeniš kilažu, dodaš seriju ili zameniš vežbu, a klijent tu promenu odmah vidi u svom telefonu."),
+      st("Šalješ poruku usred treninga.", "Jednim dodirom: \"Smanji tempo\", \"Spusti težinu\", \"Bravo, samo tako!\" ili tvoj tekst. Pojavi se klijentu na telefonu i na Apple Watch-u."),
+      st("Na zaključanom ekranu.", "Na tvom iPhone-u, bez otvaranja aplikacije, vidiš ko trenira i sa kojim pulsom."),
+      st("Zaboravljen trening.", "Ako je klijent zaboravio da ugasi trening, dobiješ upozorenje i ugasiš ga ti, dugmetom Zaustavi."),
+      st("Puls stiže sa:", "Apple Watch-a, trake za grudi (Polar, Garmin, Wahoo i druge) ili Garmin i Huawei sata. Bez ičega toga trening radi normalno, samo nema pulsa."),
+    ],
+    danas: [
+      ["Dodeli klijentu trening", "Ili neka u svojoj aplikaciji pokrene Slobodan trening, to je trening bez plana."],
+      ["Neka stavi Apple Watch ili traku za puls", "Ako nema, nije problem: vidiš vežbe i serije, samo bez pulsa."],
+      ["Otvori ekran Uživo", "To je veliko okruglo dugme u sredini donje trake u aplikaciji. Pošalji mu jednu brzu poruku i vidi kako stiže."],
+    ],
+  });
+}
+
+export function upoznajTermini(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 2, nad: "Termini",
+    tema: "Klijenti sami zakazuju termine u aplikaciji",
+    pre: "Bez poruka \"ima li mesta u 18h\". Klijent vidi slobodne termine i sam se upiše.",
+    naslov: "Termini bez dopisivanja",
+    uvod: "umesto da ti klijenti pišu na Viber da pitaju ima li mesta, oni u svojoj aplikaciji vide tvoje slobodne termine i sami se upišu. Ti u kalendaru vidiš ko dolazi i kada.",
+    slika: ["par-termini", "Levo kalendar trenera, desno klijent bira termin"],
+    ispodSlike: "Levo je tvoj kalendar, desno klijent bira termin u svom telefonu.",
+    stavke: [
+      st("Vrste termina.", "Napraviš npr. \"Personalni trening\" od 60 minuta za 1 osobu ili \"Grupni trening\" za 8 osoba."),
+      st("Nedeljni raspored.", "Upišeš jednom u koje dane i sate radiš, i to se ponavlja svake nedelje."),
+      st("Klijent zakazuje sam.", "Vidi tvoje slobodne termine za narednih 14 dana i upiše se jednim dodirom."),
+      st("Lista čekanja.", "Kad je termin pun, klijent stane u red. Čim neko otkaže, prvi iz reda automatski dobija mesto."),
+      st("Rok za otkazivanje.", "Odrediš do kada klijent može da otkaže besplatno (npr. 12 sati ranije). Ako otkaže kasnije, trening mu se računa."),
+      st("Podsetnici stižu sami.", "Klijentu pred termin, a tebi ujutru spisak za danas i uveče spisak za sutra."),
+      st("Slobodni termini za Instagram.", "Aplikacija napravi sliku tvojih slobodnih termina za narednu nedelju, samo je podeliš."),
+    ],
+    danas: [
+      ["Otvori karticu Kalendar", "Dole na ekranu aplikacije."],
+      ["Napravi vrstu termina", "Upiši ime, koliko traje i koliko ljudi može da dođe."],
+      ["Upiši nedeljni raspored", "Izaberi dane i sate. Od tog trenutka tvoji klijenti vide termine i zakazuju sami."],
+    ],
+  });
+}
+
+export function upoznajClanarine(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 3, nad: "Članarine i uplate",
+    tema: "Znaš tačno ko je platio, a ko nije",
+    pre: "Članarine, preostali treninzi i uplate na jednom mestu. Bez sveske i Excel-a.",
+    naslov: "Članarine bez sveske",
+    uvod: "aplikacija sama vodi koliko je ko platio, koliko mu treninga je ostalo i kada mu ističe članarina. Ti ne moraš ništa da pamtiš ni da zapisuješ, a klijent isto to vidi u svom telefonu.",
+    slika: ["par-clanarine", "Levo uplate i članarine kod trenera, desno članarina kod klijenta"],
+    ispodSlike: "Levo vidiš uplate i članarine, desno klijent vidi koliko mu je treninga ostalo.",
+    stavke: [
+      st("Paketi.", "Napraviš ponudu, npr. \"8 treninga za 30 dana, 6.000 din\". Možeš da imaš do 20 paketa."),
+      st("Klijent sam bira paket.", "Izabere ga u aplikaciji i plati kako mu odgovara: keš, ili uplatom na tvoj račun skeniranjem IPS QR koda u aplikaciji svoje banke."),
+      st("Ti samo potvrdiš.", "Stigne ti zahtev, dodirneš Potvrdi i članarina je aktivna."),
+      st("Treninzi se skidaju sami.", "Svaki trening se oduzme od paketa. Klijent vidi koliko mu je ostalo."),
+      st("Pauza.", "Ako se klijent razboli ili otputuje, pauziraš članarinu i dani mu ne propadaju."),
+      st("Ko kasni sa uplatom.", "Na jednom ekranu vidiš ko je platio ovaj mesec, a kome ističe članarina u narednih 14 dana."),
+      st("Koliko si zaradio.", "Zarada po mesecima i koji paketi ti donose najviše."),
+    ],
+    danas: [
+      ["Otvori karticu Finansije, pa Paketi", "Napravi paket: broj treninga, koliko dana važi i cena."],
+      ["Upiši podatke za uplatu", "U svom profilu, deo Uplata na račun. Iz njih aplikacija pravi IPS QR kod za klijente."],
+      ["Upiši članarine klijentima koje već imaš", "Svakome jednom. Posle se sve vodi samo."],
+    ],
+  });
+}
+
+export function upoznajProgrami(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 4, nad: "Programi treninga",
+    tema: "Program napraviš jednom, a daš ga kome hoćeš",
+    pre: "Bez PDF-a i slika u Viberu. Klijent otvori aplikaciju i vidi tačno šta radi danas.",
+    naslov: "Programi bez PDF-a",
+    uvod: "program treninga napraviš jednom u aplikaciji i daš ga jednom ili više klijenata. Klijent u svom telefonu vidi koje vežbe radi danas, koliko serija, koliko ponavljanja i sa kojom kilažom, i upisuje šta je uradio.",
+    slika: ["par-program-serije", "Levo program kod trenera, desno trening u telefonu klijenta"],
+    ispodSlike: "Levo praviš program, desno klijent radi taj trening u svom telefonu.",
+    stavke: [
+      st("4.699 vežbi je već tu.", "Svaka ima snimak kako se radi i kratko uputstvo. Možeš da dodaš i svoju vežbu sa svojim snimkom."),
+      st("Serije, ponavljanja, kilaža i pauza.", "Za svaku vežbu upišeš koliko serija, koliko ponavljanja, koju kilažu i koliko traje pauza."),
+      st("Supersetovi i posebne serije.", "Dve vežbe jedna za drugom bez pauze, zagrevne serije, serije do otkaza, drop set i druge."),
+      st("Jedan program, više klijenata.", "Napraviš ga jednom kao šablon i daš kome hoćeš. Ako jednom klijentu nešto promeniš, to važi samo za njega."),
+      st("\"Prošli put\".", "Klijent kod svake vežbe vidi koliko je podigao prošli put, pa zna koliko da doda."),
+      st("Pauza se meri sama.", "Posle serije aplikacija sama odbrojava pauzu i javi kad je vreme za sledeću."),
+      st("Trenirao je bez telefona?", "Ti upišeš njegov trening umesto njega, da ništa ne fali u istoriji."),
+    ],
+    danas: [
+      ["Napravi program", "Na početnom ekranu aplikacije, deo Programi. Dodaj dane (npr. Dan 1, Dan 2) i vežbe."],
+      ["Daj ga klijentu", "Otvori klijenta u kartici Vežbači i izaberi \"Iz šablona\"."],
+      ["Pošalji", "Klijent ga odmah vidi u svojoj aplikaciji."],
+    ],
+  });
+}
+
+export function upoznajIshrana(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 5, nad: "Ishrana",
+    tema: "Plan ishrane do grama, u telefonu klijenta",
+    pre: "Klijent u aplikaciji vidi šta jede danas, u koliko sati i koliko grama.",
+    naslov: "Plan ishrane koji klijent stvarno otvori",
+    uvod: "plan ishrane više ne šalješ kao sliku na Viber, gde se izgubi. Napraviš ga u aplikaciji, a klijent svaki dan u svom telefonu vidi šta jede, u koliko sati i koliko grama. Kalorije se računaju same.",
+    slika: ["par-ishrana", "Levo plan ishrane kod trenera, desno obroci za danas kod klijenta"],
+    ispodSlike: "Levo praviš plan, desno klijent vidi obroke za danas.",
+    stavke: [
+      st("Obroci po satima.", "Npr. doručak u 8h, užina u 11h, ručak u 14h."),
+      st("Različiti dani.", "Jedan plan za dan kad trenira, drugi za dan odmora."),
+      st("Grami ili komadi.", "Upišeš \"150 g piletine\" ili \"2 jajeta\". Kalorije, proteini, ugljeni hidrati i masti se računaju sami."),
+      st("1.033 namirnice su već tu.", "Možeš da izdvojiš samo posne, veganske ili one bez glutena."),
+      st("Nema namirnice?", "Dodaš svoju za par sekundi."),
+      st("Klijent beleži šta je jeo.", "Ti vidiš da li se drži plana."),
+    ],
+    danas: [
+      ["Napravi plan ishrane", "Na početnom ekranu aplikacije, deo Ishrana i paketi. Upiši cilj i dnevne kalorije."],
+      ["Dodaj obroke i namirnice", "Za svaki obrok izaberi namirnice i upiši grame."],
+      ["Daj ga klijentu", "Iz profila klijenta. Odmah ga vidi u svojoj aplikaciji."],
+    ],
+  });
+}
+
+export function upoznajNapredak(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 6, nad: "Napredak",
+    tema: "Klijent vidi da napreduje, a ti to deliš na Instagramu",
+    pre: "Rekordi, merenja i slike pre i posle se beleže sami. Od toga za minut napraviš objavu.",
+    naslov: "Napredak koji se vidi",
+    uvod: "klijent ostaje duže kad vidi da napreduje. Aplikacija sama beleži njegove rekorde i treninge, a ti iz toga za minut napraviš gotovu sliku za Instagram, bez Canve i dizajnera.",
+    slika: ["par-napredak", "Levo spisak klijenata kod trenera, desno napredak kod klijenta"],
+    ispodSlike: "Levo vidiš sve klijente, desno klijent vidi svoj napredak.",
+    stavke: [
+      st("Rekordi.", "Kad klijent podigne više nego ikad, aplikacija to zapamti i javi ti."),
+      st("Koliko redovno trenira.", "Broj treninga po nedeljama i koliko dana zaredom nije preskočio."),
+      st("Merenja.", "Kilaža, struk, ruke, noge i procenat masti, sa poređenjem dva merenja."),
+      st("Slike pre i posle.", "Klijent ih slika u aplikaciji. Ostaju privatne dok ih on ne podeli sa tobom."),
+      st("Gotove slike za Instagram.", "Rekord klijenta, završen trening, tvoji slobodni termini, tvoj mesec u brojkama, pre i posle. Za story ili objavu."),
+      st("Ime klijenta biraš ti.", "Na slici može da piše celo ime, samo inicijal ili ništa."),
+    ],
+    danas: [
+      ["Otvori klijenta", "U kartici Vežbači. Tu su njegovi rekordi, merenja i slike."],
+      ["Napravi prvu objavu", "Na početnom ekranu, deo Objave. Izaberi rekord klijenta ili tvoj mesec u brojkama i podeli na Instagram."],
+    ],
+  });
+}
+
+export function upoznajVezbaci(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 7, nad: "Klijenti",
+    tema: "Vrati klijente koji su prestali da dolaze",
+    pre: "Aplikacija ti pokaže ko je počeo da preskače, pre nego što odustane.",
+    naslov: "Niko ti ne promakne",
+    uvod: "klijent retko kaže da odustaje. Samo prestane da dolazi. Aplikacija ti sama pokaže ko je počeo da preskače, pa mu se javiš na vreme.",
+    stavke: [
+      st("Ko je usporio, a ko nestao.", "Spisak klijenata koji nisu trenirali 15 do 45 dana, onih koji nisu više od 45 dana i onih koji još nisu ni počeli."),
+      st("Jedna poruka za više njih.", "Izabereš ih, napišeš poruku jednom, a svako je dobije posebno, sa svojim imenom, kao da si pisao samo njemu."),
+      st("Poruke sa klijentima.", "Dopisuješ se sa klijentima u aplikaciji, ne na Viberu."),
+      st("Obaveštenje svima.", "Npr. \"Ne radim 25. decembra\". Stiže svima u aplikaciju i na mejl."),
+      st("Ko ti je doveo klijente.", "Vidiš koji klijenti su ti preporučili nove."),
+      st("Tvoja stranica.", "fitlink.rs/t/tvoje-ime, sa tvojim paketima i opisom. Staviš link u Instagram opis i novi klijenti se prijave sami."),
+    ],
+    danas: [
+      ["Otvori karticu Vežbači", "Pogledaj ko nije trenirao duže od dve nedelje."],
+      ["Javi im se", "U kartici Vežbači dodirni \"Javi se vežbačima\". Izaberi ih i napiši jednu poruku."],
+      ["Uključi svoju stranicu", "U profilu, deo Javna stranica. Kopiraj link u Instagram opis."],
+    ],
+  });
+}
+
+export function upoznajSat(t: Trener, veze: Veze): Mejl {
+  return upoznaj({
+    t, veze, broj: 8, nad: "Apple Watch i računar",
+    tema: "FitLink radi i na Apple Watch-u i na računaru",
+    pre: "Ako imaš Apple Watch, pratiš klijente sa ruke. A na računaru sve slažeš brže.",
+    naslov: "Na Apple Watch-u i na računaru",
+    uvod: `FitLink ne radi samo na telefonu. Ako ti ili tvoji klijenti imate ${jak("Apple Watch")} (pametni sat kompanije Apple, za iPhone), aplikacija FitLink se sama pojavi i na njemu. Tako pratiš klijente bez vađenja telefona iz džepa. Ko nema Apple Watch, sve radi normalno na telefonu.`,
+    stavke: [
+      st("Na tvom Apple Watch-u:", "ko trenira u ovom trenutku i sa kojim pulsom, i koje termine imaš danas."),
+      st("Poruka sa ruke.", "Klijentu pošalješ \"Bravo, samo tako!\" sa svog Apple Watch-a, a njemu stigne na njegov."),
+      st("Upozorenje na ruci.", "Apple Watch ti zavibrira kad klijent ima previsok puls duže od 2 minuta."),
+      st("Uplata sa ruke.", "Kad klijent plati članarinu, potvrdiš to na Apple Watch-u."),
+      st("Klijent trenira sa Apple Watch-a.", "Na njemu vidi vežbu i seriju, upiše ponavljanja, a pauza se sama odbrojava."),
+    ],
+    posle: racunar(),
+    danas: [
+      ["Otvori FitLink na svom Apple Watch-u", "Ako imaš Apple Watch, aplikacija je već na njemu, uz aplikaciju na iPhone-u."],
+      ["Otvori fitlink.rs/dashboard na računaru", "Prijavi se istim mejlom i lozinkom kao u aplikaciji."],
+    ],
+  });
 }

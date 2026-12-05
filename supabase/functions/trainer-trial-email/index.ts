@@ -1,6 +1,9 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import {
   dobrodoslica, proba7, proba3, probaDanas, probaIstekla, pretplataAktivna,
+  upoznajUzivo, upoznajTermini, upoznajClanarine, upoznajProgrami,
+  upoznajIshrana, upoznajNapredak, upoznajVezbaci, upoznajSat,
+  instalirajAplikaciju, prviKlijent, pozivUAplikaciju,
   type Mejl, type Trener, type Veze,
 } from "./mejlovi.ts";
 
@@ -8,6 +11,9 @@ import {
 // Zove je samo baza (pg_net) sa service_role kljucem.
 // Telo: { korak, trainer_id, log_id?, kraj? }
 //   korak: dobrodoslica | proba7 | proba3 | proba_danas | proba_istekla | pretplata_aktivna
+//          | upoznaj_uzivo | upoznaj_termini | upoznaj_clanarine | upoznaj_programi
+//          | upoznaj_ishrana | upoznaj_napredak | upoznaj_vezbaci | upoznaj_sat
+//          | instaliraj_1 | instaliraj_2 | prvi_klijent_1 | poziv_u_app
 //   log_id: red u dnevniku slanja; sa njim linkovi nose pracenje i odjavu. Bez njega je rucna
 //   proba: obicni linkovi, nista se ne belezi.
 //   kraj: samo za probu, kad nalog nema probu u bazi (ISO datum poslednjeg dana probe).
@@ -26,6 +32,17 @@ const KORACI: Record<string, (t: Trener, v: Veze) => Mejl> = {
   proba_danas: probaDanas,
   proba_istekla: probaIstekla,
   pretplata_aktivna: pretplataAktivna,
+  upoznaj_uzivo: upoznajUzivo,
+  upoznaj_termini: upoznajTermini,
+  upoznaj_clanarine: upoznajClanarine,
+  upoznaj_programi: upoznajProgrami,
+  upoznaj_ishrana: upoznajIshrana,
+  upoznaj_napredak: upoznajNapredak,
+  upoznaj_vezbaci: upoznajVezbaci,
+  upoznaj_sat: upoznajSat,
+  instaliraj_1: (t, v) => instalirajAplikaciju(t, v),
+  instaliraj_2: (t, v) => instalirajAplikaciju(t, v, true),
+  prvi_klijent_1: prviKlijent,
 };
 
 function json(data: unknown, status = 200) {
@@ -109,7 +126,7 @@ Deno.serve(async (req) => {
     const payload = await req.json().catch(() => null);
     const korak = String(payload?.korak ?? "");
     const trainerId = String(payload?.trainer_id ?? "");
-    const napravi = KORACI[korak];
+    const napravi = KORACI[korak] ?? (korak === "poziv_u_app" ? pozivUAplikaciju : undefined);
     if (!UUID.test(trainerId) || !napravi) return json({ error: "missing trainer_id or korak" }, 400);
     const logId: string | null = UUID.test(String(payload?.log_id ?? "")) ? String(payload.log_id) : null;
 
@@ -156,7 +173,7 @@ Deno.serve(async (req) => {
       treninga = count ?? 0;
     }
 
-    const t: Trener = { ime, kraj, vezbaca: ids.length, treninga, programa: programa ?? 0 };
+    const t: Trener = { ime, kraj, vezbaca: ids.length, treninga, programa: programa ?? 0, mejl: esc(email) };
     const veze: Veze = logId
       ? {
         pretplata: `${SAJT}/api/mejl?k=${logId}`,
@@ -164,7 +181,22 @@ Deno.serve(async (req) => {
         odjava: `${SAJT}/odjava?t=${logId}`,
       }
       : { odjava: `${SAJT}/odjava` };
-    const m = napravi(t, veze);
+    // Poziv u aplikaciju: ko nije potvrdio mejl, dobija link koji potvrdjuje nalog i pokrece probu
+    // (magic link potvrdjuje nepotvrdjen nalog), sa povratkom na stranicu posle potvrde.
+    let potvrda: string | undefined;
+    if (korak === "poziv_u_app" && !ures.user.email_confirmed_at) {
+      const { data: link, error: lerr } = await admin.auth.admin.generateLink({
+        type: "magiclink",
+        email,
+        options: { redirectTo: `${SAJT}/nalog-potvrdjen` },
+      });
+      potvrda = link?.properties?.action_link;
+      if (lerr || !potvrda) {
+        await zabelezi({ greska: "link za potvrdu nije napravljen" });
+        return json({ error: "generateLink failed", detail: lerr?.message }, 500);
+      }
+    }
+    const m = korak === "poziv_u_app" ? pozivUAplikaciju(t, veze, potvrda) : napravi(t, veze);
 
     const resp = await fetch("https://api.resend.com/emails", {
       method: "POST",

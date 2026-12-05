@@ -6,7 +6,7 @@ import {
   Send, Share2, AlarmClock, LifeBuoy, UserRound,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { BrandGlyph } from "@/components/BrandMark";
+import { BrandWordmark } from "@/components/BrandMark";
 import { supabase } from "@/lib/supabase";
 import { useAuth } from "@/hooks/useAuth";
 
@@ -121,11 +121,8 @@ export const TrainerWebSidebar = () => {
         className="pointer-events-none absolute inset-x-0 top-0 h-[260px]"
         style={{ background: "radial-gradient(220px 200px at 10% -20px, hsl(267 81% 58% / 0.4), transparent 72%)" }}
       />
-      <div className="relative flex items-center gap-2.5 px-5 h-16 shrink-0">
-        <div className="flex h-[34px] w-[34px] items-center justify-center rounded-[11px] bg-gradient-brand shadow-brand">
-          <BrandGlyph className="h-3 text-white" />
-        </div>
-        <span className="font-display font-bold text-[17px] tracking-tight">FitLink</span>
+      <div className="relative flex items-center px-5 h-16 shrink-0">
+        <BrandWordmark className="h-[18px] text-foreground" />
       </div>
 
       <nav className="relative flex-1 overflow-y-auto px-3.5 pb-6 pt-1 space-y-5">
