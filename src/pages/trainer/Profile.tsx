@@ -26,6 +26,7 @@ import { usePretplataLock } from "@/components/pretplata/usePretplataLock";
 import { useZakljucanaZona } from "@/components/pretplata/useZakljucanaZona";
 import { LockMark } from "@/components/pretplata/LockMark";
 import { PravnoIPodrska } from "@/components/PravnoIPodrska";
+import { opstiNaziv, PORUKA_STUDIO, NACINI, type Nacin } from "@/components/trainer/web/DovrsiProfilKapija";
 import {
   ProfilCeline, ProfilMesec, ProfilOdjava, ProfilPretplata, ProfilVrh, pripremiSlikuProfila,
 } from "@/components/trainer/web/pocetna/ProfilDelovi";
@@ -118,6 +119,9 @@ const Profile = () => {
   const [fullName, setFullName] = useState("");
   const [phone, setPhone] = useState("");
   const [studio, setStudio] = useState("");
+  // Uzivo / online / oba (trainers.nacin_rada); online ne trazi naziv teretane.
+  const [nacin, setNacin] = useState<Nacin>("uzivo");
+  const bezStudija = nacin === "online";
   const [city, setCity] = useState("");
   const [bio, setBio] = useState("");
   const [years, setYears] = useState<string>("");
@@ -201,6 +205,7 @@ const Profile = () => {
       setFullName(p.full_name ?? "");
       setPhone(p.phone ?? "");
       setStudio(t.studio_name ?? "");
+      setNacin((t.nacin_rada as Nacin) ?? "uzivo");
       setCity(t.city ?? "");
       setBio(t.bio ?? "");
       setYears(t.years_experience != null ? String(t.years_experience) : "");
@@ -271,6 +276,11 @@ const Profile = () => {
     // Validacija pre slanja - prazno polje je dozvoljeno (NULL kolona), samo
     // popunjeno polje van opsega se odbija OVDE, bez ijednog poziva ka bazi.
     setYearsError(null);
+    if (!bezStudija && opstiNaziv(studio)) {
+      toast.error(PORUKA_STUDIO);
+      document.getElementById("studio")?.focus();
+      return;
+    }
     if (years.trim()) {
       const y = Number(years);
       if (!Number.isFinite(y) || y < 0 || y > 80) {
@@ -308,7 +318,8 @@ const Profile = () => {
       const { error: tErr } = await supabase
         .from("trainers")
         .update({
-          studio_name: studio.trim() || null,
+          studio_name: bezStudija ? null : studio.trim() || null,
+          bez_studija: bezStudija,
           city: city.trim() || null,
           bio: bio.trim() || null,
           years_experience: yearsNum,
@@ -334,6 +345,8 @@ const Profile = () => {
         }
         throw tErr;
       }
+      const { error: nErr } = await supabase.rpc("trener_postavi_nacin_rada" as never, { p_nacin: nacin } as never);
+      if (nErr) throw nErr;
 
       if (novaAdresa) {
         setAvatarUrl(novaAdresa);
@@ -425,13 +438,39 @@ const Profile = () => {
 
   const poljeStudio = (
     <div className="space-y-1.5">
-      <Label htmlFor="studio">{desktop ? "Studio" : "Studio / teretana"}</Label>
-      <Input
-        id="studio"
-        value={studio}
-        onChange={(e) => setStudio(e.target.value)}
-        placeholder="Naziv studia"
-      />
+      <Label>Kako treniraš klijente?</Label>
+      <div className="grid grid-cols-3 gap-2" role="radiogroup" aria-label="Kako treniraš klijente">
+        {NACINI.map((n) => (
+          <button
+            key={n.id}
+            type="button"
+            role="radio"
+            aria-checked={nacin === n.id}
+            onClick={() => setNacin(n.id)}
+            className={cn(
+              "rounded-xl border px-3 py-2.5 text-left transition",
+              nacin === n.id ? "border-primary bg-primary/15" : "border-border bg-muted/40 hover:bg-muted",
+            )}
+          >
+            <span className="block text-sm font-semibold">{n.naziv}</span>
+            <span className="mt-0.5 block text-xs leading-snug text-muted-foreground">{n.opis}</span>
+          </button>
+        ))}
+      </div>
+      {!bezStudija && (
+        <>
+          <Label htmlFor="studio" className="block pt-2">Naziv teretane ili studija</Label>
+          <Input
+            id="studio"
+            value={studio}
+            onChange={(e) => setStudio(e.target.value)}
+            placeholder="npr. Mega Gym"
+          />
+          <p className={cn("text-xs", opstiNaziv(studio) ? "text-warning" : "text-muted-foreground")}>
+            {opstiNaziv(studio) ? PORUKA_STUDIO : "Ime mesta gde treniraš, kako ga vežbači znaju."}
+          </p>
+        </>
+      )}
     </div>
   );
 

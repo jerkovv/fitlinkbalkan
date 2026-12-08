@@ -2,6 +2,7 @@ import { Outlet } from "react-router-dom";
 import { isDashboardHost, useDesktopWeb } from "@/hooks/useDesktopWeb";
 import { OtvoriAplikaciju } from "@/components/OtvoriAplikaciju";
 import { TrainerWebShell } from "./TrainerWebShell";
+import { DovrsiProfilKapija } from "./DovrsiProfilKapija";
 
 // Parent route nad <TrainerLayout/> (koji ostaje potpuno nedirnut - isti
 // soft-lock kao u appu). Jedini posao ovog sloja je hromiranje: na
@@ -11,10 +12,13 @@ import { TrainerWebShell } from "./TrainerWebShell";
 export const TrainerDesktopChrome = () => {
   const desktop = useDesktopWeb();
   if (!desktop) return isDashboardHost() ? <OtvoriAplikaciju /> : <Outlet />;
+  // Pre dashboarda: trener bez slike i podataka o sebi prvo popunjava profil (kao na telefonu).
   return (
-    <TrainerWebShell>
-      <Outlet />
-    </TrainerWebShell>
+    <DovrsiProfilKapija>
+      <TrainerWebShell>
+        <Outlet />
+      </TrainerWebShell>
+    </DovrsiProfilKapija>
   );
 };
 
